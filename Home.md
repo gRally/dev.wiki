@@ -1,1 +1,1 @@
-Welcome to the dev wiki!
+Welcome to the gRally.github.io wiki!
