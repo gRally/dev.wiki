@@ -1,13 +1,12 @@
 piccolo elenco degli shaders:
 
 ####Premessa
-Ogni materiale ha la possibilità di modificare alcuni valori di default:
+Ogni materiale ha la possibilità di modificare alcune proprietà di default, ereditati dalle proprietà standard di Ogre:
  
 * [ambient](http://www.ogre3d.org/docs/manual/manual_16.html#ambient) 1 1 1
 * [diffuse](http://www.ogre3d.org/docs/manual/manual_16.html#diffuse) 1 1 1 1
 * [specular](http://www.ogre3d.org/docs/manual/manual_16.html#specular) 0 0 0 0 1
 * [emissive](http://www.ogre3d.org/docs/manual/manual_16.html#emissive) 0 0 0 
-
 * [scene_blend](http://www.ogre3d.org/docs/manual/manual_16.html#scene_005fblend) default
 * [depth_write](http://www.ogre3d.org/docs/manual/manual_16.html#depth_005fwrite) default
 * [depth_check](http://www.ogre3d.org/docs/manual/manual_16.html#depth_005fcheck) default
@@ -20,7 +19,7 @@ Questo shader è il più semplice: una sola texture *(diffuse)* e basta.
 ```
 material roadaDiffuse
 {
-	parent grsD
+    parent grsD
     diffuseMap textures/road_tarmac002.dds
 }
 ```
@@ -35,7 +34,7 @@ Questo ha la necessità di avere 2 textures, una per il diffuse e l'altra per il
 ```
 material roadaDiffuseNormal
 {
-	parent grsDN
+    parent grsDN
     diffuseMap textures/road_tarmac002.dds
     normalMap textures/black_line_1_bump.dds
 }
@@ -51,8 +50,8 @@ Questo ha la necessità di avere 2 textures, una per il diffuse e l'altra per lo
 ```
 material roadaDiffuseSpec
 {
-	parent grsDS
-	specular 1 1 1 1 128
+    parent grsDS
+    specular 1 1 1 1 128
     diffuseMap textures/road_tarmac002.dds
     specMap textures/spec_1.png
 }
@@ -65,8 +64,8 @@ Questo è il più completo, con le 3 textures.
 ```
 material roadaDiffuseNormalSpec
 {
-	parent grsDNS
-	specular 1 1 1 1 128
+    parent grsDNS
+    specular 1 1 1 1 128
     diffuseMap textures/road_tarmac002.dds
     normalMap textures/black_line_1_bump.dds
     specMap textures/spec_1.png
