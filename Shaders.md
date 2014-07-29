@@ -13,6 +13,7 @@ Ogni materiale ha la possibilità di modificare alcune proprietà di default, er
 * [alpha_rejection](http://www.ogre3d.org/docs/manual/manual_16.html#alpha_005frejection) default
 * [transparent_sorting](http://www.ogre3d.org/docs/manual/manual_16.html#transparent_005fsorting) default
 * [polygon_mode](http://www.ogre3d.org/docs/manual/manual_16.html#polygon_005fmode) default
+
 ***
 #####grsD
 Questo shader è il più semplice: una sola texture *(diffuse)* e basta.
@@ -23,7 +24,7 @@ material roadaDiffuse
     diffuseMap textures/road_tarmac002.dds
 }
 ```
-è possibile per questo shader rendere la mesh speculare inserendo il valore
+:warning: è possibile per questo shader rendere la mesh speculare inserendo il valore
 ```
 specular 1 1 1 1 128
 ```
