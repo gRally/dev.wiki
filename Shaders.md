@@ -13,7 +13,7 @@ Ogni materiale ha la possibilità di modificare alcune proprietà di default, er
 * [alpha_rejection](http://www.ogre3d.org/docs/manual/manual_16.html#alpha_005frejection) default
 * [transparent_sorting](http://www.ogre3d.org/docs/manual/manual_16.html#transparent_005fsorting) default
 * [polygon_mode](http://www.ogre3d.org/docs/manual/manual_16.html#polygon_005fmode) default
-
+***
 #####grsD
 Questo shader è il più semplice: una sola texture *(diffuse)* e basta.
 ```
@@ -27,6 +27,7 @@ material roadaDiffuse
 ```
 specular 1 1 1 1 128
 ```
+***
 #####grsDN
 Shader con Diffuse e Normal.
 
@@ -39,10 +40,11 @@ material roadaDiffuseNormal
     normalMap textures/black_line_1_bump.dds
 }
 ```
-è possibile per questo shader rendere la mesh speculare inserendo il valore
+:warning: è possibile per questo shader rendere la mesh speculare inserendo il valore
 ```
 specular 1 1 1 1 128
 ```
+***
 #####grsDS
 Shader con Diffuse e Spec.
 
@@ -56,7 +58,8 @@ material roadaDiffuseSpec
     specMap textures/spec_1.png
 }
 ```
-Per questo shader c'è la necessità di inserire un valore di specular valido, altrimenti non riflette nulla.
+:warning: Per questo shader c'è la necessità di inserire un valore di specular valido, altrimenti non riflette nulla.
+***
 #####grsDNS
 Shader classico con Diffuse, Normal e Spec.
 
@@ -71,4 +74,4 @@ material roadaDiffuseNormalSpec
     specMap textures/spec_1.png
 }
 ```
-Anche qui, come per il DS bisogna valorizzare lo specular, altrimenti non si vede la riflessione.
+:warning: Anche qui, come per il DS bisogna valorizzare lo specular, altrimenti non si vede la riflessione.
