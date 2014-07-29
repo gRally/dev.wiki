@@ -1,6 +1,6 @@
 piccolo elenco degli shaders:
 
-####Premessa
+### Premessa
 Ogni materiale ha la possibilità di modificare alcune proprietà di default, ereditati dalle proprietà standard di Ogre:
  
 * [ambient](http://www.ogre3d.org/docs/manual/manual_16.html#ambient) 1 1 1
@@ -15,7 +15,7 @@ Ogni materiale ha la possibilità di modificare alcune proprietà di default, er
 * [polygon_mode](http://www.ogre3d.org/docs/manual/manual_16.html#polygon_005fmode) default
 
 ***
-#####grsD
+## grsD
 Questo shader è il più semplice: una sola texture *(diffuse)* e basta.
 ```
 material roadaDiffuse
@@ -29,7 +29,7 @@ material roadaDiffuse
 specular 1 1 1 1 128
 ```
 ***
-#####grsDN
+## grsDN
 Shader con Diffuse e Normal.
 
 Questo ha la necessità di avere 2 textures, una per il diffuse e l'altra per il normal.
@@ -46,7 +46,7 @@ material roadaDiffuseNormal
 specular 1 1 1 1 128
 ```
 ***
-#####grsDS
+## grsDS
 Shader con Diffuse e Spec.
 
 Questo ha la necessità di avere 2 textures, una per il diffuse e l'altra per lo specular
@@ -61,7 +61,7 @@ material roadaDiffuseSpec
 ```
 :warning: Per questo shader c'è la necessità di inserire un valore di specular valido, altrimenti non riflette nulla.
 ***
-#####grsDNS
+## grsDNS
 Shader classico con Diffuse, Normal e Spec.
 
 Questo è il più completo, con le 3 textures.
