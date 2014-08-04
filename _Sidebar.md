@@ -6,3 +6,4 @@
  * [[grsDS|Shaders#grsds]]
  * [[grsDNS|Shaders#grsdns]]
 * [[MipMaps]]
+ * [[Anisotropy|MipMaps#anisotropy]]
