@@ -23,3 +23,22 @@ immagine con `num_mip_map = 2`
 
 immagine con `num_mip_map = 1`
 ![mip with num 1](img/mip_1.jpg)
+
+## anisotropy
+immagine con `anisotropy = 12`
+![anis 12](img/anis_12.jpg)
+
+immagine con `anisotropy = 8`
+![anis 8](img/anis_8.jpg)
+
+immagine con `anisotropy = 4`
+![anis 4](img/anis_4.jpg)
+
+immagine con `anisotropy = 2`
+![anis 2](img/anis_2.jpg)
+
+immagine con `anisotropy = 1`
+![anis 1](img/anis_1.jpg)
+
+immagine con `anisotropy = 0`
+![anis 0](img/anis_0.jpg)
