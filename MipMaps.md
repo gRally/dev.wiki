@@ -9,6 +9,7 @@ num_mip_map = 6
 ```
 
 ## num_mip_map
+|Esempio MipMap                    |Esempio MipMap                    |
 |----------------------------------|----------------------------------|
 |![mip with num 12](img/mip_12.jpg)|![mip with num 10](img/mip_10.jpg)|
 |immagine con `num_mip_map = 12`   |immagine con `num_mip_map = 10`   |
@@ -18,6 +19,7 @@ num_mip_map = 6
 |immagine con `num_mip_map = 1`    |
 
 ## anisotropy
+|Esempio Anisotropy            |Esempio Anisotropy           |
 |------------------------------|-----------------------------|
 |![anis 12](img/aniso_12.jpg)  |![anis 8](img/aniso_8.jpg)   |
 |immagine con `anisotropy = 12`|immagine con `anisotropy = 8`|
