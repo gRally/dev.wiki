@@ -39,7 +39,7 @@ material MT_Test2
 
 e questo è il risultato:
 
-![grsD no alpha](img/grsD_no_alpha.jpg)](img/grsD_no_alpha.png)
+[![grsD no alpha](img/grsD_no_alpha.jpg)](img/grsD_no_alpha.png)
 
 :warning: è possibile per questo shader rendere la mesh speculare modificando il valore
 ```
