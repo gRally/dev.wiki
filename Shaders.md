@@ -15,6 +15,8 @@ Ogni materiale ha la possibilità di modificare alcune proprietà di default, er
 * [polygon_mode](http://www.ogre3d.org/docs/manual/manual_16.html#polygon_005fmode) default
 
 ***
+
+
 ## grsD
 Questo shader è il più semplice: una sola texture *(diffuse)* e basta.
 ```
