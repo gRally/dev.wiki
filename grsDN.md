@@ -1,4 +1,3 @@
-## grsDN
 Shader con Diffuse e Normal.
 
 Questo ha la necessità di avere 2 textures, una per il diffuse e l'altra per il normal.
