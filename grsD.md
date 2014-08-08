@@ -19,9 +19,10 @@ e questo è il risultato:
 ```
 specular 1 1 1 1 64
 ```
-
-|`specular 1 1 1 4`                                              |`specular 1 1 1 16`                                             |
+|no alpha `specular 0 0 0 0 1`                                   |                                                                |
 |:--------------------------------------------------------------:|:--------------------------------------------------------------:|
+|[![grsD no alpha](img/grsD_no_alpha.jpg)](img/grsD_no_alpha.png)|                                                                |
+|`specular 1 1 1 1 4`                                            |`specular 1 1 1 1 16`                                           |
 |[![grsD alpha 4](img/grsD_alpha_4.jpg)](img/grsD_alpha_4.png)   |[![grsD alpha 16](img/grsD_alpha_16.jpg)](img/grsD_alpha_16.png)|
-|`specular 1 1 1 32`                                             |`specular 1 1 1 64`                                             |
+|`specular 1 1 1 1 32`                                           |`specular 1 1 1 1 64`                                           |
 |[![grsD alpha 32](img/grsD_alpha_32.jpg)](img/grsD_alpha_32.png)|[![grsD alpha 64](img/grsD_alpha_64.jpg)](img/grsD_alpha_64.png)|

@@ -14,15 +14,11 @@ material MT_Test2
 }
 ```
 
-e questo è il risultato:
-
-[![grsDN alpha 64](img/grsDN_alpha_64.jpg)](img/grsDN_alpha_64.png)
-
 :warning: è possibile per questo shader rendere la mesh speculare inserendo il valore
 ```
 specular 1 1 1 1 64
 ```
 
-|`specular 1 1 1 64`                                                |`specular 1 1 1 128`                                                  |
+|`specular 1 1 1 1 64`                                              |`specular 1 1 1 1 128`                                                |
 |:-----------------------------------------------------------------:|:--------------------------------------------------------------------:|
 |[![grsDN alpha 64](img/grsDN_alpha_64.jpg)](img/grsDN_alpha_64.png)|[![grsDN alpha 128](img/grsDN_alpha_128.jpg)](img/grsDN_alpha_128.png)|

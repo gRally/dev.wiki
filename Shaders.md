@@ -19,29 +19,18 @@ Negli esempi utilizzo queste textures qui:
 > grazie a http://awesometextures.blogspot.it/
 
 
-|Texture diffuse `wood_D`                            |Texture normal `wood_N`                            |
-|:--------------------------------------------------:|:-------------------------------------------------:|
-|[![Diffuse texture](img/wood_D.jpg)](img/wood_D.png)|[![Normal texture](img/wood_N.jpg)](img/wood_N.png)|
-
+|Texture diffuse `wood_D`                             |Texture normal `wood_N`                            |
+|:---------------------------------------------------:|:-------------------------------------------------:|
+|[![Diffuse texture](img/wood_D.jpg)](img/wood_D.png) |[![Normal texture](img/wood_N.jpg)](img/wood_N.png)|
+|Texture specular `wood_S`                            |                                                   |
+|[![Specular texture](img/wood_S.jpg)](img/wood_S.png)|                                                   |
 ##[[grsD]]
 
 ##[[grsDN]]
 
-***
-##grsDS
-Shader con Diffuse e Spec.
 
-Questo ha la necessità di avere 2 textures, una per il diffuse e l'altra per lo specular
-```
-material roadaDiffuseSpec
-{
-    parent grsDS
-    specular 1 1 1 1 128
-    diffuseMap textures/road_tarmac002.dds
-    specMap textures/spec_1.png
-}
-```
-:warning: Per questo shader c'è la necessità di inserire un valore di specular valido, altrimenti non riflette nulla.
+##[[grsDS]]
+
 ***
 ##grsDNS
 Shader classico con Diffuse, Normal e Spec.
