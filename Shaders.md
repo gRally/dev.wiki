@@ -19,57 +19,14 @@ Negli esempi utilizzo queste textures qui:
 > grazie a http://awesometextures.blogspot.it/
 
 
-| Texture diffuse `wood_D`                           |
-|:--------------------------------------------------:|
-|[![Diffuse texture](img/wood_D.jpg)](img/wood_D.png)|
+|Texture diffuse `wood_D`                            |Texture normal `wood_N`                            |
+|:--------------------------------------------------:|:-------------------------------------------------:|
+|[![Diffuse texture](img/wood_D.jpg)](img/wood_D.png)|[![Normal texture](img/wood_N.jpg)](img/wood_N.png)|
 
-## grsD
-Questo shader è il più semplice: una sola texture *(diffuse)* e basta.
-```
-material MT_Test2
-{
-	parent grsD
-	ambient 1 1 1 1
-	diffuse 1 1 1 1
-	specular 0 0 0 0 1
-	emissive 0 0 0 1
-    diffuseMap textures/wood_D.png
-}
-```
+[[grsD]]
 
-e questo è il risultato:
+[[grsDN]]
 
-[![grsD no alpha](img/grsD_no_alpha.jpg)](img/grsD_no_alpha.png)
-
-:warning: è possibile per questo shader rendere la mesh speculare modificando il valore
-```
-specular 1 1 1 1 64
-```
-
-|`specular 1 1 1 4`                                              |`specular 1 1 1 16`                                             |
-|:--------------------------------------------------------------:|:--------------------------------------------------------------:|
-|[![grsD alpha 4](img/grsD_alpha_4.jpg)](img/grsD_alpha_4.png)   |[![grsD alpha 16](img/grsD_alpha_16.jpg)](img/grsD_alpha_16.png)|
-|`specular 1 1 1 32`                                             |`specular 1 1 1 64`                                             |
-|[![grsD alpha 32](img/grsD_alpha_32.jpg)](img/grsD_alpha_32.png)|[![grsD alpha 64](img/grsD_alpha_64.jpg)](img/grsD_alpha_64.png)|
-
-
-***
-## grsDN
-Shader con Diffuse e Normal.
-
-Questo ha la necessità di avere 2 textures, una per il diffuse e l'altra per il normal.
-```
-material roadaDiffuseNormal
-{
-    parent grsDN
-    diffuseMap textures/road_tarmac002.dds
-    normalMap textures/black_line_1_bump.dds
-}
-```
-:warning: è possibile per questo shader rendere la mesh speculare inserendo il valore
-```
-specular 1 1 1 1 128
-```
 ***
 ## grsDS
 Shader con Diffuse e Spec.
