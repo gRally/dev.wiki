@@ -36,7 +36,7 @@ Negli esempi utilizzo queste textures qui:
 Shader classico con Diffuse, Normal e Spec.
 
 Questo è il più completo, con le 3 textures.
-```
+```ini
 material roadaDiffuseNormalSpec
 {
     parent grsDNS
