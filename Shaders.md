@@ -17,7 +17,7 @@ Ogni materiale ha la possibilità di modificare alcune proprietà di default, er
 ***
 
 ### Tabella riassuntiva degli shaders
-Nome         |Diffuse           |Normal            |Specular          | UV Different     |Vertex Mix        |Vertex Paint      | 
+Nome         |D                 |N                 |S                 | UV               |V Mix             |V P               | 
 -------------|------------------|------------------|------------------|------------------|------------------|------------------|   
 grsD         |:white_check_mark:|                  |                  |                  |                  |                  |
 grsD_VM      |:white_check_mark:|                  |                  |                  |:white_check_mark:|                  |
