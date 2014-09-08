@@ -15,6 +15,33 @@ Ogni materiale ha la possibilità di modificare alcune proprietà di default, er
 * [polygon_mode](http://www.ogre3d.org/docs/manual/manual_16.html#polygon_005fmode) default
 
 ***
+
+### Tabella riassuntiva degli shaders
+Nome         |Diffuse           |Normal            |Specular          | UV Different     |Vertex Mix        |Vertex Paint      | 
+-------------|------------------|------------------|------------------|------------------|------------------|------------------|   
+grsD         |:white_check_mark:|                  |                  |                  |                  |                  |
+grsD_VM      |:white_check_mark:|                  |                  |                  |:white_check_mark:|                  |
+grsD_VP      |:white_check_mark:|                  |                  |                  |                  |:white_check_mark:|
+grsDN        |:white_check_mark:|:white_check_mark:|                  |                  |                  |                  |
+grsDN_VM     |:white_check_mark:|:white_check_mark:|                  |                  |:white_check_mark:|                  |
+grsDN_VP     |:white_check_mark:|:white_check_mark:|                  |                  |                  |:white_check_mark:|
+grsDN_UV     |:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|                  |                  |
+grsDN_UV_VM  |:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|:white_check_mark:|                  |
+grsDN_UV_VP  |:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|                  |:white_check_mark:|
+grsDS        |:white_check_mark:|                  |:white_check_mark:|                  |                  |                  |
+grsDS_VM     |:white_check_mark:|                  |:white_check_mark:|                  |:white_check_mark:|                  |
+grsDS_VP     |:white_check_mark:|                  |:white_check_mark:|                  |                  |:white_check_mark:|
+grsDS_UV     |:white_check_mark:|                  |:white_check_mark:|:white_check_mark:|                  |                  |
+grsDS_UV_VM  |:white_check_mark:|                  |:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |
+grsDS_UV_VP  |:white_check_mark:|                  |:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|
+grsDNS       |:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |                  |                  |
+grsDNS_VM    |:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|                  |
+grsDNS_VP    |:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |                  |:white_check_mark:|
+grsDNS_UV    |:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |                  |
+grsDNS_UV_VM |:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |
+grsDNS_UV_VP |:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|
+
+
 Negli esempi utilizzo queste textures qui:
 > grazie a http://awesometextures.blogspot.it/
 
