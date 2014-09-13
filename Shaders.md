@@ -22,6 +22,7 @@ Nome         |:+1:|D                 |N                 |S                 | UV 
 grsD         |:+1:|:white_check_mark:|                  |                  |                  |                  |                  |
 grsD_VM      |:+1:|:white_check_mark:|                  |                  |                  |:white_check_mark:|                  |
 grsD_VP      |:+1:|:white_check_mark:|                  |                  |                  |                  |:white_check_mark:|
+grsD_UV_VM   |:+1:|:white_check_mark:|                  |                  |:white_check_mark:|                  |:white_check_mark:|
 grsDN        |:+1:|:white_check_mark:|:white_check_mark:|                  |                  |                  |                  |
 grsDN_VM     |:+1:|:white_check_mark:|:white_check_mark:|                  |                  |:white_check_mark:|                  |
 grsDN_VP     |:+1:|:white_check_mark:|:white_check_mark:|                  |                  |                  |:white_check_mark:|
