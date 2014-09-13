@@ -27,19 +27,19 @@ grsDN_VM     |:+1:|:white_check_mark:|:white_check_mark:|                  |    
 grsDN_VP     |:+1:|:white_check_mark:|:white_check_mark:|                  |                  |                  |:white_check_mark:|
 grsDN_UV     |:+1:|:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|                  |                  |
 grsDN_UV_VM  |    |:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|:white_check_mark:|                  |
-grsDN_UV_VP  |    |:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|                  |:white_check_mark:|
+grsDN_UV_VP  |:+1:|:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|                  |:white_check_mark:|
 grsDS        |:+1:|:white_check_mark:|                  |:white_check_mark:|                  |                  |                  |
-grsDS_VM     |    |:white_check_mark:|                  |:white_check_mark:|                  |:white_check_mark:|                  |
+grsDS_VM     |:+1:|:white_check_mark:|                  |:white_check_mark:|                  |:white_check_mark:|                  |
 grsDS_VP     |:+1:|:white_check_mark:|                  |:white_check_mark:|                  |                  |:white_check_mark:|
 grsDS_UV     |:+1:|:white_check_mark:|                  |:white_check_mark:|:white_check_mark:|                  |                  |
 grsDS_UV_VM  |    |:white_check_mark:|                  |:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |
-grsDS_UV_VP  |    |:white_check_mark:|                  |:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|
+grsDS_UV_VP  |:+1:|:white_check_mark:|                  |:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|
 grsDNS       |:+1:|:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |                  |                  |
-grsDNS_VM    |    |:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|                  |
+grsDNS_VM    |:+1:|:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|                  |
 grsDNS_VP    |:+1:|:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |                  |:white_check_mark:|
 grsDNS_UV    |:+1:|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |                  |
 grsDNS_UV_VM |    |:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |
-grsDNS_UV_VP |    |:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|
+grsDNS_UV_VP |:+1:|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|
 
 
 Negli esempi utilizzo queste textures qui:
