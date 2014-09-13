@@ -19,25 +19,25 @@ Ogni materiale ha la possibilità di modificare alcune proprietà di default, er
 ### Tabella riassuntiva degli shaders
 Nome         |D                 |N                 |S                 | UV               |V Mix             |V P               | 
 -------------|------------------|------------------|------------------|------------------|------------------|------------------|   
-grsD         |:white_check_mark:|                  |                  |                  |                  |                  |
+:+1:grsD         |:white_check_mark:|                  |                  |                  |                  |                  |
 grsD_VM      |:white_check_mark:|                  |                  |                  |:white_check_mark:|                  |
 grsD_VP      |:white_check_mark:|                  |                  |                  |                  |:white_check_mark:|
-grsDN        |:white_check_mark:|:white_check_mark:|                  |                  |                  |                  |
+:+1:grsDN        |:white_check_mark:|:white_check_mark:|                  |                  |                  |                  |
 grsDN_VM     |:white_check_mark:|:white_check_mark:|                  |                  |:white_check_mark:|                  |
 grsDN_VP     |:white_check_mark:|:white_check_mark:|                  |                  |                  |:white_check_mark:|
 grsDN_UV     |:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|                  |                  |
 grsDN_UV_VM  |:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|:white_check_mark:|                  |
 grsDN_UV_VP  |:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|                  |:white_check_mark:|
-grsDS        |:white_check_mark:|                  |:white_check_mark:|                  |                  |                  |
+:+1:grsDS        |:white_check_mark:|                  |:white_check_mark:|                  |                  |                  |
 grsDS_VM     |:white_check_mark:|                  |:white_check_mark:|                  |:white_check_mark:|                  |
 grsDS_VP     |:white_check_mark:|                  |:white_check_mark:|                  |                  |:white_check_mark:|
 grsDS_UV     |:white_check_mark:|                  |:white_check_mark:|:white_check_mark:|                  |                  |
 grsDS_UV_VM  |:white_check_mark:|                  |:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |
 grsDS_UV_VP  |:white_check_mark:|                  |:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|
-grsDNS       |:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |                  |                  |
+:+1:grsDNS       |:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |                  |                  |
 grsDNS_VM    |:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|                  |
 grsDNS_VP    |:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |                  |:white_check_mark:|
-grsDNS_UV    |:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |                  |
+:+1:grsDNS_UV    |:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |                  |
 grsDNS_UV_VM |:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |
 grsDNS_UV_VP |:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|
 
