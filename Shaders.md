@@ -22,24 +22,24 @@ Ogni materiale ha la possibilità di modificare alcune proprietà di default, er
 1  |grsD         |:+1:|:white_check_mark:|                  |                  |                  |                  |                  |
 2  |grsD_VM      |:+1:|:white_check_mark:|                  |                  |                  |:white_check_mark:|                  |
 3  |grsD_VP      |:+1:|:white_check_mark:|                  |                  |                  |                  |:white_check_mark:|
-4  |grsD_UV_VM   |:+1:|:white_check_mark:|                  |                  |:white_check_mark:|                  |:white_check_mark:|
+4  |grsD_UV_VM   |:+1:|:white_check_mark:|                  |                  |:white_check_mark:|:white_check_mark:|                  |
 5  |grsDN        |:+1:|:white_check_mark:|:white_check_mark:|                  |                  |                  |                  |
 6  |grsDN_VM     |:+1:|:white_check_mark:|:white_check_mark:|                  |                  |:white_check_mark:|                  |
 7  |grsDN_VP     |:+1:|:white_check_mark:|:white_check_mark:|                  |                  |                  |:white_check_mark:|
 8  |grsDN_UV     |:+1:|:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|                  |                  |
-9  |grsDN_UV_VM  |    |:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|:white_check_mark:|                  |
+9  |grsDN_UV_VM  |:+1:|:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|:white_check_mark:|                  |
 10 |grsDN_UV_VP  |:+1:|:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|                  |:white_check_mark:|
 11 |grsDS        |:+1:|:white_check_mark:|                  |:white_check_mark:|                  |                  |                  |
 12 |grsDS_VM     |:+1:|:white_check_mark:|                  |:white_check_mark:|                  |:white_check_mark:|                  |
 13 |grsDS_VP     |:+1:|:white_check_mark:|                  |:white_check_mark:|                  |                  |:white_check_mark:|
 14 |grsDS_UV     |:+1:|:white_check_mark:|                  |:white_check_mark:|:white_check_mark:|                  |                  |
-15 |grsDS_UV_VM  |    |:white_check_mark:|                  |:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |
+15 |grsDS_UV_VM  |:+1:|:white_check_mark:|                  |:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |
 16 |grsDS_UV_VP  |:+1:|:white_check_mark:|                  |:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|
 17 |grsDNS       |:+1:|:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |                  |                  |
 18 |grsDNS_VM    |:+1:|:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|                  |
 19 |grsDNS_VP    |:+1:|:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |                  |:white_check_mark:|
 20 |grsDNS_UV    |:+1:|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |                  |
-21 |grsDNS_UV_VM |    |:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |
+21 |grsDNS_UV_VM |:+1:|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |
 22 |grsDNS_UV_VP |:+1:|:white_check_mark:|:white_check_mark:|:white_check_mark:|:white_check_mark:|                  |:white_check_mark:|
 
 
