@@ -9,13 +9,13 @@ Dentro la cartella del tracciato c'è questa seguente struttura:
 * :open_file_folder: [[collisions|tracks#collisions]]
 * :open_file_folder: [[textures|tracks#textures]]
 * :open_file_folder: [[layoutX|tracks#layoutx]]
- * :open_file_folder: [[collisions|tracks#collisions]]
+ * :open_file_folder: [[collisions|tracks#collisions-1]]
  * :page_facing_up: [[layout.xml|tracks#layoutxml]]
  * :page_facing_up: [[graphics.grog|tracks#graphicsgrog]]
  * :page_facing_up: [[graphics.mat|tracks#graphicsmat]]
 * :page_facing_up: [[track.xml|tracks#trackxml]]
-* :page_facing_up: [[graphics.grog|tracks#graphicsgrog]]
-* :page_facing_up: [[graphics.mat|tracks#graphicsmat]]
+* :page_facing_up: [[graphics.grog|tracks#graphicsgrog-1]]
+* :page_facing_up: [[graphics.mat|tracks#graphicsmat-1]]
 
 ## meshes
 Cartella dove sono contenute tutte le mesh grafiche del tracciato
@@ -32,7 +32,9 @@ Cartella dove sono contenute tutte le textures del tracciato
 
 ### layout.xml
 
+### graphics.grog
 
+### graphics.mat
 
 ## track.xml
 
