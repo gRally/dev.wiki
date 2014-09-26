@@ -6,23 +6,25 @@ Sotto la cartella *Data\Tracks\* si ha una cartella per ogni singolo tracciato.
 
 Dentro la cartella del tracciato c'è questa seguente struttura:
 * :open_file_folder: [[meshes|tracks#meshes]]
- * :page_facing_up: [[collision.mesh|tracks#collisionmesh]]
- * :page_facing_up: [[collisionX.mesh|tracks#collisionxmesh]]
+* :open_file_folder: [[collisions|tracks#collisions]]
 * :open_file_folder: [[textures|tracks#textures]]
 * :open_file_folder: [[layoutX|tracks#layoutx]]
+ * :open_file_folder: [[collisions|tracks#collisions]]
  * :page_facing_up: [[layout.xml|tracks#layoutxml]]
+ * :page_facing_up: [[graphics.grog|tracks#graphicsgrog]]
+ * :page_facing_up: [[graphics.mat|tracks#graphicsmat]]
 * :page_facing_up: [[track.xml|tracks#trackxml]]
-* :page_facing_up: [[trackDriveable.mat|tracks#trackdriveablemat]]
-* :page_facing_up: [[trackGraphics.grog|tracks#trackgraphicsgrog]]
-* :page_facing_up: [[trackGraphics.mat|tracks#trackgraphicsmat]]
+* :page_facing_up: [[graphics.grog|tracks#graphicsgrog]]
+* :page_facing_up: [[graphics.mat|tracks#graphicsmat]]
 
 ## meshes
+Cartella dove sono contenute tutte le mesh grafiche del tracciato
 
-### collision.mesh
-
-### collisionX.mesh
+## collisions
+Cartella dove sono contenute tutte le mesh fisiche base del tracciato 
 
 ## textures
+Cartella dove sono contenute tutte le textures del tracciato
 
 ## layoutX
 
@@ -30,8 +32,6 @@ Dentro la cartella del tracciato c'è questa seguente struttura:
 
 ## track.xml
 
-## trackDriveable.mat
+## graphics.grog
 
-## trackGraphics.grog
-
-## trackGraphics.mat
+## graphics.mat
