@@ -12,9 +12,9 @@ Dentro la cartella del tracciato c'è questa seguente struttura:
 * :open_file_folder: [[layoutX|tracks#layoutx]]
  * :page_facing_up: [[layout.xml|tracks#layoutxml]]
 * :page_facing_up: [[track.xml|tracks#trackxml]]
-* :page_facing_up: [[trackDriveable.mat|tracks#trackDriveablemat]]
-* :page_facing_up: [[trackGraphics.grog|tracks#trackGraphicsgrog]]
-* :page_facing_up: [[trackGraphics.mat|tracks#trackGraphicsmat]]
+* :page_facing_up: [[trackDriveable.mat|tracks#trackdriveablemat]]
+* :page_facing_up: [[trackGraphics.grog|tracks#trackgraphicsgrog]]
+* :page_facing_up: [[trackGraphics.mat|tracks#trackgraphicsmat]]
 
 ## meshes
 
