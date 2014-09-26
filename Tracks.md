@@ -5,19 +5,28 @@ Sotto la cartella *Data\Tracks\* si ha una cartella per ogni singolo tracciato.
 :warning: Il nome **non** deve contenere spazi.
 
 Dentro la cartella del tracciato c'è questa seguente struttura:
-* :file_folder: [[meshes|tracks#meshes]]
-* :file_folder: [[textures|tracks#textures]]
-* :file_folder: [[layout0|tracks#layout0]]
-* :page_facing_up: [[track.xml|tracks#track.xml]]
-* :page_facing_up: [[trackDriveable.mat|tracks#trackDriveable.mat]]
-* :page_facing_up: [[trackGraphics.grog|tracks#trackGraphics.grog]]
-* :page_facing_up: [[trackGraphics.mat|tracks#trackGraphics.mat]]
+* :open_file_folder: [[meshes|tracks#meshes]]
+ * :page_facing_up: [[collision.mesh|tracks#collisionmesh]]
+ * :page_facing_up: [[collisionX.mesh|tracks#collisionxmesh]]
+* :open_file_folder: [[textures|tracks#textures]]
+* :open_file_folder: [[layoutX|tracks#layoutx]]
+ * :page_facing_up: [[layout.xml|tracks#layoutxml]]
+* :page_facing_up: [[track.xml|tracks#trackxml]]
+* :page_facing_up: [[trackDriveable.mat|tracks#trackDriveablemat]]
+* :page_facing_up: [[trackGraphics.grog|tracks#trackGraphicsgrog]]
+* :page_facing_up: [[trackGraphics.mat|tracks#trackGraphicsmat]]
 
 ## meshes
 
+### collision.mesh
+
+### collisionX.mesh
+
 ## textures
 
-## layout0
+## layoutX
+
+### layout.xml
 
 ## track.xml
 
