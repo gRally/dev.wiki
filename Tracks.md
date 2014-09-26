@@ -12,7 +12,7 @@ Dentro la cartella del tracciato c'è questa seguente struttura:
 * :open_file_folder: [[textures|tracks#textures]]
 * :open_file_folder: [[layoutX|tracks#layoutx]]
  * :open_file_folder: [[collisions|tracks#collisions-1]]
-  * :page_facing_up: [[collision.mat|tracks#collisionmat-1]]
+   * :page_facing_up: [[collision.mat|tracks#collisionmat-1]]
  * :page_facing_up: [[layout.xml|tracks#layoutxml]]
  * :page_facing_up: [[graphics.grog|tracks#graphicsgrog]]
  * :page_facing_up: [[graphics.mat|tracks#graphicsmat]]
