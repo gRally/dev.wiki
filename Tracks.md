@@ -2,6 +2,7 @@ promemoria per la creazione dei tracciati.
 
 # FileSystem
 Sotto la cartella *Data\Tracks\* si ha una cartella per ogni singolo tracciato.
+
 :warning: Il nome **non** deve contenere spazi.
 
 Dentro la cartella del tracciato c'è questa seguente struttura:
@@ -27,17 +28,25 @@ Cartella dove sono contenute tutte le mesh fisiche base del tracciato
 Cartella dove sono contenute tutte le textures del tracciato
 
 ## layoutX
+Sottocartella relativa al layout *(almeno il layout0 deve esserci)*
 
 ### collisions
+Cartella dove sono contenute tutte le mesh fisiche relative al layout
 
 ### layout.xml
+File di configurazione del layout
 
 ### graphics.grog
+File contenente le mesh di riferimento per la parte grafica aggiuntiva del layout
 
 ### graphics.mat
+File contenente i materiali per la parte grafica aggiuntiva del layout
 
 ## track.xml
+File di configurazione del tracciato
 
 ## graphics.grog
+File contenente le mesh di riferimento per la parte grafica del tracciato
 
 ## graphics.mat
+File contenente i materiali per la parte grafica del tracciato
