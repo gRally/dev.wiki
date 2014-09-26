@@ -16,7 +16,6 @@ Dentro la cartella del tracciato c'è questa seguente struttura:
  * :page_facing_up: [[layout.xml|tracks#layoutxml]]
  * :page_facing_up: [[graphics.grog|tracks#graphicsgrog]]
  * :page_facing_up: [[graphics.mat|tracks#graphicsmat]]
-* :page_facing_up: [[track.xml|tracks#trackxml]]
 * :page_facing_up: [[graphics.grog|tracks#graphicsgrog-1]]
 * :page_facing_up: [[graphics.mat|tracks#graphicsmat-1]]
 
@@ -49,9 +48,6 @@ File contenente le mesh di riferimento per la parte grafica aggiuntiva del layou
 
 ### graphics.mat
 File contenente i materiali per la parte grafica aggiuntiva del layout
-
-## track.xml
-File di configurazione del tracciato
 
 ## graphics.grog
 File contenente le mesh di riferimento per la parte grafica del tracciato
