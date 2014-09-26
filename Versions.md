@@ -1,0 +1,1 @@
+Promemoria per capire il numero delle versioni di gRally:
