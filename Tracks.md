@@ -28,7 +28,11 @@ Cartella dove sono contenute tutte le textures del tracciato
 
 ## layoutX
 
+### collisions
+
 ### layout.xml
+
+
 
 ## track.xml
 
