@@ -6,51 +6,50 @@ Sotto la cartella *Data\Tracks\* si ha una cartella per ogni singolo tracciato.
 :warning: Il nome **non** deve contenere spazi.
 
 Dentro la cartella del tracciato c'è questa seguente struttura:
-* :open_file_folder: [[meshes|tracks#meshes]]
 * :open_file_folder: [[collisions|tracks#collisions]]
- * :page_facing_up: [[collision.mat|tracks#collisionmat]]
-* :open_file_folder: [[textures|tracks#textures]]
 * :open_file_folder: [[layoutX|tracks#layoutx]]
- * :open_file_folder: [[collisions|tracks#collisions-1]]
-   * :page_facing_up: [[collision.mat|tracks#collisionmat-1]]
- * :page_facing_up: [[layout.xml|tracks#layoutxml]]
- * :page_facing_up: [[graphics.grog|tracks#graphicsgrog]]
- * :page_facing_up: [[graphics.mat|tracks#graphicsmat]]
-* :page_facing_up: [[graphics.grog|tracks#graphicsgrog-1]]
-* :page_facing_up: [[graphics.mat|tracks#graphicsmat-1]]
+* :open_file_folder: [[meshes|tracks#meshes]]
+* :open_file_folder: [[textures|tracks#textures]]
+* :page_facing_up: graphics.grog
+* :page_facing_up: graphics.mat
+* :page_facing_up: track.xml
+
+La scena grafica è elencata nel file **graphics.grog**, mentre la collisione base è elencata nel file **track.xml** insieme ai materiali fisici.
+
+## collisions
+Dentro questa cartella c'è tutto il necessario per la collisione base del tracciato:
+
+### :page_facing_up: *.mesh
+Files mesh contenenti il 3d delle collisioni.
+
+:warning: La collisione *'principale'* cioè quella dove le ruote hanno il contatto in condizioni normali *(nel 90% dei casi la strada quindi)'* deve risiedere su un'unica mesh con i vertici weldati.
+
+### :page_facing_up: collisions.mat
+Elenco dei materiali usati per la collisione.
+
+:warning: Questo files sarà soggetto a modifiche per la gestione futura dei materiali delle collisioni.
 
 ## meshes
 Cartella dove sono contenute tutte le mesh grafiche del tracciato
 
-## collisions
-Cartella dove sono contenute tutte le mesh fisiche base del tracciato 
-
-### collision.mat
-File contenente i materiali fisici per la parte fisica base del tracciato
-
 ## textures
-Cartella dove sono contenute tutte le textures del tracciato
+Cartella dove sono contenute tutte le textures del tracciato.
+
+Sono contenute qui anche le textures relative agli oggetti grafici di ogni layout
 
 ## layoutX
 Sottocartella relativa al layout *(almeno il layout0 deve esserci)*
+* :open_file_folder: collisions
+* :open_file_folder: meshes
+* :page_facing_up: graphics.grog
+* :page_facing_up: graphics.mat
+* :page_facing_up: layout.xml
 
-### collisions
-Cartella dove sono contenute tutte le mesh fisiche aggiuntive relative al layout
+Ogni layout aggiunge alla scena principale sia collisioni fisiche sia elementi grafici.
 
-#### collision.mat
-File contenente i materiali fisici per la parte fisica aggiuntiva del layout
+Le collisioni fisiche dentro ogni singolo layout dovrebbero limitarsi ai blocchi del percorso *(esempio: un layout ad un incrocio svolta a sinistra e l'altro a destra, in questo caso la collisione fisica del layout è il muro invisibile che blocca la strada **non** da percorrere)*.
 
-### layout.xml
-File di configurazione del layout
+Gli elementi grafici sono, come per la scena principale, elencati nel **graphics.grog** e salvati nella sottocartella **meshes**.
+Questi, come per le collisioni fisiche dovrebbero limitarsi alla rappresentazione grafica del blocco del percorso *(nell'esempio precedente, delle balle di paglia, transenne, jersey per far vedere al pilota dove **non** si deve passare)** e alle mesh di inizio e fine prova *(tavolino dei commissari, ecc...)*.
 
-### graphics.grog
-File contenente le mesh di riferimento per la parte grafica aggiuntiva del layout
-
-### graphics.mat
-File contenente i materiali per la parte grafica aggiuntiva del layout
-
-## graphics.grog
-File contenente le mesh di riferimento per la parte grafica del tracciato
-
-## graphics.mat
-File contenente i materiali per la parte grafica del tracciato
+Dentro il file **layout.xml** è contenuta la spline che rappresenta il percorso, le camere per i replay, la configurazione della scena *(cielo, nebbia, environment)* e per il momento i materiali fisici.
