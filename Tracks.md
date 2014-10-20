@@ -53,3 +53,10 @@ Gli elementi grafici sono, come per la scena principale, elencati nel **graphics
 Questi, come per le collisioni fisiche dovrebbero limitarsi alla rappresentazione grafica del blocco del percorso *(nell'esempio precedente, delle balle di paglia, transenne, jersey per far vedere al pilota dove **non** si deve passare)** e alle mesh di inizio e fine prova *(tavolino dei commissari, ecc...)*.
 
 Dentro il file **layout.xml** è contenuta la spline che rappresenta il percorso, le camere per i replay, la configurazione della scena *(cielo, nebbia, environment)* e per il momento i materiali fisici.
+
+
+# Per esportare singoli oggetti
+* Esportare l'oggetto (o gli oggetti) da testare nell'editor scegliendo il layer d'esportazione "Main".
+* Esportare una mesh qualsiasi scegliendo il layer d'esportazione "Main" con il flag "Collision" selezionato.
+* Esportare un oggetto fittizio (con materiale associato e mappatura) scegliendo il layer d'esportazione "Layout0".
+* Esportare una spline qualsiasi scegliendo il layer d'esportazione "Layout0" con il flag "Collision" selezionato.
