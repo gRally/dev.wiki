@@ -30,7 +30,7 @@ Ecco la mia idea: Creare un set di colori che rappresentano i vari materiali fis
 
 Fino a qui è esattamente uguale ad adesso ma con il fatto che si ha tutto doppio...
 
-Il passaggio successivo è quello appunto di avere le textures non con il singolo colore *(tutto verde per l'erba, ecc...)* ma riprendere quello che si faceva con rbr per poter caratterizzare ai minimi termini la fisica.
+Il passaggio successivo è quello appunto di avere le textures non con il singolo colore *(tutto verde per l'erba, ecc...)* ma riprendere quello che si [faceva con rbr](#reminiscenze-di-rbr)  per poter caratterizzare ai minimi termini la fisica.
 
 Riprendendo un vecchio pezzo di gRally, in questo modo si può usare un canale delle textures *(ne abbiamo addirittura 4!)* per gestire un bump fisico, fratellastro delle normal map, ma che incide sulla fisica della strada, e poi anche altre cose.
 
