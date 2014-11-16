@@ -1,6 +1,12 @@
 piccolo elenco degli shaders:
 
-### Premessa
+### Premesse
+
+Sono supportati al massimo 6 canali UVmap.
+
+Per "colorare" le texture di base con il Vertex Paint occorre utilizzare una mappa "Composite" con il layer di base della texture e un layer aggiuntivo con una mappa "Vertex Color" applicata.
+La mappa "Composite" deve contenere nel nome il suffisso "mul" (Esempio: "asfalto_mul" o semplicemente "mul")
+
 Ogni materiale ha la possibilità di modificare alcune proprietà di default, ereditati dalle proprietà standard di Ogre:
  
 * [ambient](http://www.ogre3d.org/docs/manual/manual_16.html#ambient) 1 1 1
