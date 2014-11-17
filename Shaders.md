@@ -9,6 +9,7 @@ La mappa "Composite" deve contenere nel nome il suffisso "mul" o "add" (Esempio:
 - "mul" per moltiplicare la mappa di vertex paint su quella sottostante
 - "add" per aggiungere la mappa di vertex paint su quella sottostante 
 
+
 Ogni materiale ha la possibilità di modificare alcune proprietà di default, ereditati dalle proprietà standard di Ogre:
  
 * [ambient](http://www.ogre3d.org/docs/manual/manual_16.html#ambient) 1 1 1
