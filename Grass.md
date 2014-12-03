@@ -40,7 +40,7 @@ il **gTrackEditor** oltre a generare le mappe, genera o modifica il file **objec
 
 * **name**: il nome, di default è quello che abbiamo scritto nel messagebox, ma si può anche cambiare.
 * **material**: il materiale del ciuffo d'erba, di default mette **grmGrassWhite** che è il ciuffo bianco, che viene poi colorato in base alla mappa.
-* **page**: la dimensione della pagina: 25 significa che runtime vengono generati n quadrati di 25mq per volta. più il numero è basso più la scena viene dettagliata, anche come diversità di densità, ma vengono anche create tante pagine, più il numero è alto, più ci impiega tempo a generare l'erba e la scena viene meno dettagliata ma si hanno meno pagine da gestire. :warning: da trovare i valori corretti.
+* **page**: la dimensione della pagina: 25 significa che runtime vengono generati n quadrati di 25mq per volta. più il numero è basso più la scena viene dettagliata, anche come diversità di densità, ma vengono anche create tante pagine, più il numero è alto, più ci impiega tempo a generare l'erba e la scena viene meno dettagliata ma si hanno meno pagine da gestire. :warning: **da trovare i valori corretti**.
 * **useColorMap**: se true l'erba viene colorata in base al colore della mappa.
 * **densityMap**: il prefisso delle mappe *(il nome scritto nel messagebox che poi è il prefisso dei files png)*.
 * **density**: il numero di erba a metro quadro. Questo valore può venire ridotto in base alla trasparenza: se ad esempio ho un pezzo con trasparenza al 50% e density=1, ottengo per quel riquadro una densità di 0.5, sempre che la pagina in questione stia dentro il riquadro con trasparenza al 50%.
