@@ -12,9 +12,9 @@ Esempio:
 - nome dell'oggetto nel programma di modellazione "albero"
 - aggiungo il suffisso "_nsh": "albero" + "_nsh" = "albero_nsh"
 - esporto e nel file (per esempio) graphics.grog troverò:
-<node name="albero_nsh" id="4" isTarget="false">
-  <entity name="albero_nsh" id="5" meshFile="meshes/albero_nsh.mesh" castShadows="false" />
-</node>
+
+  entity name="albero_nsh" id="5" meshFile="meshes/albero_nsh.mesh" castShadows="false" 
+
 
 
 
