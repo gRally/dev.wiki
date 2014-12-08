@@ -14,7 +14,7 @@ Esempio:
 </node>
 
 
-# ** Definire un materiale "decal"**
+# **Definire un materiale "decal" **
 Un materiale "decal" lo si imposta usando il prefisso "dcl_" davanti al nome del materiale.
 Questo materiale non genera ombre.
 Esempio: 
