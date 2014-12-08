@@ -2,6 +2,8 @@ Per abilitare alcune caratteristiche particolari, occorre usare alcuni prefissi/
 
 Di seguito alcuni prefissi/suffissi attualmente utilizzabili.
 
+
+
 **Disabilitare la generazione dell'ombra proiettata ( Cast shadows ON/OFF)**
 
 Per disabilitare il "cast shadows" di uno oggetto occorre aggiungere al nome della mesh il suffisso "_nsh".
@@ -16,6 +18,7 @@ Esempio:
 
 
 **Definire un materiale "decal"**
+
 Un materiale "decal" lo si imposta usando il prefisso "dcl_" davanti al nome del materiale.
 Questo materiale non genera ombre.
 Esempio: 
@@ -23,6 +26,7 @@ Esempio:
 - aggiungo il prefisso "dcl_": "dcl_" + "erba_bruciata" = "dcl_erba_bruciata"
 
 **Definire la modalità di miscelazione tra due mappe per i materiali associati agli oggetti che usino il "Vertex Paint" come sistema di miscelazione.**
+
 Una volta "dipinto" l'oggetto con il modificatore "Vertex Paint", si può definire con quale modalità la mappa di Vertex Color deve miscelarsi con la mappa di base.
 Per fare questo occorre utilizzare una mappa "Composite" con la mappa di base sul layer 0, si aggiunge un layer e si assegna una nuova mappa "Vertex Color".
 A questo punto occorre definire se la mappa "Vertex Color" deve essere "aggiunta" o "moltiplicata" alla texture di base.
