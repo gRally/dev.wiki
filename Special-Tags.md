@@ -17,6 +17,7 @@ Esempio:
 </node>
 
 
+
 **Definire un materiale "decal"**
 
 Un materiale "decal" lo si imposta usando il prefisso "dcl_" davanti al nome del materiale.
@@ -24,6 +25,9 @@ Questo materiale non genera ombre.
 Esempio: 
 - nome del materiale nel Material editor "erba_bruciata"
 - aggiungo il prefisso "dcl_": "dcl_" + "erba_bruciata" = "dcl_erba_bruciata"
+
+
+
 
 **Definire la modalità di miscelazione tra due mappe per i materiali associati agli oggetti che usino il "Vertex Paint" come sistema di miscelazione.**
 
