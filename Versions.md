@@ -15,7 +15,8 @@ Il secondo numero indica la versione minore, ma già con cambi sostanziali.
 
 Nel caso della versione 0.x.x.x *(test)* possiam avere:
 * **0.1.x.x** α: versione interna utilizzata solo da noi sviluppatori/modellatori per far vedere al mondo che esistiamo
-* **0.2.x.x** β: versione pubblica limitata: inizio dei test aprendo le porte ad un numero limitato di tester.
+* **0.2.x.x** BB done: la prova Baitoni Bondone completata.
+* **0.3.x.x** β: versione pubblica limitata: inizio dei test aprendo le porte ad un numero limitato di tester.
  
 ## Revision (x.x.3.x)
 Il terzo numero indica la revisione, intesa come modifica già importante relativa alla versione minor elencata sopra.
