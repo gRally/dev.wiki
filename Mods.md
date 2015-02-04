@@ -3,9 +3,9 @@ Guida per la creazione di un Mod.
 > :warning: Al momento per mod si intende la creazione di una vettura o di un tracciato.
 
 ### Installazione del programma per creare i mods
-1. Scaricare il programma **[gModsCreator v1.0.5513.21781](bin\gModsCreator.rar)**.
+1. Scaricare il programma **[gModsCreator v1.0.5513.21781](bin/gModsCreator.rar)**.
 2. Scompattarlo in qualsiasi cartella.
-![](img\gModsCreator.png)
+![](img/gModsCreator.png)
 
 
 ### Creazione di un mod:
