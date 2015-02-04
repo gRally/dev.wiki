@@ -1,3 +1,30 @@
+Mod creation guide.
+
+> :warning: For the time being, with "mod" we refer to the creation of a car or of a special stage.
+
+### Mod creator software setup
+1. Download the software **[gModsCreator v1.0.5513.21781](bin/gModsCreator.rar)**.
+2. Unpack it in a folder you have chosen.
+![](img/gModsCreator.png)
+
+### Create a mod:
+1. Start the software **gModsCreator**.
+2. Click on `File->New Package` and select the files where you're going to save all the settings *(Please note that this has not to be inside the mod folder)*.
+3. Select the folder where the mod has been created.
+4. Fill the data automatically inserted such as description, author and the web address where the files will be uploaded also in case of updates. In case of **FTP** server, insert the root path where you're going to upload the packages; in case you're storing the package in **Dropbox** use the path of a **Public** subfolder: example : https://dl.dropboxusercontent.com/u/205697/Baitoni_Bondone
+5. Click on `File->Create  Package` in order to create the `.nupkg` file inside the `Packages` folder.
+6. Click on `File->Publish` to publish under `Releases\mod name` folder the file **Setup.exe** that will be used to install the mod and the `.nupkg` files, as well as the `RELEASES` file that you will have to insert in the remote folder.
+7. Once you've published the mod, the software automatically increase the release number and save the project.
+
+### Update a mod:
+1. Open the **gModsCreator** software.
+2. Click on `File->Open Package` and select the .nuspec file to open.
+3. The software opens the mod and, automatically, updates the list of the existing files inside the mod folder.
+4. Click on `File->Create  Package` to create the new `.nupkg` file inside the `Packages` folder.
+5. Click on `File->Publish` to publish, in the `Releases\mod name` folder, the **Setup.exe** file that will be used to install the mod, as well as the `.nupkg` files and the `RELEASES` file that you will have to copy in the remote folder.
+6. To make the updates available for the public, you have only to upload on the remote server the `RELEASES` and  `-delta.nupkg` files.
+7. Once published, the software automatically increase the release number and save the project.
+---
 Guida per la creazione di un Mod.
 
 > :warning: Al momento per mod si intende la creazione di una vettura o di un tracciato.
