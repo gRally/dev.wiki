@@ -24,7 +24,7 @@ Mod creation guide.
 5. Click on `File->Publish` to publish, in the `Releases\mod name` folder, the **Setup.exe** file that will be used to install the mod, as well as the `.nupkg` files and the `RELEASES` file that you will have to copy in the remote folder.
 6. To make the updates available for the public, you have only to upload on the remote server the `RELEASES` and  `-delta.nupkg` files.
 7. Once published, the software automatically increase the release number and save the project.
-8. **NON CANCELLARE** nessun file all'interno della cartella `Releases\Nome del mod` perchè serve per le versioni successive a creare i file contenenti le differenze rispetto alle versioni precedenti.
+8. NON CANCELLARE nessun file all'interno della cartella `Releases\Nome del mod` perchè serve per le versioni successive a creare i file contenenti le differenze rispetto alle versioni precedenti.
 ---
 Guida per la creazione di un Mod.
 
@@ -52,7 +52,7 @@ Per recuperare l'indirizzo è sufficiente fare così:
 5. Cliccare su `File->Create  Package` che crea il file `.nupkg` dentro la cartella `Packages`.
 6. Cliccare su `File->Publish` per pubblicare sotto la cartella `Releases\Nome del mod` il file **Setup.exe** per installare il mod e i files `.nupkg` e il file `RELEASES` da mettere poi nella cartella remota.
 7. Una volta pubblicato il programma incrementa la release e salva il progetto.
-8. **NON CANCELLARE** nessun file all'interno della cartella `Releases\Nome del mod` perchè serve per le versioni successive a creare i file contenenti le differenze rispetto alle versioni precedenti.
+8. NON CANCELLARE nessun file all'interno della cartella `Releases\Nome del mod` perchè serve per le versioni successive a creare i file contenenti le differenze rispetto alle versioni precedenti.
 
 ### Aggiornamento di un mod:
 1. Aprire il programma **gModsCreator**.
