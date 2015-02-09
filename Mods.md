@@ -3,7 +3,7 @@ Mod creation guide.
 > :warning: For the time being, with "mod" we refer to the creation of a car or of a special stage.
 
 ### Mod creator software setup
-1. Download the software **[gModsCreator v1.0.5513.21781](bin/gModsCreator.rar)**.
+1. Download the software **[gModsCreator v1.0.5514.16170](bin/gModsCreator_1.0.5514.16170)**.
 2. Unpack it in a folder you have chosen.
 ![](img/gModsCreator.png)
 
@@ -24,6 +24,7 @@ Mod creation guide.
 5. Click on `File->Publish` to publish, in the `Releases\mod name` folder, the **Setup.exe** file that will be used to install the mod, as well as the `.nupkg` files and the `RELEASES` file that you will have to copy in the remote folder.
 6. To make the updates available for the public, you have only to upload on the remote server the `RELEASES` and  `-delta.nupkg` files.
 7. Once published, the software automatically increase the release number and save the project.
+8. **NON CANCELLARE** nessun file all'interno della cartella `Releases\Nome del mod` perchè serve per le versioni successive a creare i file contenenti le differenze rispetto alle versioni precedenti.
 ---
 Guida per la creazione di un Mod.
 
