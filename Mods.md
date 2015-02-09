@@ -1,4 +1,4 @@
-:en: Mod creation guide.
+:gb: Mod creation guide.
 
 > :warning: For the time being, with "mod" we refer to the creation of a car or of a special stage.
 
