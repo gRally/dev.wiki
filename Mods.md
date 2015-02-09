@@ -24,8 +24,10 @@ Mod creation guide.
 5. Click on `File->Publish` to publish, in the `Releases\mod name` folder, the **Setup.exe** file that will be used to install the mod, as well as the `.nupkg` files and the `RELEASES` file that you will have to copy in the remote folder.
 6. To make the updates available for the public, you have only to upload on the remote server the `RELEASES` and  `-delta.nupkg` files.
 7. Once published, the software automatically increase the release number and save the project.
-8. NON CANCELLARE nessun file all'interno della cartella `Releases\Nome del mod` perchè serve per le versioni successive a creare i file contenenti le differenze rispetto alle versioni precedenti.
+8. **NON CANCELLARE** nessun file all'interno della cartella `Releases\Nome del mod` perchè serve per le versioni successive a creare i file contenenti le differenze rispetto alle versioni precedenti.
+
 ---
+
 Guida per la creazione di un Mod.
 
 > :warning: Al momento per mod si intende la creazione di una vettura o di un tracciato.
