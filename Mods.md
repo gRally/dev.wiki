@@ -1,4 +1,4 @@
-Mod creation guide.
+:en: Mod creation guide.
 
 > :warning: For the time being, with "mod" we refer to the creation of a car or of a special stage.
 
@@ -28,7 +28,7 @@ Mod creation guide.
 
 ---
 
-Guida per la creazione di un Mod.
+:it: Guida per la creazione di un Mod.
 
 > :warning: Al momento per mod si intende la creazione di una vettura o di un tracciato.
 
