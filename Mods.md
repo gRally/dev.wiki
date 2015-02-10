@@ -51,7 +51,7 @@ Per recuperare l'indirizzo è sufficiente fare così:
 2. Cliccare su  `File->New Package` e selezionare il file dove salvare le impostazioni *(Non deve essere nella cartella del mod)*.
 3. Selezionare la cartella dove è presente la versione del mod.
 4. Compilare i dati inseriti in automatico, come la descrizione, l'autore e soprattutto il percorso web dove saranno presenti i files per il download e soprattutto gli aggiornamenti: nel caso di server **FTP** mettere il percorso della root dove poi ci saranno i packages, nel caso di **Dropbox** mettere il percorso di una sottocartella **Public**: esempio : https://dl.dropboxusercontent.com/u/205697/Baitoni_Bondone
-5. :warning: **Il percorso deve essere corretto e presente con la creazione del mod, perchè viene salvato quando si installa il mod**
+5. :warning: **Il percorso URL deve essere corretto e presente con la creazione del mod, perchè viene salvato quando si installa il mod**
 6. Cliccare su `File->Create  Package` che crea il file `.nupkg` dentro la cartella `Packages`.
 7. Cliccare su `File->Publish` per pubblicare sotto la cartella `Releases\Nome del mod` il file **Setup.exe** per installare il mod e i files `.nupkg` e il file `RELEASES` da mettere poi nella cartella remota.
 8. Una volta pubblicato il programma incrementa la release e salva il progetto.
