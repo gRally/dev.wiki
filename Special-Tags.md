@@ -37,3 +37,6 @@ A questo punto occorre definire se la mappa "Vertex Color" deve essere "aggiunta
 Per fare questo scrivere il prefisso "add_" o "mul_" nel nome della mappa "Composite".
 
 
+**Disabilitare la possibilità di ricevere le ombre**
+Individuare nel file "graphics.mat" il materiale assegnato all'oggetto (o agli oggetti) al quale vogliamo togliere la possibilità di ricevere ombre.
+Aggiungere nella definizione del materiale il seguente codice:   receives_shadows false
