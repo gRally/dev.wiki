@@ -38,5 +38,13 @@ Per fare questo scrivere il prefisso "add_" o "mul_" nel nome della mappa "Compo
 
 
 **Disabilitare la possibilità di ricevere le ombre**
+
 Individuare nel file "graphics.mat" il materiale assegnato all'oggetto (o agli oggetti) al quale vogliamo togliere la possibilità di ricevere ombre.
 Aggiungere nella definizione del materiale il seguente codice:   receives_shadows false
+
+
+
+**Abilitare l'opzione 2 Sided**
+
+Individuare nel file "graphics.mat" il materiale assegnato all'oggetto (o agli oggetti) al quale vogliamo abilitare l'opzione 2 Sided.
+Aggiungere nella definizione del materiale il seguente codice:   cull_hardware none
