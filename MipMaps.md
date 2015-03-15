@@ -1,5 +1,8 @@
 breve descrizione delle mipmaps:
 
+E' possibile modificare come l'engine sceglie i livelli di mipmap usando, all'interno della definzione del singolo materiale, l'opzione "mipmap_bias <value>"
+Numeri negativi forza l'engine grafico a scegliere livelli di mipmap più grandi, numeri positivi forza a livelli di mipmap più piccoli. 
+
 dal file render.ini è possibile modificare le impostazioni grafiche delle mipmaps:
 
 ```ini
