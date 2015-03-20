@@ -3,7 +3,7 @@
 > :warning: For the time being, with "mod" we refer to the creation of a car or of a special stage.
 
 ### Mod creator software setup
-1. Download the software **[gModsCreator v1.0.5541.31645](bin/gModsCreator_1.0.5541.31645.rar)**.
+1. Download the software **[gModsCreator v1.0.5557.17395](bin/gModsCreator_1.0.5557.17395.rar)**.
 2. Unpack it in a folder you have chosen.
 ![](img/gModsCreator.png)
 
@@ -33,7 +33,7 @@
 > :warning: Al momento per mod si intende la creazione di una vettura o di un tracciato.
 
 ### Installazione del programma per creare i mods
-1. Scaricare il programma **[gModsCreator v1.0.5541.31645](bin/gModsCreator_1.0.5541.31645.rar)**.
+1. Scaricare il programma **[gModsCreator v1.0.5557.17395](bin/gModsCreator_1.0.5557.17395.rar)**.
 2. Scompattarlo in qualsiasi cartella.
 ![](img/gModsCreator.png)
 
