@@ -18,7 +18,7 @@ Lanciare unity editor e selezionare `New Project`:
 
  1. Selezionare la cartella base dove creare il progetto
  2. Selezionare il nome del progetto *(questo crea una sottocartella)*
- 3. Se si vuole inserire degli asset già acquistati o standard cliccare questo:
+ 3. Se si vogliono inserire degli asset già acquistati o standard cliccare questo:
 
 ![](img/Unity/character.png)
 Importiamo anche l'asset package `Characters`, poi vi spiego perchè :grin:
