@@ -40,7 +40,7 @@ Prima operazione da fare è salvare la scena:
 
  Ora siamo pronti ad importare il tracciato in fbx all'interno della nostra scena: come facciamo?
 
- #### Import delle mesh:
+#### Import delle mesh:
   * Trascinare la mesh .fbx dentro gli assets *(come già detto, è uguale a farlo dentro uniti o da explorer)*
 
   ![](img/Unity/Import01.png)
