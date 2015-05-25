@@ -34,5 +34,7 @@ rinominare :
 - **skid_pad_test-0.0.0** in **skid_pad_test**
 - **skid_pad_test-0.0.0.manifest** in **skid_pad_test.manifest**
 
+***
+
 Note : 
-nella cartella del tracciato deve essere presente il file il track.xml
+oltre i files generati dall'export, nella cartella del tracciato deve essere presente il file track.xml
