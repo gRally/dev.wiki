@@ -37,4 +37,4 @@ rinominare :
 ***
 
 Note : 
-oltre i files generati dall'export, nella cartella del tracciato deve essere presente il file track.xml
+oltre i files generati dall'export, nella cartella del tracciato deve essere presente il file **track.xml**
