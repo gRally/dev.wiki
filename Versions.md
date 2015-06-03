@@ -17,7 +17,8 @@ Nel caso della versione 0.x.x.x *(test)* possiam avere:
 * **0.1.x.x** α: versione interna utilizzata solo da noi sviluppatori/modellatori per far vedere al mondo che esistiamo
 * **0.2.x.x** Unity: di nuovo...
 * **0.3.x.x** BB done: la prova Baitoni Bondone completata.
-* **0.4.x.x** β: versione pubblica limitata: inizio dei test aprendo le porte ad un numero limitato di tester.
+* **0.4.x.x** Nuovo menu
+* **0.5.x.x** β: versione pubblica limitata: inizio dei test aprendo le porte ad un numero limitato di tester.
  
 ## Revision (x.x.3.x)
 Il terzo numero indica la revisione, intesa come modifica già importante relativa alla versione minor elencata sopra.
@@ -45,7 +46,8 @@ In case of the 0.x.x.x *(test)* version, we can have:
 * **0.1.x.x** α: internal version to be used only by the developer/modeller
 * **0.2.x.x** Unity: again...
 * **0.3.x.x** BB done: the Baitoni Bondone special stage completed.
-* **0.4.x.x** β: limited public version: it's the version that will be distributed to a limited number of beta tester
+* **0.4.x.x** New menu.
+* **0.5.x.x** β: limited public version: it's the version that will be distributed to a limited number of beta tester
  
 ## Revision (x.x.3.x)
 The third number is referring to the revision, in other words a significant change to the previous minor version
