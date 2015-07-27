@@ -1,4 +1,5 @@
 * [[Home]]
+* [[Issues]]
 * [[Versions]]
 * [[Mods]]
 * [[Tracks]]
