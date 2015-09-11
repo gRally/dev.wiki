@@ -4,6 +4,10 @@
  * [[Menu Manual|UserManual#menu-manual]]
  * [[InGame Manual|UserManual#ingame-manual]]
  * [[Hidden Manual|UserManual#hidden-manual]]
+* Config
+ * [[General|ConfigGrally]]
+ * [[Graphics|ConfigRender]]
+ * [[Controls|ConfigControls]]
 * [[Versions]]
 * [[Mods]]
 * [[Tracks]]
