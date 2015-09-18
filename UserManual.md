@@ -57,12 +57,28 @@ Clicking this button you're ready to watch the replay selected as wrote before.
 The pacenotes are extremely in development, and with this feature, you can create your own pacenotes doing a recce:
 To do this you need:
 
- 1. drive along the stage as slow as you reach to do all the turns without steering correction and trying to do your perfect path.
+ 1. drive along the stage as slow as you reach to do all the turns without steering correction and trying to do your perfect line.
  2. save the replay of this drive.
  3. select this replay and press the 'New Recce' button.
  4. you can see the recce and at the end you're enabled to save your own pacenotes.
 
 ## 3. Controls configuration.
+![controls](img/controls.png)
+
+In this page you need to configure your control system.
+
+:warning: If you use an analogic device *(you've checked the Use Analogic Device checkbox)*, you need to configure everything, otherwise **gRallySim** crash.
+
+If you doesn't use Analogic Device, means that you use keyboard:
+
+ * **`S`** Accelerate.
+ * **`X`** Brake.
+ * **`Q`** Gear UP.
+ * **`SPACE`** Gear DOWN.
+ * **`Z`** HandBrake.
+ * **`,`** Turn left.
+ * **`.`** Turn right.
+ * **`E`** Start Engine *(if you use manual clutch, the car engine needs to be started)**.
 
 ## 4. Config.
 This section is not working yet.
