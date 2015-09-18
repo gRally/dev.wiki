@@ -5,6 +5,15 @@ The first approach to gRally after the installation is the **Menu** *(gRally.exe
 
 > :warning: At the moment this program is extremely temporary, will not be updated except for criticals bug 'cause the next-gen Menu is on the way.
 
+Below are shown the main configs, to modify some other settings, you need to modify manually these settings. *(this is due to a work in progress situation... :innocent:)*.. the setting are stored into three different files under `..\Documents\gRally` folder
+
+> :warning: Make sure to made the changes on these files without the gRally Launcer opened, otherwise gRally launcher overwrite the file.
+
+
+ * **[[gRally.ini|ConfigGrally]]**: the main settings file.
+ * **[[render.ini|ConfigRender]]**: the graphics settings.
+ * **[[controls.ini|ConfigControls]]**: the controls settings.
+
 Here are the main sections of the menu:
 
 ![sections](img/sections.png)
@@ -12,13 +21,13 @@ Here are the main sections of the menu:
 ## 1. Login.
 ![login](img/login.png)
 
-Here you have to insert the username/password from the [gRally forum](http://forum.grally.net) to let gRally  uploads the hotlaps.
+Here you need to insert the username/password from the [gRally forum](http://forum.grally.net) to let gRally to upload the hotlaps.
 
 ## 2. Drive.
 ![drive](img/drive.png)
 
 Here is the main page of the **Menu**.
-In this page you can choose what you want to do:
+In this page you can choose what do you want to do:
 
 ### 2.1 Car selection.
 With this combobox you can choose your car *(at the moment only the 131...)*.
@@ -26,16 +35,16 @@ With this combobox you can choose your car *(at the moment only the 131...)*.
 ### 2.2 Setup.
 ![setup](img/setup.png)
 
-Here you can create/save/load setups to use ingame. At the moment you can modify only few settings according to the real settings available for that kind of (old generation) car.
+Here you can create/save/load setups to use ingame. at the moment only few settings are editable, due that the car is old and also the real car doesn't have too much settings available.
 
 ### 2.3 Paint.
 ![paint](img/paint.png)
 
-Here you can customize the look of the car. You have 2 different types of car paint: patterns and liveries:
+Here you can customize the look of the car. You have 2 different types of car paint: Patterns and liveries:
 
-Patterns: you have to choose a proper pattern and a maximum number of 4 colors *(this depends to the pattern.. usually the first pattern uses only one color for all the car chassis)* to customize the livery.
+Patterns: to paint the car you need to choose a proper pattern and a maximum number of 4 colors *(this depends to the pattern.. usually the first pattern uses only one color for all the car chassis)* to customize the livery.
 
-Liveries: opening this window, you can choose which livery use: the liveries files must be placed into `..\Documents\gRally\Cars\131\Livery`.
+Liveries: opening this window, you can choose which livery use: the liveries file must be placed into `..\Documents\gRally\Cars\131\Livery`.
 
 ### 2.4 Track selection.
 With this combobox you can choose your track to drive in.
@@ -43,7 +52,7 @@ With this combobox you can choose your track to drive in.
 The track name contains the folder of the track *(with the version after the - sign)* and the layout inside the parenthesis.
 
 ### 2.5 Drive.
-Click this button when you're ready to drive!
+Clicking this button you're ready to drive!
 
 ### 2.6 Replay selection.
 With this combobox you can choose which replay play.
@@ -84,5 +93,8 @@ If you doesn't use Analogic Device, means that you use keyboard:
 This section is not working yet.
 
 ## 5. Video Settings.
+![videosettings](img/videosettings.png)
+
+This page is useful to configure the basic graphics settings.
 
 # Ingame Manual
