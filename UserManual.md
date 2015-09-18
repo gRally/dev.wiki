@@ -12,13 +12,13 @@ Here are the main sections of the menu:
 ## 1. Login.
 ![login](img/login.png)
 
-Here you need to insert the username/password from the [gRally forum](http://forum.grally.net) to let gRally to upload the hotlaps.
+Here you have to insert the username/password from the [gRally forum](http://forum.grally.net) to let gRally  uploads the hotlaps.
 
 ## 2. Drive.
 ![drive](img/drive.png)
 
 Here is the main page of the **Menu**.
-In this page you can choose what do you want to do:
+In this page you can choose what you want to do:
 
 ### 2.1 Car selection.
 With this combobox you can choose your car *(at the moment only the 131...)*.
@@ -26,16 +26,16 @@ With this combobox you can choose your car *(at the moment only the 131...)*.
 ### 2.2 Setup.
 ![setup](img/setup.png)
 
-Here you can create/save/load setups to use ingame. at the moment only few settings are editable, due that the car is old and also the real car doesn't have too much settings available.
+Here you can create/save/load setups to use ingame. At the moment you can modify only few settings according to the real settings available for that kind of (old generation) car.
 
 ### 2.3 Paint.
 ![paint](img/paint.png)
 
-Here you can customize the look of the car. You have 2 different types of car paint: Patterns and liveries:
+Here you can customize the look of the car. You have 2 different types of car paint: patterns and liveries:
 
-Patterns: to paint the car you need to choose a proper pattern and a maximum number of 4 colors *(this depends to the pattern.. usually the first pattern uses only one color for all the car chassis)* to customize the livery.
+Patterns: you have to choose a proper pattern and a maximum number of 4 colors *(this depends to the pattern.. usually the first pattern uses only one color for all the car chassis)* to customize the livery.
 
-Liveries: opening this window, you can choose which livery use: the liveries file must be placed into `..\Documents\gRally\Cars\131\Livery`.
+Liveries: opening this window, you can choose which livery use: the liveries files must be placed into `..\Documents\gRally\Cars\131\Livery`.
 
 ### 2.4 Track selection.
 With this combobox you can choose your track to drive in.
@@ -43,7 +43,7 @@ With this combobox you can choose your track to drive in.
 The track name contains the folder of the track *(with the version after the - sign)* and the layout inside the parenthesis.
 
 ### 2.5 Drive.
-Clicking this button you're ready to drive!
+Click this button when you're ready to drive!
 
 ### 2.6 Replay selection.
 With this combobox you can choose which replay play.
