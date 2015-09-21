@@ -88,6 +88,8 @@ If you doesn't use Analogic Device, means that you use keyboard:
  * **`,`** Turn left.
  * **`.`** Turn right.
  * **`E`** Start Engine *(if you use manual clutch, the car engine needs to be started)**.
+ * **`L`** Turn Lights on/off.
+ * **`K`** Save screenshot in the `..\Documents\gRally\screenshots` folder.
 
 ## 4. Config.
 This section is not working yet.
