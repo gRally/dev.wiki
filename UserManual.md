@@ -1,4 +1,4 @@
-> This manual must be updated periodically, after changes and enhancements to  **gRally**: If you find errors or missing, please notice [here](https://github.com/gRally/dev/issues).
+> This manual will be updated periodically, after changes and enhancements to  **gRally**: If you find errors or missing, please notice [here](https://github.com/gRally/dev/issues).
 
 # Menu Manual
 The first approach to gRally after the installation is the **Menu** *(gRally.exe)*.
