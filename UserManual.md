@@ -100,3 +100,55 @@ This section is not working yet.
 This page is useful to configure the basic graphics settings.
 
 # Ingame Manual
+![ingame](img/ingame.png)
+
+When you start the game, you're inside the car and you see some panels:
+
+ 1. Odometer: here show the traveled distance.
+ 2. Online: here is shown the online situation:
+  * Connect icon: if red you're not connected (or 'cause you haven't do the login or 'cause an internet connection problem).
+  * Login: green if your credentials are ok!
+  * 1: green when you reach the split 1 and the time is sent to the server.
+  * 2: green when you reach the split 2 and the time is sent to the server.
+  * 3: green when you reach the split 3 and the time is sent to the server.
+  * Flag: green when you reach the end of the stage and the time is sent to the server.
+ 3. Timer: you've 30 seconds to reach the start line to wait the countdown. after the start, it show the current stage time.
+ 4. Info: here you see some info: speed, rpm, gear and the bar for the three pedals and the handbrake.
+
+All of these panels are free to move using the mouse.
+
+:warning: If you look, the purple bar *(handbrake)* is full pressed, to start driving you need to depress the handbrake.
+
+## F1: Tyre
+![tyre](img/f1_tyre.png)
+
+If you press **`F1`** button, in the bottom right corner appears the tyre info: at the moment is shown for each tyre the pressure *(in [bars](https://en.wikipedia.org/wiki/Bar_(unit)))* and the temperature *(in °celsius)*.
+
+## F2: Sky
+![sky](img/f2_sky.png)
+
+If you press **`F2`** button, in the middle of the screen appears the sky info: here you can modify some settings like the time of the day, the clouds level, the fog, etc...
+
+## F3: Feedback
+![ff](img/f3_feedback.png)
+
+If you press **`F3`** button, in the bottom right corner appears the feedback info, here you can edit the feedback settings and save to the *controls.ini*.
+
+## F4: Monitor
+
+### Single monitor or triple monitor with single render:
+![monitor](img/f4_single_monitor.png)
+
+Here you can change the fov and save it.
+
+:warning: thanks to @DjFIL007: for the users that have triple monitor but single render:
+ > if using trimonitor the FOV needs to be set to your hFOV x 3... for me this is 144 (3 x 48). https://github.com/gRally/dev/issues/256#issuecomment-144119753
+
+### Triple monitor with separate render:
+![monitor](img/f4_triple_monitor.png)
+
+Here you can change the trimonitor settings:
+ * **distance**: the distance between your POV and the center monitor, in mm.
+ * **width**: the width of the monitor viewable area, in mm.
+ * **bezel**: the width of the borders *(distance between the center and the lateral monitor)*, in mm.
+ * **angle**: the angle between the center and the lateral monitor, in degree.
