@@ -141,7 +141,7 @@ If you press **`F3`** button, in the bottom right corner appears the feedback in
 
 Here you can change the fov and save it.
 
-:warning: thanks to @DjFIL007: for the users that have triple monitor but single render:
+:warning: thanks to [@DjFIL007](https://github.com/DjFIL007): for the users that have triple monitor but single render:
  > if using trimonitor the FOV needs to be set to your hFOV x 3... for me this is 144 (3 x 48). https://github.com/gRally/dev/issues/256#issuecomment-144119753
 
 ### Triple monitor with separate render:
