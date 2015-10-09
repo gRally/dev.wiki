@@ -21,7 +21,7 @@ The GUI offers the possibility to access different sections:
 ## 1. Login.
 ![login](img/login.png)
 
-This is the section where you have to insert the username/password you use in the [gRally forum](http://forum.grally.net). By doing this, you will enable gRally to upload your times on the server and in the near future to apply automatically to the doors your racing number. 
+This is the section where you have to insert the username/password you use in the [gRally forum](http://forum.grally.net). By doing this, you will enable gRally to upload your times on the server and in the near future to apply automatically to the doors your racing number.
 
 ## 2. Drive.
 ![drive](img/drive.png)
@@ -44,7 +44,7 @@ Here you can customize the look of the car. You can do it in two way: one is usi
 
 Patterns: use them if you want to paint the car in an original way. Choose one pattern from the available selection and start playing with a maximum number of four colors *(this number may vary according to the pattern design. Usually the first pattern uses only one color for all the car chassis)* to customize the livery.
 
-Liveries: use them if you want to race with one historical and original livery. You can of course also create your own livery (keeping in mind that the numberplate and the window stickers will be automatically added by the software and cannot be modified), saving the file into `..\Documents\gRally\Cars\131\Livery`. You can use the forum the [gRally forum](http://forum.grally.net) to get more information. 
+Liveries: use them if you want to race with one historical and original livery. You can of course also create your own livery (keeping in mind that the numberplate and the window stickers will be automatically added by the software and cannot be modified), saving the file into `..\Documents\gRally\Cars\131\Livery`. You can use the forum the [gRally forum](http://forum.grally.net) to get more information.
 
 ### 2.4 Track selection.
 With this combobox you can choose the special stage you want to drive in.
@@ -124,8 +124,8 @@ You can move these panels wherever simply dragging&dropping them with the mouse.
 
 If you press **`F1`** button, in the bottom right corner appears the tyre info panel: for the time being, it is showing the pressure for each tyre *(in [bars](https://en.wikipedia.org/wiki/Bar_(unit)))* and the temperature *(in °celsius)*.
 
-## F2: Sky
-![sky](img/f2_sky.png)
+## F2: Graphics Settings
+![sky](img/f2_graphics_settings.png)
 
 If you press **`F2`** button, in the middle of the screen appears the sky info: here you can modify some settings like the time of the day, the clouds level, the fog, etc...
 
