@@ -8,7 +8,10 @@ here is the id with the related description:
 |1   | Camber.FR   |
 |2   | Camber.RL   |
 |3   | Camber.RR   |
-
+|4   | Omega       |   
+|5   | G Long      |
+|6   | G Lat       |
+|7   | G Vert      |
 
 > :warning: ** List of abbreviations**
 
