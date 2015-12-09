@@ -12,6 +12,10 @@ here is the id with the related description:
 |5   | G Long      |
 |6   | G Lat       |
 |7   | G Vert      |
+|8   | Load.FL     |
+|9   | Load.FR     |
+|10  | Load.RL     |
+|11  | Load.RR     |
 
 > :warning: ** List of abbreviations**
 
