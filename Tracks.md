@@ -70,4 +70,70 @@ If you have some crossroad and you want create another layout that changes the r
 
 ### gTrackEditor
 
+Now we install **gTrackEditor** package: download from the [[Prerequisites|Track#prerequisites]] section at the top of this page.
+
+After from Unity3d go to <kbd>Assets</kbd> -><kbd>Import Package</kbd> -><kbd>Custom Package..</kbd> and choose the file downloaded:
+
+![](img/stage_Unity_2016-07-24_10-21-02.png)
+
+Make sure to have all the items checked (1) and click **Import**.
+
+now you have a new folder called **gTrackEditor** into your Assets folder:
+
+![](img/stage_Unity_2016-07-24_10-23-15.png)
+
 ### Import
+
+We have created a very simple scene to test this method to work with Unity3d.. The scene in 3d studio is here: **[track_piece_3dsmax2010.zip](bin/track_piece_3dsmax2010.zip)**. Here you can find a fbx scene exported and the spline xml: **[track_piece.zip](bin/track_piece.zip)** and here the textures:  **[track_piece_textures.zip](bin/track_piece_textures.zip)**
+
+Now, extract all the files into a temporary folder and drag&drop into the Fbx and textures previously created:
+
+![](img/stages_2016-07-24_10-32-16.gif)
+
+Now we can import the mesh into the scene: simply drag the fbx from the project to the **stage scene**:
+
+![](img/stage_2016-07-24_10-36-18.gif)
+
+Now we have the stage imported!! next step is to manage the materials:
+
+#### materials
+Unity3d uses great shaders to manage the materials (http://blogs.unity3d.com/2015/02/18/working-with-physically-based-shading-a-practical-approach/).
+
+I've created some simple shaders to use.. in this stage we have only a diffuse texture, so we use the shader **grsD**.
+
+Select the *erba* submesh and change like this:
+
+![](img/stage_2016-07-24_10-40-40.gif)
+
+Make the same thing for the road mesh/material and we have our stage materialized!
+
+![](img/stage_Unity_2016-07-24_10-42-42.png)
+
+### Layouts
+
+Now let's work with the layout section, this is a very interesting step:
+We create an empty gameobject called like the scene (**layout0**), position it at 0,0,0 and add the component **Layout Path**:
+
+![](img/stage_2016-07-24_10-47-00.gif)
+
+Now import the spline xml clicking the **Import XML** button:
+
+![](img/stage_Unity_2016-07-24_10-51-24.png)
+
+and if everything is ok you can see a green line at the middle of the road.. this is the spline of the layout!!
+
+#### Adding start/finish points
+
+The next step is to set the start and the finish of the stage: to do this, click the **layout0** gameobject and add the component **Start Finish**:
+
+![](img/stage_2016-07-24_10-54-13.gif)
+
+Now you can see in the scene some colored squared points:
+
+![](img/stage_Unity_2016-07-24_10-55-50.png)
+
+If you change the settings of the **Start Finish** component, you can see the points of the scene that move...
+
+[![](https://img.youtube.com/vi/Ul47y6tfj7E/0.jpg)](https://www.youtube.com/watch?v=Ul47y6tfj7E)
+
+In this video I modified the start, the end, i've calculated the split points and placed the signboard of this layout.
