@@ -65,7 +65,7 @@ And last but not least we remove the light and cameras from these 2 scenes:
 This question is partially wrong, 'cause you can have more layouts scene into the project, this because the **stage** scene contains the most part of the 3d and no other thing, the **layout0** scene contain the spline of the stage, the signboard for the start/stop etc... the cameras and some 3d that is used only for this layout.
 To understand better think using 2 layouts, so the scenes becomes 3: **stage**, **layout0** and **layout1**.
 The **layout0** contains the base spline, the 3d stuff for the start of the stage, the 3d for the end of the stage.
-The **layout1** contains the spline reversed, to make the stage contrairwise, and the 3d for the start and the end are inverted.
+The **layout1** contains the spline reversed, to make the stage counterwise, and the 3d for the start and the end are inverted.
 If you have some crossroad and you want create another layout that changes the roadpath, you can also add in the layout some barrels to avoid to take the wrong way.
 
 ### gTrackEditor
