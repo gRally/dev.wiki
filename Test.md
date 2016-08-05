@@ -1,4 +1,4 @@
-## Material Codes
+## Material Codes:
 
 These material color codes are just by reference and are declared at the top of the *stage.xml* for each stage.
 
@@ -23,3 +23,13 @@ Color | Type | Values
 ![](http://www.ghiboz.com/color.php?W=64&H=16&R=167&G=239&B=247)|Ice max grip |
 ![](http://www.ghiboz.com/color.php?W=64&H=16&R=215&G=255&B=255)|Ice med grip |
 ![](http://www.ghiboz.com/color.php?W=64&H=16&R=215&G=255&B=255)|Ice min grip |
+
+
+## Fields:
+
+list of xml fields:
+
+Name | Description | | Values
+-----|-------------|-|-------
+`friction` | tarmac friction | gravel friction | 0.0 ~ 1.0
+`grooveFriction` | max value added to the friction if completely grooved | friction to add after each car | 0.0 ~ 1.0
