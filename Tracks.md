@@ -3,7 +3,7 @@
 ### Prerequisites
 To start creating a track you need these things:
 * 3d studio max
-* Unity3d *(currently we use Unity 5.4 that is still in beta)* http://unity3d.com/unity/beta
+* Unity3d *(currently we use Unity 5.4)* http://unity3d.com/
 * gTrackEditor *(a package for unity3d)* https://github.com/gRally/dev/blob/master/gTrackEditor_2016_05_31.unitypackage
 * this script for 3d studio to export a spline for the road https://gist.github.com/ghiboz/005d72b6eec3a75bc000
 
