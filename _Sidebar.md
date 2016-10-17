@@ -1,8 +1,9 @@
 * [[Home]]
 * [[Issues]]
-* [[User Manual|UserManual]]
- * [[Menu Manual|UserManual#menu-manual]]
- * [[InGame Manual|UserManual#ingame-manual]]
+* [[User Manual]]
+ * [[Installation|Manual-Install]]
+ * [[Menu|Manual-Menu]]
+ * [[In game|Manual-InGame]]
 * Config
  * [[General|ConfigGrally]]
  * [[Graphics|ConfigRender]]
