@@ -1,1 +1,1 @@
-© [gRally.net](www.grally.net) 2014
+© [gRally.net](www.grally.net) 2016
