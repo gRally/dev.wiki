@@ -1,7 +1,8 @@
 * [[Home]]
 * [[Issues]]
-* [[User Manual]]
+* **User Manual**
  * [[Installation|Manual-Install]]
+ * [[First steps|Manual-FirstSteps]]
  * [[Menu|Manual-Menu]]
  * [[In game|Manual-InGame]]
 * Config

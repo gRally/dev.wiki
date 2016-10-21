@@ -1,9 +1,7 @@
 > This manual will be updated periodically, after changes and enhancements to  **gRally**: If you find errors or missing information, please let us know it [here](https://github.com/gRally/dev/issues).
 
-# Menu Manual
-After the installation of the software, by clicking on the **gRally** icon you will see the game launcher **Menu** *(gRally.exe)*.
-
-> :warning: Right now, the GUI is coming from a very early stage and a new one is currently under development. Bugs or issues, if not critical, will not be fixed.
+# gRally Menu
+After the installation of the software, by clicking on the **gRally** icon you will see the game launcher **Menu** (`gRally.exe`).
 
 The GUI allow to configure the main aspects of the game while others have to be adjusted manually. *(this is due to a work in progress situation... :innocent:)*. The settings are stored into three different files under `..\Documents\gRally` folder
 
