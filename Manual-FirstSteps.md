@@ -47,3 +47,25 @@ Engine     | <kbd>E</kbd>
 Lights     | <kbd>L</kbd>
 Look Left  | <kbd>N</kbd>
 Look Right | <kbd>M</kbd>
+
+## Drive
+Let's do some interesting things!!
+[![drive](img/Drive.png)](img/Drive.png)
+
+### Car section
+ 1. Car choice *(at the moment only this car is available)*;
+ 2. Car paint: here you can choose a livery or customize the colors using some car template;
+ 3. Car version: by default the latest car is choosen.. if you want, you can select a previous car version to drive changing the slide position.
+ 4. Setup manager: you can change and create your setups;
+ 5. Setup chooser: you can fast choose your saved setups from a list;
+
+### Session section
+ 6. Date and time to drive: you can select the date/time of the drive session;
+ 7. Groove: the groove of the track *(at the moment only graphical)*;
+ 8. Wet: the wet/damp of the track *(at the moment only graphical)*;
+
+### Stage section
+ 9. Stage choice: appears a flyout where you can scroll to choose the stage to drive;
+ 10. Stage version: by default the latest stage is choosen.. if you want, you can select a previous stage version to drive changing the slide position.
+
+ 11. Drive: click and enjoy!!
