@@ -9,7 +9,7 @@ gRally is not built with the idea to conquer the battle to be the best rally sim
 # Installation
 To install gRally you need to be registered to the [gRally forum](http://forum.grally.net) and download the latest version of the installer.
 
-![login](img/Install.png)
+![setup](img/Install.png)
 
  1. Run the installer and choose the destination folder;
  2. Wait the end of the installation;
