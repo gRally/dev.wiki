@@ -40,10 +40,10 @@ Here is the table of the default settings:
 
 control    | key 
 -----------|------
-Shift Up   | <key>Q</key>
-Shift Down | <key>SPACE</key>
-Handbrake  | <key>L ALT</key>
-Engine     | <key>E</key>
-Lights     | <key>L</key>
-Look Left  | <key>N</key>
-Look Right | <key>M</key>
+Shift Up   | <kbd>Q</kbd>
+Shift Down | <kbd>SPACE</kbd>
+Handbrake  | <kbd>L-ALT</kbd>
+Engine     | <kbd>E</kbd>
+Lights     | <kbd>L</kbd>
+Look Left  | <kbd>N</kbd>
+Look Right | <kbd>M</kbd>
