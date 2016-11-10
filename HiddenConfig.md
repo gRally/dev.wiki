@@ -3,7 +3,7 @@ There are some config that are not visibile in the gRally menu, but is only poss
  > :warning: these settings are not into your .ini file, you must add manually *(the default values are these reported below)*
 # render.ini
 
-```
+```ini
 [Sky]
 atmosphereRay = 0.0
 atmosphereMie = 1.69
