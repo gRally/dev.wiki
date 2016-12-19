@@ -33,6 +33,11 @@ You can change the linearity of the control moving the slider below the graph
 
 You can invert/no invert the control with the toggle button.
 
+#### Goofy controls
+The analogic and digital controls are now unified: this means that for the analog controls like steering, accelerate, handbrake, etc. it's possible use an analogic controller or a digital controller.
+
+The big difference is for the steering, that when you use an analogic wheel you use one input, and if you use a digital controller you need to configure a left and right buttons.
+
 ### Digital controls
 To set the digital controls you do the same thing like the analogic controls.. you can click a joystick button or a keyboard key, once is set, clicking the element, the icon become red.
 
@@ -40,9 +45,14 @@ Here is the table of the default settings:
 
 control    | key 
 -----------|------
+Accelerate | <kbd>S</kbd>
+Brake      | <kbd>X</kbd>
+Steer Left | <kbd>;</kbd>
+Steer Right| <kbd>:</kbd>
 Shift Up   | <kbd>Q</kbd>
 Shift Down | <kbd>SPACE</kbd>
-Handbrake  | <kbd>L-ALT</kbd>
+Handbrake  | <kbd>Z</kbd>
+Clutch     | <kbd>C</kbd>
 Engine     | <kbd>E</kbd>
 Lights     | <kbd>L</kbd>
 Look Left  | <kbd>N</kbd>
