@@ -1,4 +1,4 @@
-#gRally minimum requirements
+#Minimum requirements
 type|requirement
 ----|-----------
 CPU	        |2.4 GHz Intel Core 2 Duo or 2.8 GHz AMD Athlon II x2 or better
@@ -9,7 +9,7 @@ Video Card      |nVidia GTS 450 or AMD Radeon 5750
 Sound Card      |Integrated
 Free Disk space |2 GB
 
-#gRally recommended requirements
+#Recommended requirements
 type|requirement
 ----|-----------
 CPU	        |3.0 GHz Intel i5 or 4.0 GHz AMD FX or better
