@@ -2,6 +2,7 @@
 * [[Issues]]
 * **User Manual**
  * [[Installation|Manual-Install]]
+ * [[Requirements|Manual-requirements]]
  * [[:warning:First steps|Manual-FirstSteps]]
  * [[Menu|Manual-Menu]]
  * [[In game|Manual-InGame]]
