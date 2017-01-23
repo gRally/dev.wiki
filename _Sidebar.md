@@ -2,7 +2,7 @@
 * [[Issues]]
 * **User Manual**
  * [[Installation|Manual-Install]]
- * [[Requirements|Manual-Requirements]]
+ * [[Requirements|gRally-Requirements]]
  * [[:warning:First steps|Manual-FirstSteps]]
  * [[Menu|Manual-Menu]]
  * [[In game|Manual-InGame]]
