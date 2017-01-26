@@ -17,5 +17,4 @@
  * [[Unity3d|Stages#unity3d]]
  * [[Scenes|Stages#scenes]]
  * [[gStageEditor|Stages#gtrackeditor]]
- * [[Import|Stages#import]]
  * [[Layouts|Stages#layouts]]
