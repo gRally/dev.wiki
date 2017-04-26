@@ -4,6 +4,7 @@
  * [[Installation|Manual-Install]]
  * [[Requirements|gRally-Requirements]]
  * [[:warning:First steps|Manual-FirstSteps]]
+ * [[:muscle:Mods list|Manual-Mods]]
  * [[Menu|Manual-Menu]]
  * [[In game|Manual-InGame]]
 * Config
@@ -11,7 +12,6 @@
  * [[Graphics|ConfigRender]]
  * [[Controls|ConfigControls]]
 * [[Versions]]
-* [[Mods]]
 * [[Stages]]
  * [[Prerequisites|Stages#prerequisites]]
  * [[Unity3d|Stages#unity3d]]
