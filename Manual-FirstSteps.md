@@ -7,7 +7,7 @@ when you launch **gRally.exe** the `Drive` page appears, but before you drive, y
 ## Video/Display
 The first and simple configuration is to change the video resolution: click the config button on the top bar
 
-[![video settings](img/Config-Display.png)](img/Config-Display.png)
+[![video settings](https://github.com/gRally/dev/wiki/img/Config-Display.png)](https://github.com/gRally/dev/wiki/img/Config-Display.png)
 
 Into this page you need to set the right resolution and the fullscreen.
 
@@ -20,7 +20,7 @@ The other pages/settings are explained later.
 Into this page you can customize the Codriver AI, but the first thing that you should do is select the codriver, mostly for the non italian people :grin:
 
 ## Controls
-[![controls](img/Config-Controls.png)](img/Config-Controls.png)
+[![controls](https://github.com/gRally/dev/wiki/img/Config-Controls.png)](https://github.com/gRally/dev/wiki/img/Config-Controls.png)
 
 This is one of the biggest changes of this menu:
 
