@@ -2,20 +2,23 @@
 If you press `F5` ingame, you are able to see a graph of a specified value.
 here is the id with the related description:
 
-| ID | Description |
-|----|-------------|
-|0   | Camber.FL   |
-|1   | Camber.FR   |
-|2   | Camber.RL   |
-|3   | Camber.RR   |
-|4   | Omega       |   
-|5   | G Long      |
-|6   | G Lat       |
-|7   | G Vert      |
-|8   | Load.FL     |
-|9   | Load.FR     |
-|10  | Load.RL     |
-|11  | Load.RR     |
+|ID | Description |
+|-- | ----------- |
+|0  | Camber.FL   |
+|1  | Camber.FR   |
+|2  | Camber.RL   |
+|3  | Camber.RR   |
+|4  | Omega       |   
+|5  | G Long      |
+|6  | G Lat       |
+|7  | G Vert      |
+|8  | Load.FL     |
+|9  | Load.FR     |
+|10 | Load.RL     |
+|11 | Load.RR     |
+|20 | Loop Time   |
+|21 | Phys Time   |
+|22 | Idle Time   |
 
 > :warning: ** List of abbreviations**
 
