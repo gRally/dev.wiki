@@ -41,7 +41,7 @@ After from Unity3d go to <kbd>Assets</kbd> -><kbd>Import Package</kbd> -><kbd>Cu
 
 ![](img/Unity_2017-07-12_11-18-53.png)
 
-Make sure to have all the items checked (1) and click **Import**.
+Make sure to have all the items checked and click **Import**.
 
 now you have a new folder called **gStageEditor** into your Assets folder:
 
