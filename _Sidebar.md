@@ -15,6 +15,4 @@
 * [[:art: Stages Creation|Stages]]
   * [[Prerequisites|Stages#prerequisites]]
   * [[Unity3d|Stages#unity3d]]
-  * [[Scenes|Stages#scenes]]
-  * [[gStageEditor|Stages#gtrackeditor]]
-  * [[Layouts|Stages#layouts]]
+  * [[gStageEditor|Stages#gstageeditor]]
