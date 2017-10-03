@@ -5,6 +5,7 @@
   * [[Requirements|gRally-Requirements]]
   * [[:warning: First steps|Manual-FirstSteps]]
   * [[:muscle: Mods list|Manual-Mods]]
+  * [[:earth_africa: Live Rallies|Live-Rallies]]
   * [[Menu|Manual-Menu]]
   * [[In game|Manual-InGame]]
 * Config
