@@ -19,6 +19,14 @@ here is the id with the related description:
 |20 | Loop Time   |
 |21 | Phys Time   |
 |22 | Idle Time   |
+|23 | SlipAngle.FL|
+|24 | SlipAngle.FR|
+|25 | SlipAngle.RL|
+|26 | SlipAngle.RR|
+|27 | SlipRatio.FL|
+|28 | SlipRatio.FR|
+|29 | SlipRatio.RL|
+|30 | SlipRatio.RR|
 
 > :warning: ** List of abbreviations**
 
