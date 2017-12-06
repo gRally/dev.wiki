@@ -6,7 +6,7 @@ here you can find the list of the mods available:
 ## Stages
 - [**Akagi** v0.4.0](http://www.ghiboz.com/gRallyMods/Akagi/Akagi-0.4.0.grMod);
 - [**Dragon Tail** v1.2.0](http://www.ghiboz.com/gRallyMods/Dragon_Tail/Dragon_Tail-1.2.0.grMod);
-- [**Los Marteles** v0.3.0](http://www.ghiboz.com/gRallyMods/Los_Marteles/Los_Marteles-0.3.0.grMod);
+- [**Los Marteles** v0.3.1](http://www.ghiboz.com/gRallyMods/Los_Marteles/Los_Marteles-0.3.1.grMod);
 
 ## Pacenotes:
 - [**Nicky Grist** v1.0.5](https://1drv.ms/u/s!AslB0AuTPXLpbBjPAq2m709zlIg);
