@@ -11,4 +11,5 @@ gRally store the setting into three different files under *Documents\gRally* fol
  * **[[render.ini|ConfigRender]]**: the graphics settings.
  * **[[controls.ini|ConfigControls]]**: the controls settings.
 
-[![Gitter chat](https://badges.gitter.im/gRally/dev.png)](https://gitter.im/gRally/dev)
+
+[![Discord](https://img.shields.io/discord/228871450638024705.svg)](https://discord.gg/c7dbDn2)
