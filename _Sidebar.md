@@ -1,5 +1,4 @@
 * [[Home]]
-* [[Issues]]
 * **User Manual**
   * [[Installation|Manual-Install]]
   * [[Requirements|gRally-Requirements]]
@@ -12,8 +11,10 @@
   * [[General|ConfigGrally]]
   * [[Graphics|ConfigRender]]
   * [[Controls|ConfigControls]]
-* [[Versions]]
 * [[:art: Stages Creation|Stages]]
   * [[Prerequisites|Stages#prerequisites]]
   * [[Unity3d|Stages#unity3d]]
   * [[gStageEditor|Stages#gstageeditor]]
+* :nerd_face: Tips
+  * [[Versions]]
+  * [[Issues]]
