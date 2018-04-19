@@ -3,8 +3,12 @@ here you can find some useful informations about confugre gRally to obtain the m
 
 ![](https://www.instagram.com/p/BglBTvslX_z/media/?size=l)
 
-[![](img/ico_www.png)](https://grally.net)
-[![](img/ico_twit.png)](https://twitter.com/grallysim) 
-[![](img/ico_yt.png)](https://www.youtube.com/user/gRallySim) 
-[![](img/ico_insta.png)](https://www.instagram.com/grallyshots/) 
-[![](img/ico_fb.png)](https://www.facebook.com/grallysim/) 
+<p align="center">
+<a href="https://grally.net" target="_blank"></a><img src="img/ico_www.png"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://twitter.com/grallysim" target="_blank"></a><img src="img/ico_twit.png"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.youtube.com/user/gRallySim" target="_blank"></a><img src="img/ico_yt.png"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.instagram.com/grallyshots/" target="_blank"></a><img src="img/ico_insta.png"/></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<a href="https://www.facebook.com/grallysim/" target="_blank"></a><img src="img/ico_fb.png"/></a>
+</p>
+
+
