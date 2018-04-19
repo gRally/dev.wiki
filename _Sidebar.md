@@ -1,7 +1,7 @@
 * [[Home]]
 * **User Manual**
-  * [[Installation|Manual-Install]]
   * [[Requirements|gRally-Requirements]]
+  * [[Installation|Manual-Install]]
   * [[:warning: First steps|Manual-FirstSteps]]
   * [[:muscle: Mods list|Manual-Mods]]
   * [[:earth_africa: Live Rallies|Live-Rallies]]
