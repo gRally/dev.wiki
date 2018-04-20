@@ -15,6 +15,7 @@
   * [[Prerequisites|Stages#prerequisites]]
   * [[Unity3d|Stages#unity3d]]
   * [[gStageEditor|Stages#gstageeditor]]
-* :nerd_face: Tips
+* :nerd_face: Nerd section
   * [[Versions]]
   * [[Issues]]
+  * [[F5 Graph Values|GraphValues]]

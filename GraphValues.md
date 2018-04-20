@@ -36,10 +36,14 @@ here is the id with the related description:
 |37 | Lateral Force.FR      |
 |38 | Lateral Force.RL      |
 |39 | Lateral Force.RR      |
-|40 | Torque.FL             |
-|41 | Torque.FR             |
-|42 | Torque.RL             |
-|43 | Torque.RR             |
+|40 | Diff Torque.FL        |
+|41 | Diff Torque.FR        |
+|42 | Diff Torque.RL        |
+|43 | Diff Torque.RR        |
+|44 | Diff Speed.FL         |
+|45 | Diff Speed.FR         |
+|46 | Diff Speed.RL         |
+|47 | Diff Speed.RR         |
 
 > :warning: ** List of abbreviations**
 
