@@ -48,6 +48,7 @@ here is the id with the related description:
 |49 | Diff Speed.RL         |
 |50 | Diff Speed.RR         |
 |51 | Diff Speed RL-RR      |
+|52 | Driveshaft Torque     |
 
 > :warning: ** List of abbreviations**
 
