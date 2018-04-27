@@ -16,9 +16,6 @@ here is the id with the related description:
 |9  | Load.FR               |
 |10 | Load.RL               |
 |11 | Load.RR               |
-|20 | Loop Time             |
-|21 | Phys Time             |
-|22 | Idle Time             |
 |23 | SlipAngle.FL          |
 |24 | SlipAngle.FR          |
 |25 | SlipAngle.RL          |
@@ -49,6 +46,10 @@ here is the id with the related description:
 |50 | Diff Speed.RR         |
 |51 | Diff Speed RL-RR      |
 |52 | Driveshaft Torque     |
+|53 | SteerAngle.FL         |
+|54 | SterrAngle.FR         |
+|55 | SteerAngle.RL         |
+|56 | SteerAngle.RR         |
 
 > :warning: ** List of abbreviations**
 
