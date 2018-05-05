@@ -18,17 +18,27 @@ Questi sono recuperabili a questo indirizzo [gStageEditor](https://github.com/gR
 E' semplicemente necessario scaricare il file "gStageEditor_xxxxx.unitypackage" con il numero di versione più alto (solitamente si trova sempre come primo) che trovate scorrendo la pagina.
 
 Una volta scaricato (non importa la posizione sul vostro HD), aprite Unity.<br>
-Andate nel menu "Assets"<br>
-![Menu Assets](https://i.imgur.com/ldU9MNy.jpg)<br>
+
+Troverete questa schermata dove potete aprire altri progetti, vedere la cronologia dei progetti aperti fino ad ora e avete la possibilità di crearne di nuovi.
+![Unity start](/img/gStageEditor/Unity_start.jpg)<br>
+Selezionate "new" e impostate il progetto 3D con il nome e la posizione che preferite
+![Unity new](/img/gStageEditor/Unity_new.jpg)<br>
+
+Una volta completata la fase iniziale, andate nel menu "Assets"<br>
+![Menu Assets](/img/gStageEditor/menuAsset.jpg)<br>
 Selezionate "Import Package"<br>
-![Import Package](https://i.imgur.com/aHCakKQ.jpg)<br>
+![Import Package](/img/gStageEditor/ImportPackage.jpg)<br>
 
 Nella nuova finestra andate a cercare il file "gStageEditor_xxxxx.unitypackage" che avete precedentemente scaricato, selezionatelo e cliccate su "Apri".
 Dopo che Unity avrà importato tutto quanto, troverete nel menu in alto una nuova voce "gRally"<br><br>
-![Voce menu gRally](https://i.imgur.com/AFyPrr3.jpg)<br>
+![Voce menu gRally](/img/gStageEditor/menu_grally.jpg)<br>
 
+E troverete nella cartella Assets una nuova cartella gStageEditor
+![Voce menu gRally](/img/gStageEditor/cartella_gstageEditor.jpg)<br>
+contenente tutto il necessario per la definizione ed esportazione della prova speciale.
 
-
+A questo punto vorrete importare la vostra prova speciale che avete creato con il vostro programma di modellazione preferito.
+E' sufficiente esportare in formato FBX (Unity può importare anche altri formati 3d come 3ds o Obj, suggeriamo comunque di utilizzare FBX) salvando i file all'interno della cartella "Assets" del vostro progetto di Unity.
 -------------------
 Piccola guida per creare i tracciati da 3ds Max ed esportarli per gRally.
 
