@@ -34,11 +34,16 @@ Dopo che Unity avrà importato tutto quanto, troverete nel menu in alto una nuov
 ![Voce menu gRally](/img/gStageEditor/menu_grally.jpg)<br>
 
 E troverete nella cartella Assets una nuova cartella gStageEditor
-![Voce menu gRally](/img/gStageEditor/cartella_gstageEditor.jpg)<br>
+[![Voce menu gRally](/img/gStageEditor/cartella_gstageEditor.jpg)](/img/gStageEditor/cartella_gstageEditor.jpg)<br>
+  [![grsD no alpha](img/grsD_no_alpha.jpg)](img/grsD_no_alpha.png)
 contenente tutto il necessario per la definizione ed esportazione della prova speciale.
 
 A questo punto vorrete importare la vostra prova speciale che avete creato con il vostro programma di modellazione preferito.
 E' sufficiente esportare in formato FBX (Unity può importare anche altri formati 3d come 3ds o Obj, suggeriamo comunque di utilizzare FBX) salvando i file all'interno della cartella "Assets" del vostro progetto di Unity.
+Consigliamo ovviamente di crearvi sotto cartelle per aiutarvi nell'organizzazione del progetto, non essendo per noi importante come siete abituati voi, potete fare come più preferite.
+Unica attenzione che vi chiediamo e di lasciare la cartella "gStageEditor" così come la trovate, sarà più facile per noi anche darvi una mano in caso di aiuto.
+
+
 -------------------
 Piccola guida per creare i tracciati da 3ds Max ed esportarli per gRally.
 
