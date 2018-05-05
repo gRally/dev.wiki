@@ -25,17 +25,19 @@ Selezionate "new" e impostate il progetto 3D con il nome e la posizione che pref
 ![Unity new](/img/gStageEditor/Unity_new.jpg)<br>
 
 Una volta completata la fase iniziale, andate nel menu "Assets"<br>
-![Menu Assets](/img/gStageEditor/menuAsset.jpg)<br>
+![](img/gStageEditor/menuAsset.jpg)
+
 Selezionate "Import Package"<br>
-![Import Package](/img/gStageEditor/ImportPackage.jpg)<br>
+![](img/gStageEditor/ImportPackage.jpg)
 
 Nella nuova finestra andate a cercare il file "gStageEditor_xxxxx.unitypackage" che avete precedentemente scaricato, selezionatelo e cliccate su "Apri".
 Dopo che Unity avrà importato tutto quanto, troverete nel menu in alto una nuova voce "gRally"<br><br>
-![Voce menu gRally](/img/gStageEditor/menu_grally.jpg)<br>
 
-E troverete nella cartella Assets una nuova cartella gStageEditor
-[![Voce menu gRally](/img/gStageEditor/cartella_gstageEditor.jpg)](/img/gStageEditor/cartella_gstageEditor.jpg)<br>
-  [![grsD no alpha](img/grsD_no_alpha.jpg)](img/grsD_no_alpha.png)
+![](img/gStageEditor/menu_grally.jpg)
+
+Troverete nella cartella Assets una nuova cartella gStageEditor
+![](img/gStageEditor/cartella_gstageEditor.jpg)
+
 contenente tutto il necessario per la definizione ed esportazione della prova speciale.
 
 A questo punto vorrete importare la vostra prova speciale che avete creato con il vostro programma di modellazione preferito.
