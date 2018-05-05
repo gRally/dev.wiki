@@ -36,9 +36,22 @@ Dopo che Unity avrà importato tutto quanto, troverete nel menu in alto una nuov
 ![](img/gStageEditor/menu_grally.jpg)
 
 Troverete nella cartella Assets una nuova cartella gStageEditor
+
 ![](img/gStageEditor/cartella_gstageEditor.jpg)
 
 contenente tutto il necessario per la definizione ed esportazione della prova speciale.
+
+Ora andate nel menu "gRally" e selezionate come da ordine suggerito:
+1. Create Layers
+2. Create default stage data
+3. Create main, stage and layout0 scenes
+Il  quarto punto serve per aggiungere un layout, per ora è sufficiente utilizzarne uno solo, una volta compreso l'utilizzo del singolo layout, i successivi andranno aggiunti tramite quel comando e impostati secondo le necessità.
+
+A questo punto dovreste avere una situazione simile
+![](img/gStageEditor/first_scenes.jpg)
+
+La scena "Main" non viene esportata nel gioco. Consigliamo di utilizzarla per fare le vostre prove senza che queste vengano esportate, per fare backup di gameobject o per mettere eventuali oggetti di controllo come già attualmente gRally fa, ad esempio con il gameobject "DebugPhys" che permette di testare nell'editor la risposta estetica dei materiali fisici di gRally alle diverse condizioni.
+
 
 A questo punto vorrete importare la vostra prova speciale che avete creato con il vostro programma di modellazione preferito.
 E' sufficiente esportare in formato FBX (Unity può importare anche altri formati 3d come 3ds o Obj, suggeriamo comunque di utilizzare FBX) salvando i file all'interno della cartella "Assets" del vostro progetto di Unity.
