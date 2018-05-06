@@ -166,12 +166,18 @@ Be1ore adding the textures, a brief explanation of what you see:
 * **Physical Texture** Put here the Phys texture.
   To create a new one you have at least 2 method:
   1 - You can put the phys texture sample you should find here
+  
 ![](img/gStageEditor/phytex_sample.jpg)
+
   into the phys material where you want the new phys texture.
   Assign the phys material to the geometry. Go to the gRally menu and select as below:
+  
 ![](img/gStageEditor/phystex_edit.jpg)
+
   It will be open a new window with the phys texture editor.
+  
 ![](img/gStageEditor/Phys_editor_firstrun.jpg)
+
   The buttons are quite self-explaining, so just few words on it.
   <kbd>Prev</kbd> and <kbd>Next</kbd> is used to navigate trough the Phys materials **assigned** to the scenes objects.
   Next to <kbd>Next</kbd> button there is the number of material you're modifying and its name.
@@ -186,9 +192,11 @@ Be1ore adding the textures, a brief explanation of what you see:
   Go to the dropdown menu (where you see "tarmac max grip" ) and select "grass med grip".
   Then press the <kbd>Paint</kbd> button.
   It should become like this
+  
 ![](img/gStageEditor/grass_medgrip.jpg)
 
   If you are satisfied,  press <kbd>Save</kbd> button.
   The editor will create a "PhysTextures" folder with the phys texture created.
   The same texture it's assigned to the "grass" material
+  
 ![](img/gStageEditor/phys_tex_assigned.jpg)
