@@ -165,6 +165,7 @@ Be1ore adding the textures, a brief explanation of what you see:
 * **Puddles Size** Here you can set the size of the puddles textures.
 * **Physical Texture** Put here the Phys texture.
   To create a new one you have at least 2 method:
+  
   1 - You can put the phys texture sample you should find here
   
 ![](img/gStageEditor/phytex_sample.jpg)
