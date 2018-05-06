@@ -55,8 +55,40 @@ La scena "Main" non viene esportata nel gioco. Consigliamo di utilizzarla per fa
 
 A questo punto vorrete importare la vostra prova speciale che avete creato con il vostro programma di modellazione preferito.
 E' sufficiente esportare in formato FBX (Unity può importare anche altri formati 3d come 3ds o Obj, suggeriamo comunque di utilizzare FBX) salvando i file all'interno della cartella "Assets" del vostro progetto di Unity.
-Consigliamo ovviamente di crearvi sotto cartelle per aiutarvi nell'organizzazione del progetto, non essendo per noi importante come siete abituati voi, potete fare come più preferite.
+Consigliamo ovviamente di crearvi sotto cartelle per aiutarvi nell'organizzazione del progetto, non essendo per noi importante come siete abituati voi, potete fare come preferite.
 Unica attenzione che vi chiediamo e di lasciare la cartella "gStageEditor" così come la trovate, sarà più facile per noi anche darvi una mano in caso di aiuto.
+
+Abbiamo preparato una veloce prova speciale d'esempio che vi permette di seguire passo passo questa guida.
+Questo è il file in formato FBX 
+
+Dopo aver salvato le geometrie del mio primo km nella cartella "Assets/Meshes", apro il progetto e mi trovo in questa situazione
+
+![](img/gStageEditor/unity_meshes.jpg)
+
+
+Aggiungo le mesh che compongono il primo km nella scena "stage"
+![](img/gStageEditor/unity_add_meshes.jpg)
+
+1al pannello "hierarchy" notetere che dentro alla scena "stage" ho 3 2ameobject: 
+"1km" è quello che fa riferimento al file FB3 che ha lo stesso nome
+"grass001" e "road" fanno riferimento alle geometrie corrispondenti
+
+Selezioniamo i due gameobject corrispondenti alle nostre due geometrie, andiamo sul pannello "inspector" , nella parte alta a dx troviamo l'opzione "layer", selezioniamo "COLLISION".
+Ora aggiungiamo i due materiali fisici: erba e asfalto.
+Selezioniamo la cartella "Assets" , tasto dx e creiamo una cartella "Materials" .
+![](img/gStageEditor/unity_create_folder.jpg)
+
+Dentro alla cartella "Materials" creiamo i due materiali.
+Tasto dx ->Material
+![](img/gStageEditor/unity_create_materials.jpg)
+
+Lo nominiamo "grass", ora nell'inspector vedo il materiale standard di Unity. Dobbiamo cambiarlo e associare il nostro materiale fisico.
+Vado nell'inspector e appena sotto al nome del materiale trovo la voce "shader" e dal menu a tendina seleziono la categoria "gRally"-> PhysRoadv2
+![](img/gStageEditor/unity_shader_physroadv2.jpg)
+
+Ora 
+
+
 
 
 -------------------
