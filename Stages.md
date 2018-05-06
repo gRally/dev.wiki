@@ -62,6 +62,7 @@ Make sure to have all the items checked and click **Import**.
 Now you have a new folder called **gStageEditor** into your Assets folder:
 
 ![](img/Unity_2017-07-12_11-25-39.png)
+:warning: **Please, leave the gStageEditor folder tree as you get from import or future upgrade. It'll be easier for us to help you for any problem about it.**
 
 #### 1. Prepare the workplace
 After the installation the first thing to do is to prepare the requisities to define a stage;
@@ -93,6 +94,16 @@ Now you have 3 scenes in the Hierarchy, you just need to add the 3d stuff into t
   In this scene you'll place all the 3d meshes about roads, trees, objects, terrains and so on.
 * **layout0** scene: The stage needs at least one layout _(you can add some other layouts from the menu)_.
   Every layout contains the path of the layout, the camera info, and all the 3d that is only needed in this specific layout, for example, the marshalls zone at the start of the stage, must be placed here, 'cause in the hypothetical layout1 _(reverse of layout0)_ the marshalls zone will be in another place.
+
+Now you're ready to create your first stage.
+To help you understanding how to export a stage, we created a FBX file with a simple stage 1km long with just two basic ground meshes: grass and road.
+This file is downloadable [here](example_files/1km.zip)
+
+
+
+
+
+
 
 A questo punto vorrete importare la vostra prova speciale che avete creato con il vostro programma di modellazione preferito.
 E' sufficiente esportare in formato FBX (Unity può importare anche altri formati 3d come 3ds o Obj, suggeriamo comunque di utilizzare FBX) salvando i file all'interno della cartella "Assets" del vostro progetto di Unity.
