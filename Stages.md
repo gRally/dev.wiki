@@ -60,35 +60,33 @@ After from Unity3d go to <kbd>Assets</kbd> -><kbd>Import Package</kbd> -><kbd>Cu
 Make sure to have all the items checked and click **Import**.
 
 Now you have a new folder called **gStageEditor** into your Assets folder:
-
-![](img/Unity_2017-07-12_11-25-39.png)
+![](img/gStageEditor/gStageEditor_folder.jpg)
 :warning: **Please, leave the gStageEditor folder tree as you get from import or future upgrade. It'll be easier for us to help you for any problem about it.**
 
 #### 1. Prepare the workplace
 After the installation the first thing to do is to prepare the requisities to define a stage;
 
 To do this, simply go to the `gRally` Menu:
-
-![](img/chrome_2017-07-12_11-28-41.png)
+![](img/gStageEditor/grally_menu.jpg)
 
 Click on:
 1. Create layers
 2. Create default stage data
-3. Create main, stage and layout0 scenes
+3. Create temp, stage and layout0 scenes
 About the 4th command, at the moment it's not necessary and it will be used when you'll want to add a stage layout, for example to create a reverse path or to extend/cut the stage.
 When you'll complete the first layout and you're ok with everything, you can add a new layout with that command and redo all the layout configuration steps you'll doing now.
 
 The layers you created are useful to define particular functionalities to the gameobjects set with a specific layer.
 For example, if you create an object to collide with, you have to select the object, go to the Layers properties and choose "COLLISION"
 
-The  "default stage data" contains some info about the stage, like the latitude, longitude and the default surface library;
+The  default stage data contains some info about the stage, like the latitude, longitude and the default surface library;
 
-The "Create main, stage and layout0 scenes" creates and populates the 3 basic scenes needed to have a working stage for **gRally**;
+The "Create temp, stage and layout0 scenes" creates and populates the 3 basic scenes needed to have a working stage for **gRally**;
 
-![](img/Unity_2017-07-12_11-32-23.png)
+![](img/gStageEditor/default_scenes.jpg)
 
 Now you have 3 scenes in the Hierarchy, you just need to add the 3d stuff into these scenes;
-* **main** scene: First thing to remember is that this scene will not be exported.
+* **temp** scene: First thing to remember is that this scene will not be exported.
   As default, you'll find here a Main Camera, a Directiona Light and some GameObject needed to place the cameras around the stage;
 * **stage** scene: This is the 'hero' scene, it must contain all the 3d things used as base for all the layouts of the stage, in other words all the elements shared by all the layouts.
   In this scene you'll place all the 3d meshes about roads, trees, objects, terrains and so on.
@@ -99,43 +97,76 @@ Now you're ready to create your first stage.
 To help you understanding how to export a stage, we created a FBX file with a simple stage 1km long with just two basic ground meshes: grass and road.
 This file is downloadable [here](example_files/1km.zip)
 
+Now go to your empty project.
+Go to the "Assets" folder, select it, right click and select <kbd>Create</kbd>, then <kbd>Folder</kbd>.
+Name it "Meshes".
+Open the "1km.zip" file and extract the FBX inside the "Meshes" folder.
+Your project should be something like this
+![](img/gStageEditor/unity_meshes_2.jpg)
 
 
+Now add the "1km" prefab you have in the "Meshes" folder inside the "stage" scene. Using drag&drop into the "stage" scene in the "scene" panel , it uses the original position of the object you're adding.
+Otherwise, Unity3d will use the center of the cam view as pivot origin.
 
+![](img/gStageEditor/unity_add_meshes2.jpg)
 
+As you can see in the "Hierarchy" panel I have 3 gameobjects inside the "stage" scene:
+- "1km" is the reference to the FBX file
+- "grass001" and "road" are referring to the 2 objects inside that file.
 
+Now you must set a property to these geometries to say to gRally that those geometries have physical attributes and they must be used for the simulation.
+To do this you have to select the 2 gameobjects "grass001" and "road" .
+Go to the "inspector" panel, look to the top right of this panel where there is the property "layer", click on the dropdown menu and select "COLLISION"
+![](img/gStageEditor/set_collision.jpg)
 
-A questo punto vorrete importare la vostra prova speciale che avete creato con il vostro programma di modellazione preferito.
-E' sufficiente esportare in formato FBX (Unity può importare anche altri formati 3d come 3ds o Obj, suggeriamo comunque di utilizzare FBX) salvando i file all'interno della cartella "Assets" del vostro progetto di Unity.
-Consigliamo ovviamente di crearvi sotto cartelle per aiutarvi nell'organizzazione del progetto, non essendo per noi importante come siete abituati voi, potete fare come preferite.
-Unica attenzione che vi chiediamo e di lasciare la cartella "gStageEditor" così come la trovate, sarà più facile per noi anche darvi una mano in caso di aiuto.
+Now you have to add two physical materials: a grass material and an asphalt one.
+As you did before with geometries, you add a "Materials" folder.
+Select the "Assets" folder,  right click and select <kbd>Create</kbd>, then <kbd>Folder</kbd>.
+Name it "Materials".
 
-Abbiamo preparato una veloce prova speciale d'esempio che vi permette di seguire passo passo questa guida.
-Questo è il file in formato FBX 
-
-Dopo aver salvato le geometrie del mio primo km nella cartella "Assets/Meshes", apro il progetto e mi trovo in questa situazione
-
-![](img/gStageEditor/unity_meshes.jpg)
-
-
-Aggiungo le mesh che compongono il primo km nella scena "stage"
-![](img/gStageEditor/unity_add_meshes.jpg)
-
-1al pannello "hierarchy" notetere che dentro alla scena "stage" ho 3 2ameobject: 
-"1km" è quello che fa riferimento al file FB3 che ha lo stesso nome
-"grass001" e "road" fanno riferimento alle geometrie corrispondenti
-
-Selezioniamo i due gameobject corrispondenti alle nostre due geometrie, andiamo sul pannello "inspector" , nella parte alta a dx troviamo l'opzione "layer", selezioniamo "COLLISION".
-Ora aggiungiamo i due materiali fisici: erba e asfalto.
-Selezioniamo la cartella "Assets" , tasto dx e creiamo una cartella "Materials" .
 ![](img/gStageEditor/unity_create_folder.jpg)
-
-Dentro alla cartella "Materials" creiamo i due materiali.
-Tasto dx ->Material
+After that, you can create there the 2 materials.
+Select "Materials" folder, right click and select <kbd>Create</kbd>, then <kbd>Material</kbd>.
+Name it "grass".
 ![](img/gStageEditor/unity_create_materials.jpg)
+Now the material created has the default Unity3d standard material based on the standard shader (it's a PBR shader with a metallic workflow).
+You need to change it with a gRally physical material.
 
-Lo nominiamo "grass", ora nell'inspector vedo il materiale standard di Unity. Dobbiamo cambiarlo e associare il nostro materiale fisico.
-Vado nell'inspector e appena sotto al nome del materiale trovo la voce "shader" e dal menu a tendina seleziono la categoria "gRally"-> PhysRoadv2
-![](img/gStageEditor/unity_shader_physroadv2.jpg)
+Having the material selected, go to the "inspector".
+Just below the name of the material you have a "Shader" property. 
+Click on the dropdown menu and navigate to "gRally" and select "PhysRoad v2"
 
-Ora 
+![](img/gStageEditor/gRally_Physroadv2.jpg)
+
+Now the material should looks like this
+![](img/gStageEditor/physroadv2_mat2.jpg)
+
+Be1ore adding the textures, a brief explanation of what you see:
+* **Albedo (with Smoothness Map)** Put here a texture file with Albedo in the RGB channels and Smoothness in the Alpha channel.
+* **Normal map** Put here the Normal map. Pay attention that the normal map is set as "normal map" in the texture file properties.
+  To check this, select the normal map file, go to the "inspector" and set the "Texture type" as "Normal Map".
+* **(R)Spec-(G)Transparency-(B)AO-(A)WetMap** Put here a texture file with these maps as single channels:
+  - R channel for the Specular Map
+  - G channel for Transparency
+  - B channel for Ambient Occlusion
+  - Alpha channel for the WetMap. Wetmap for us is a map similar to an height map where the "deepest" part of the texture starts to collect more water when it rains. Take care that the deepest pixel are bright.
+* **Tiling Main Textures** Here you can set the UV tiling multiplier
+* **Offset Main Textures** Here you can set the UV Offset
+* **Tiling Multipliers for far textures** Here you can set a different UV map for far main textures reducing the tiling effect.
+* **Transition distance (in meters)**  Here you can set the distance from the camera to start using the multiplied UV tiliing for far textures
+* **Transition falloff**  Here you can set how strong or weak is the transition between the near main textures and the far ones.
+* **Mask clip value**  Here you can set how strong is the clipping of the transparency
+* **_GR_displacement** Here you can set the vertex displacement. Leave at 0. You'll be able to check the vertex displacement later using the PhysDebug gameobject.
+* **Use Groove Tex** Here you can choose if you want to use a Groove map.
+* **Groove map** Put here the Groove map
+* **Use Puddles Texture** Here you can choose if you want to use a puddles texture map.
+  For every puddles texture file you can set up to 4 different puddles textures using the 4 RGBA channels. 
+* **Puddles Texture** Put here the puddles texture.
+* **Puddles Size** Here you can set the size of the puddles textures.
+* **Physical Texture** Put here the Phys texture.
+  To create a new one you have at least 2 method:
+  1. You can copy the phys texture sample you should find here
+![](img/gStageEditor/phytex_sample.jpg)
+  Assign to the material, assign the material to the object and use our editor you find in the "gRally" menu
+![](img/gStageEditor/phystex_edit.jpg)
+
