@@ -165,8 +165,30 @@ Be1ore adding the textures, a brief explanation of what you see:
 * **Puddles Size** Here you can set the size of the puddles textures.
 * **Physical Texture** Put here the Phys texture.
   To create a new one you have at least 2 method:
-  1. You can copy the phys texture sample you should find here
+  1 - You can put the phys texture sample you should find here
 ![](img/gStageEditor/phytex_sample.jpg)
-  Assign to the material, assign the material to the object and use our editor you find in the "gRally" menu
+  into the phys material where you want the new phys texture.
+  Assign the phys material to the geometry. Go to the gRally menu and select as below:
 ![](img/gStageEditor/phystex_edit.jpg)
+  It will be open a new window with the phys texture editor.
+![](img/gStageEditor/Phys_editor_firstrun.jpg)
+  The buttons are quite self-explaining, so just few words on it.
+  <kbd>Prev</kbd> and <kbd>Next</kbd> is used to navigate trough the Phys materials **assigned** to the scenes objects.
+  Next to <kbd>Next</kbd> button there is the number of material you're modifying and its name.
+  The "opacity" controls the phys texture opacity over the Albedo.
+  The dropdown  on the right is used to define which material (and its grip properties) are painted on the phys texture.
+  
+  The painting works like this:
+  The image is divided by 16 columns and 16 rows.
+  So we have 256 cells and every cell has a kind of coordinate (column by row number) and it should be painted with a unique grip value.
+  In our example we want to create a grass phys texture with all the cells that share one kind of grass material grip value.
+  To do this, press the <kbd>All X</kbd> and <kbd>All Y</kbd> buttons.
+  Go to the dropdown menu (where you see "tarmac max grip" ) and select "grass med grip".
+  Then press the <kbd>Paint</kbd> button.
+  It should become like this
+![](img/gStageEditor/grass_medgrip.jpg)
 
+  If you are satisfied,  press <kbd>Save</kbd> button.
+  The editor will create a "PhysTextures" folder with the phys texture created.
+  The same texture it's assigned to the "grass" material
+![](img/gStageEditor/phys_tex_assigned.jpg)
