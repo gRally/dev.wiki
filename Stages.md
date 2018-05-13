@@ -73,18 +73,18 @@ To do this, simply go to the `gRally` Menu:
 ![](img/gStageEditor/grally_menu.jpg)
 
 Click on:
-1. Create layers
-2. Create default stage data
-3. Create temp, stage and layout0 scenes
+**1. Create layers**
+**2. Create default stage data**
+**3. Create temp, stage and layout0 scenes** <br>
 About the 4th command, at the moment it's not necessary and it will be used when you'll want to add a stage layout, for example to create a reverse path or to extend/cut the stage.
 When you'll complete the first layout and you're ok with everything, you can add a new layout with that command and redo all the layout configuration steps you'll doing now.
 
 The layers you created are useful to define particular functionalities to the gameobjects set with a specific layer.
 For example, if you create an object to collide with, you have to select the object, go to the Layers properties and choose "COLLISION"
 
-The  default stage data contains some info about the stage, like the latitude, longitude and the default surface library;
+The **default stage data** contains some info about the stage, like the latitude, longitude and the default surface library;
 
-The "Create temp, stage and layout0 scenes" creates and populates the 3 basic scenes needed to have a working stage for **gRally**;
+The "**Create temp, stage and layout0 scenes**" creates and populates the 3 basic scenes needed to have a working stage for **gRally**;
 
 ![](img/gStageEditor/default_scenes.jpg)
 
@@ -119,8 +119,9 @@ As you can see in the "Hierarchy" panel I have 3 gameobjects inside the "stage" 
 
 Now you must set a property to these geometries to say to gRally that those geometries have physical attributes and they must be used for the simulation.
 To do this you have to select the 2 gameobjects "grass001" and "road" .
-Go to the "inspector" panel, look to the top right of this panel where there is the property "layer", click on the dropdown menu and select "COLLISION"
+Go to the "inspector" panel, look to the top right of this panel where there is the property "layer", click on the dropdown menu and select "COLLISION".
 ![](img/gStageEditor/set_collision.jpg)
+
 
 Now you have to add two physical materials: a grass material and an asphalt one.
 As you did before with geometries, you add a "Materials" folder.
@@ -136,7 +137,7 @@ Name it "grass".
 Now the material created has the default Unity3d standard material based on the standard shader (it's a PBR shader with a metallic workflow).
 You need to change it with a gRally physical material.
 
-Having the material selected, go to the "inspector".
+With the material selected, go to the "inspector".<br>
 Just below the name of the material you have a "Shader" property. 
 Click on the dropdown menu and navigate to "gRally" and select "PhysRoad v2"
 
@@ -145,7 +146,7 @@ Click on the dropdown menu and navigate to "gRally" and select "PhysRoad v2"
 Now the material should looks like this
 ![](img/gStageEditor/physroadv2_mat2.jpg)
 
-Before adding the textures, a brief explanation of what you see:
+Before adding the textures, a brief explanation of the material properties:
 * **Albedo (with Smoothness Map)** Put here a texture file with Albedo in the RGB channels and Smoothness in the Alpha channel.
 * **Normal map** Put here the Normal map. Pay attention that the normal map is set as "normal map" in the texture file properties.
   To check this, select the normal map file, go to the "inspector" and set the "Texture type" as "Normal Map".
@@ -172,7 +173,7 @@ Before adding the textures, a brief explanation of what you see:
   
   1 - You can put the phys texture sample you should find here
   
-![](img/gStageEditor/phytex_sample.jpg)
+  ![](img/gStageEditor/phytex_sample.jpg)
 
   into the phys material where you want the new phys texture.
   Assign the phys material to the geometry. Go to the gRally menu and select as below:
@@ -211,28 +212,31 @@ Before adding the textures, a brief explanation of what you see:
   ![](img/gStageEditor/phys_tex_assigned.jpg)
 
 Now add the other graphical textures.
+The sample textures are available [here](example_files/textures.zip).
+Download them and extract them inside the "textures" folder under the Assets folder.<br>
+After this, drag&drop the right textures inside the material texture slots as shown below.
 ![](img/gStageEditor/grass_full_textures.jpg)
 
 Ok. Now you can repeat this for the road material.
 At the end it should be like this.
 ![](img/gStageEditor/road_mat_settings.jpg)
 
-Good. Now our "fantastic" special stage is quite complete.
+Good.<br>Now our "fantastic" special stage is quite complete.<br>
 It remains to add the information gRally needs to understand how to drive on it. 
-So, to do this you need to create a layout.
+To do this you need to create a layout.<br>
 In the "Prepare the workspace" you created, using the gRally menu, the scene layout that contains a gameobject named "layout".
 
 Select it and go to the "inspector".
 ![](img/gStageEditor/layout_part1.jpg)
 
 Insert the information requested.
-Name: it's the special stage name referred to this layout.
-Description: few words to describe your stage. It will be displayed during the stage loading phase.
-Nation: choose the country where stage is located.
-Surfaces and Tags: they will be useful when will introduce filters to find special stages. At the moment you can leave as default.
-Save times: uncheck it if you don't want that gRally save times (both local and remote). It's useful when you want to test your stage without creating any time record.
+* **Name**: it's the special stage name referred to this layout.
+* **Description**: few words to describe your stage. It will be displayed during the stage loading phase.
+* **Nation**: choose the country where stage is located.
+* **Surfaces and Tags**: they will be useful when will introduce filters to find special stages. At the moment you can leave as default.
+* **Save times**: uncheck it if you don't want that gRally save times (both local and remote). It's useful when you want to test your stage without creating any time record.
 
-Next part is "layout path"
+Next go to "layout path" section.
 ![](img/gStageEditor/layout_part2.jpg)
 
 Here you have to load the path of the stage.
@@ -242,7 +246,7 @@ To create the paths you can use 3 methods:
 - use a path created with Moose's procedural rally stages tool
 
 For this stage we used the first method.
-We created a straight spline 1km long and then exported in XML using the dedicated exporter script you downloaded in the prerequisities section.
+We created a straight spline 1km long and then exported in XML using the 3dsmax exporter script you downloaded in the prerequisities section.
 The script is simple: select the spline, run the script.
 It opens a new window, save the XML file as "layout0.xml".
 You can download it [here](example_files/layout0.zip).
