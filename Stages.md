@@ -220,6 +220,7 @@ In the "Prepare the workspace" you created, using the gRally menu, the scene lay
 
 Select it and go to the "inspector".
 ![](img/gStageEditor/layout_part1.jpg)
+
 Insert the information requested.
 Name: it's the special stage name referred to this layout.
 Description: few words to describe your stage. It will be displayed during the stage loading phase.
@@ -229,6 +230,7 @@ Save times: uncheck it if you don't want that gRally save times (both local and 
 
 Next part is "layout path"
 ![](img/gStageEditor/layout_part2.jpg)
+
 Here you have to load the path of the stage.
 To create the paths you can use 3 methods:
 - use a spline created in 3dsmax 
@@ -254,18 +256,26 @@ Scroll down to the "start/finish"  and set all the position like this.
 Now you have to add the signals for the different time positions.
 In order to do this, you have to add a mesh collider component to the road gameobject.
 Select the road gameobject, go to the "inspector", press the <kbd>Add Component</kbd> button and select "Physics->Mesh collider".
+
 Select again the layout gameobject, scroll to the "start/finish" section and press the <kbd>Place signals</kbd>.
 gStageEditor places the corrected signals mesh on the road, according to the marker positions you set before.
 ![](img/gStageEditor/signals_placed.jpg)
 At this moment you can export the stage to gRally.
 The stage is completed for a working rally.
 To export to gRally you have to go to the gRally menu and choose "Export Stage".
+
 Go to this Steam folder
+
 ![](img/gStageEditor/export_path.jpg)
+
 Create a folder "WikiStage" and select it to export.
 When it's done launch gRally and go to <kbd>choose stage</kbd> button
+
 ![](img/gStageEditor/choose_stage.jpg)
+
 Scroll until you find the stage WikiStage.
+
 ![](img/gStageEditor/wikiStage.jpg)
+
 
 Let's drive it now!
