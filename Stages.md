@@ -224,13 +224,48 @@ Insert the information requested.
 Name: it's the special stage name referred to this layout.
 Description: few words to describe your stage. It will be displayed during the stage loading phase.
 Nation: choose the country where stage is located.
-Surfaces: select the stage surfaces
-Tags: AAAAAAAAAAAAAAAAA
+Surfaces and Tags: they will be useful when will introduce filters to find special stages. At the moment you can leave as default.
 Save times: uncheck it if you don't want that gRally save times (both local and remote). It's useful when you want to test your stage without creating any time record.
 
 Next part is "layout path"
 ![](img/gStageEditor/layout_part2.jpg)
 Here you have to load the path of the stage.
-To create the paths you can use 2 methods:
+To create the paths you can use 3 methods:
 - use a spline created in 3dsmax 
-- use a path created with Sentieri
+- use a path created with Sentieri Unity Asset
+- use a path created with Moose's procedural rally stages tool
+
+For this stage we used the first method.
+We created a straight spline 1km long and then exported in XML using the dedicated exporter script you downloaded in the prerequisities section.
+The script is simple: select the spline, run the script.
+It opens a new window, save the XML file as "layout0.xml".
+You can download it [here](example_files/layout0.zip).
+Create a "LayoutPaths" folder inside "Assets" and extract the XML file inside this new folder.
+
+Now, with the layout gameobject selected, go to the "layout path", press the <kbd>import XML</kbd> button and select the file.
+
+When the import finish (with a simple layout it's very fast) you'll find some new marker in the 3d scene view and you'll find the spline points in the inspector.
+![](img/gStageEditor/layout_imported.jpg)
+The big white one is the start position.
+
+Now you must set the start/splits time/end positions.
+Scroll down to the "start/finish"  and set all the position like this.
+![](img/gStageEditor/start_end_positions.jpg)
+Now you have to add the signals for the different time positions.
+In order to do this, you have to add a mesh collider component to the road gameobject.
+Select the road gameobject, go to the "inspector", press the <kbd>Add Component</kbd> button and select "Physics->Mesh collider".
+Select again the layout gameobject, scroll to the "start/finish" section and press the <kbd>Place signals</kbd>.
+gStageEditor places the corrected signals mesh on the road, according to the marker positions you set before.
+![](img/gStageEditor/signals_placed.jpg)
+At this moment you can export the stage to gRally.
+The stage is completed for a working rally.
+To export to gRally you have to go to the gRally menu and choose "Export Stage".
+Go to this Steam folder
+![](img/gStageEditor/export_path.jpg)
+Create a folder "WikiStage" and select it to export.
+When it's done launch gRally and go to <kbd>choose stage</kbd> button
+![](img/gStageEditor/choose_stage.jpg)
+Scroll until you find the stage WikiStage.
+![](img/gStageEditor/wikiStage.jpg)
+
+Let's drive it now!
