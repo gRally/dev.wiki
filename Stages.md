@@ -23,10 +23,10 @@ It's strongly recommended to take a look at the ["interface&essentials"](https:/
 
 Now just a quick tour about Unity3d environment.
 Launch it and you'll see something like this
-![](/img/gStageEditor/unity_start2.jpg)
+![](img/gStageEditor/unity_start2.jpg)
 
 Click con "New" button and you'll have this
-![](/img/gStageEditor/unity_new2.jpg)
+![](img/gStageEditor/unity_new2.jpg)
 
  1. Insert the project name
  2. Insert the folder where you like to store it;
@@ -61,12 +61,15 @@ Make sure to have all the items checked and click **Import**.
 
 Now you have a new folder called **gStageEditor** into your Assets folder:
 ![](img/gStageEditor/gStageEditor_folder.jpg)
+
 :warning: **Please, leave the gStageEditor folder tree as you get from import or future upgrade. It'll be easier for us to help you for any problem about it.**
+
 
 #### 1. Prepare the workplace
 After the installation the first thing to do is to prepare the requisities to define a stage;
 
 To do this, simply go to the `gRally` Menu:
+
 ![](img/gStageEditor/grally_menu.jpg)
 
 Click on:
@@ -125,6 +128,7 @@ Select the "Assets" folder,  right click and select <kbd>Create</kbd>, then <kbd
 Name it "Materials".
 
 ![](img/gStageEditor/unity_create_folder.jpg)
+
 After that, you can create there the 2 materials.
 Select "Materials" folder, right click and select <kbd>Create</kbd>, then <kbd>Material</kbd>.
 Name it "grass".
