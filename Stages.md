@@ -18,15 +18,15 @@ To start creating a stage you need as following:
 ### Unity3d
 We will not explain how to use Unity3d. We recommend to learn the interface and the basic operations using the official learning resources. You'll find here [https://unity3d.com/learn/tutorials](https://unity3d.com/learn/tutorials)
 
-Strongly recommended to take a look at the ["interface&essentials"](https://unity3d.com/learn/tutorials/topics/interface-essentials) video section.
+It's strongly recommended to take a look at the ["interface&essentials"](https://unity3d.com/learn/tutorials/topics/interface-essentials) video section.
 
 
 Now just a quick tour about Unity3d environment.
-Start it and you'll see something like this
-![Unity start](/img/gStageEditor/Unity_start.jpg)<br>
+Launch it and you'll see something like this
+![Unity start](/img/gStageEditor/unity_start.jpg)<br>
 
 Click con "New" button and you'll have this
-![Unity new](/img/gStageEditor/Unity_new.jpg)<br>
+![Unity new](/img/gStageEditor/unity_new.jpg)<br>
 
  1. Insert the project name
  2. Insert the folder where you like to store it;
