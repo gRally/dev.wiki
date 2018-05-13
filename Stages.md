@@ -141,7 +141,7 @@ Click on the dropdown menu and navigate to "gRally" and select "PhysRoad v2"
 Now the material should looks like this
 ![](img/gStageEditor/physroadv2_mat2.jpg)
 
-Be1ore adding the textures, a brief explanation of what you see:
+Before adding the textures, a brief explanation of what you see:
 * **Albedo (with Smoothness Map)** Put here a texture file with Albedo in the RGB channels and Smoothness in the Alpha channel.
 * **Normal map** Put here the Normal map. Pay attention that the normal map is set as "normal map" in the texture file properties.
   To check this, select the normal map file, go to the "inspector" and set the "Texture type" as "Normal Map".
@@ -173,11 +173,11 @@ Be1ore adding the textures, a brief explanation of what you see:
   into the phys material where you want the new phys texture.
   Assign the phys material to the geometry. Go to the gRally menu and select as below:
   
-![](img/gStageEditor/phystex_edit.jpg)
+  ![](img/gStageEditor/phystex_edit.jpg)
 
   It will be open a new window with the phys texture editor.
   
-![](img/gStageEditor/Phys_editor_firstrun.jpg)
+  ![](img/gStageEditor/Phys_editor_firstrun.jpg)
 
   The buttons are quite self-explaining, so just few words on it.
   <kbd>Prev</kbd> and <kbd>Next</kbd> is used to navigate trough the Phys materials **assigned** to the scenes objects.
@@ -187,17 +187,50 @@ Be1ore adding the textures, a brief explanation of what you see:
   
   The painting works like this:
   The image is divided by 16 columns and 16 rows.
-  So we have 256 cells and every cell has a kind of coordinate (column by row number) and it should be painted with a unique grip value.
+  So we have 256 cells and every cell has a kind of coordinate (column by row number) and it could be painted with a unique grip value. In this way you can create grip variations inside the physical texture.
+  
   In our example we want to create a grass phys texture with all the cells that share one kind of grass material grip value.
   To do this, press the <kbd>All X</kbd> and <kbd>All Y</kbd> buttons.
   Go to the dropdown menu (where you see "tarmac max grip" ) and select "grass med grip".
   Then press the <kbd>Paint</kbd> button.
   It should become like this
   
-![](img/gStageEditor/grass_medgrip.jpg)
+  ![](img/gStageEditor/grass_medgrip.jpg)
 
   If you are satisfied,  press <kbd>Save</kbd> button.
   The editor will create a "PhysTextures" folder with the phys texture created.
+  ![](img/gStageEditor/phys_texture_created.jpg)
+
+
   The same texture it's assigned to the "grass" material
   
-![](img/gStageEditor/phys_tex_assigned.jpg)
+  ![](img/gStageEditor/phys_tex_assigned.jpg)
+
+Now add the other graphical textures.
+![](img/gStageEditor/grass_full_textures.jpg)
+
+Ok. Now you can repeat this for the road material.
+At the end it should be like this.
+![](img/gStageEditor/road_mat_settings.jpg)
+
+Good. Now our "fantastic" special stage is quite complete.
+It remains to add the information gRally needs to understand how to drive on it. 
+So, to do this you need to create a layout.
+In the "Prepare the workspace" you created, using the gRally menu, the scene layout that contains a gameobject named "layout".
+
+Select it and go to the "inspector".
+![](img/gStageEditor/layout_part1.jpg)
+Insert the information requested.
+Name: it's the special stage name referred to this layout.
+Description: few words to describe your stage. It will be displayed during the stage loading phase.
+Nation: choose the country where stage is located.
+Surfaces: select the stage surfaces
+Tags: AAAAAAAAAAAAAAAAA
+Save times: uncheck it if you don't want that gRally save times (both local and remote). It's useful when you want to test your stage without creating any time record.
+
+Next part is "layout path"
+![](img/gStageEditor/layout_part2.jpg)
+Here you have to load the path of the stage.
+To create the paths you can use 2 methods:
+_- use a spline created in 3dsmax 
+- use a path created with Sentieri_
