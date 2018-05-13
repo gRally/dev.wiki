@@ -23,10 +23,10 @@ It's strongly recommended to take a look at the ["interface&essentials"](https:/
 
 Now just a quick tour about Unity3d environment.
 Launch it and you'll see something like this
-![](/img/gStageEditor/unity_start.jpg)<br>
+![](/img/gStageEditor/unity_start.jpg)
 
 Click con "New" button and you'll have this
-![](/img/gStageEditor/unity_new.jpg)<br>
+![](/img/gStageEditor/unity_new.jpg)
 
  1. Insert the project name
  2. Insert the folder where you like to store it;
