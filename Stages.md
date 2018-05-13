@@ -232,5 +232,5 @@ Next part is "layout path"
 ![](img/gStageEditor/layout_part2.jpg)
 Here you have to load the path of the stage.
 To create the paths you can use 2 methods:
-_- use a spline created in 3dsmax 
-- use a path created with Sentieri_
+- use a spline created in 3dsmax 
+- use a path created with Sentieri
