@@ -211,6 +211,30 @@ Before adding the textures, a brief explanation of the material properties:
   
   ![](img/gStageEditor/phys_tex_assigned.jpg)
 
+By default `gStageEditor` has some preconfigured material: you can add/edit all the material types, to have, for example, more tarmac on a tarmac stage or more gravel 
+types on gravel stages: the default color/values *(shown ingame when you press <key>F1</key>)*:
+
+|Color                                                                 |Type            | usable Grip |
+|--------------------------------------------------------------------- |--------------- | ----------- |
+|![](http://www.ghiboz.com/color.php?W=80&H=24&R=000&G=000&B=000)      |Tarmac max grip | 1.0         |
+|![](http://www.ghiboz.com/color.php?W=80&H=24&R=048&G=048&B=048)      |Tarmac med grip | 0.5         |
+|![](http://www.ghiboz.com/color.php?W=80&H=24&R=096&G=096&B=096)      |Tarmac min grip | 0.0         |
+|![](http://www.ghiboz.com/color.php?W=80&H=24&R=212&G=160&B=023)      |Gravel max grip | 1.0         |
+|![](http://www.ghiboz.com/color.php?W=80&H=24&R=255&G=208&B=071)      |Gravel med grip | 0.5         |
+|![](http://www.ghiboz.com/color.php?W=80&H=24&R=255&G=255&B=119)      |Gravel min grip | 0.0         |
+|![](http://www.ghiboz.com/color.php?W=80&H=24&R=111&G=078&B=055)      |Dirt max grip   | 1.0         |
+|![](http://www.ghiboz.com/color.php?W=80&H=24&R=159&G=126&B=103)      |Dirt med grip   | 0.5         |
+|![](http://www.ghiboz.com/color.php?W=80&H=24&R=207&G=174&B=151)      |Dirt min grip   | 0.0         |
+|![](http://www.ghiboz.com/color.php?W=80&H=24&R=000&G=159&B=000)      |Grass max grip  | 1.0         |
+|![](http://www.ghiboz.com/color.php?W=80&H=24&R=000&G=207&B=000)      |Grass med grip  | 0.5         |
+|![](http://www.ghiboz.com/color.php?W=80&H=24&R=000&G=255&B=000)      |Grass min grip  | 0.0         |
+|![](http://www.ghiboz.com/color.php?W=80&H=24&R=023&G=095&B=103)      |Snow max grip   | 1.0         |
+|![](http://www.ghiboz.com/color.php?W=80&H=24&R=071&G=143&B=151)      |Snow med grip   | 0.5         |
+|![](http://www.ghiboz.com/color.php?W=80&H=24&R=119&G=191&B=199)      |Snow min grip   | 0.0         |
+|![](http://www.ghiboz.com/color.php?W=80&H=24&R=023&G=0095&B=103)     |Ice max grip    | 1.0         |
+|![](http://www.ghiboz.com/color.php?W=80&H=24&R=071&G=143&B=151)      |Ice med grip    | 0.5         |
+|![](http://www.ghiboz.com/color.php?W=80&H=24&R=119&G=191&B=199)      |Ice min grip    | 0.0         |
+
 Now add the other graphical textures.
 The sample textures are available [here](example_files/textures.zip).
 Download them and extract them inside the "textures" folder under the Assets folder.<br>
