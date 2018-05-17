@@ -72,15 +72,15 @@ Now let's go racing!!
    If you want, you can select a previous one changing the slider position
    
 **Stage selection**
-1. Stage selector
-2. Name of the stage, description and version on the right
-3. Stage version selector: by default the latest stage version is choosen. If you want, you can select a previous one changing the slider position
+7. Stage selector
+8. Name of the stage, description and version on the right
+9. Stage version selector: by default the latest stage version is choosen. If you want, you can select a previous one changing the slider position
 
 **Session section**
 
-1. Set date and time to race
-2. Set the air temperature
-3. Set the cloud coverage
+10. Set date and time to race
+11. Set the air temperature
+12. Set the cloud coverage
  
-**Drive section**<br>
+**Drive section**
 13. Drive: click and enjoy gRally!!
