@@ -72,6 +72,7 @@ Now let's go racing!!
    If you want, you can select a previous one changing the slider position
    
 **Stage selection**
+
 7. Stage selector
 8. Name of the stage, description and version on the right
 9. Stage version selector: by default the latest stage version is choosen. If you want, you can select a previous one changing the slider position
