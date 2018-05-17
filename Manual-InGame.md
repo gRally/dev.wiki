@@ -1,5 +1,5 @@
 # Ingame Manual
-![ingame](img/ingame.png)
+![ingame](img/ingame_incar.jpg)
 
 After pressing the "Drive" button (see 2.5) and after the loading screen, you will find yourself at the wheel of the car. From your seat, you will see some panels:
 
@@ -19,24 +19,24 @@ You can move these panels wherever simply dragging&dropping them with the mouse.
 :warning: When you will be at the wheel of your car, at the beginning of the stage, your car will be blocked with the handbrake. Indeed, the purple bar *(handbrake)* is showing it. To start driving you need to unblock the handbrake (pressing the button or acting on the device you've setted as handbrake).
 
 ## F1: Tyre
-![tyre](img/f1_tyre.png)
+![tyre](img/F1_tyre_2.jpg)
 
 If you press **`F1`** button, in the bottom right corner appears the tyre info panel: for the time being, it is showing the pressure for each tyre *(in [bars](https://en.wikipedia.org/wiki/Bar_(unit)))* and the temperature *(in °celsius)*.
 
 ## F2: Graphics Settings
-![sky](img/f2_graphics_settings.png)
+![sky](img/F2_graphics_settings_2.jpg)
 
 If you press **`F2`** button, in the middle of the screen appears the sky info: here you can modify some settings like the time of the day, the clouds level, the fog, etc...
 
 ## F3: Feedback
-![ff](img/f3_feedback.png)
+![ff](img/F3_feedback_2.jpg)
 
 If you press **`F3`** button, in the bottom right corner appears the force feedback info panel. Here you can edit the force feedback settings and save them to the *controls.ini*.
 
 ## F4: Monitor
 
 ### Single monitor or triple monitor with single render:
-![monitor](img/f4_single_monitor.png)
+![monitor](img/F4_monitor.jpg)
 
 Here you can change the fov and save it.
 
@@ -51,3 +51,11 @@ Here you can change the trimonitor settings:
  * **width**: the width of the monitor viewable area, in mm.
  * **bezel**: the width of the borders *(distance between the center and the lateral monitor)*, in mm.
  * **angle**: the angle between the center and the lateral monitor, in degree.
+
+### Telemetry:
+![monitor](img/F5_telemetry.jpg)
+
+### FPS stats:
+![monitor](img/F6_fps_stats.jpg)
+The main value you have to check is the first, the green one.
+The others are shown to help you when you have strange problem with FPS.
