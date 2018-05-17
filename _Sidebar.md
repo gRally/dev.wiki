@@ -7,10 +7,6 @@
   * [[:earth_africa: Live Rallies|Live-Rallies]]
   * [[Menu|Manual-Menu]]
   * [[In game|Manual-InGame]]
-* Config
-  * [[General|ConfigGrally]]
-  * [[Graphics|ConfigRender]]
-  * [[Controls|ConfigControls]]
 * [[:art: Stages Creation|Stages]]
   * [[Prerequisites|Stages#prerequisites]]
   * [[Unity3d|Stages#unity3d]]
