@@ -58,22 +58,27 @@ Lights     | <kbd>L</kbd>
 Look Left  | <kbd>N</kbd>
 Look Right | <kbd>M</kbd>
 
-###  Drive
+Drive
 Now let's go racing!!
 ![](img/grally_main_menu.jpg)
 **Car section** 
-1. Car choice
-2. Name of the car
-3. Car description
-4. Car paint: it opens a new window with our showroom were you can choose a livery or paint your car with any colors you like driven by some colors patterns
-5. Setup garage: you can change and create your setups
-6. Quick setup changer: you can load one of the saved setups
-7. Car version: by default the latest car version is choosen.
+1. Car selector
+2. Name of the car, description and version
+3. Car paint: it opens a new window with our showroom were you can choose a livery or paint your car with any colors you like driven by some colors patterns
+4. Setup garage: you can change and create your setups
+5. Quick setup changer: you can load one of the saved setups
+6. Car version selector: by default the latest car version is choosen.
    If you want, you can select a previous one changing the slider position
-
+   
 **Stage selection**
+7. Stage selector
+8. Name of the stage, description and version on the right
+9. Stage version selector: by default the latest stage version is choosen. If you want, you can select a previous one changing the slider position
 
 **Session section**
-
-    ### Drive section
- 11. Drive: click and enjoy!!
+10. Set date and time to race
+11. Set the air temperature
+12. Set the cloud coverage
+ 
+Drive section
+13. Drive: click and enjoy gRally!!
