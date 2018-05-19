@@ -19,14 +19,21 @@ You can move these panels wherever simply dragging&dropping them with the mouse.
 :warning: When you will be at the wheel of your car, at the beginning of the stage, your car will be blocked with the handbrake. Indeed, the purple bar *(handbrake)* is showing it. To start driving you need to unblock the handbrake (pressing the button or acting on the device you've setted as handbrake).
 
 ## F1: Tyre
-![tyre](img/F1_tyre_2.jpg)
+![tyre](img/F1_tyre_3.jpg)
 
-If you press **`F1`** button, in the bottom right corner appears the tyre info panel: for the time being, it is showing the pressure for each tyre *(in [bars](https://en.wikipedia.org/wiki/Bar_(unit)))* and the temperature *(in °celsius)*.
+If you press **`F1`** button, in the bottom right corner appears the tyre info panel.
+Looking to the sample image, the info shown are:
+1. the tyre type
+2. the cyan/bright blu is the graphic overview about tyres temperatures. There is the internal and external tyre temperatures
+3. Grip level
+4. Which surface the tyre is touching
+5. First numbers row is external - internal temperatures *(in °celsius)*
+   Secondo row is the pressure *(in [bars](https://en.wikipedia.org/wiki/Bar_(unit)))* 
 
 ## F2: Graphics Settings
 ![sky](img/F2_graphics_settings_2.jpg)
 
-If you press **`F2`** button, in the middle of the screen appears the sky info: here you can modify some settings like the time of the day, the clouds level, the fog, etc...
+If you press **`F2`** button, in the middle of the screen appears the sky info: here you can modify some settings like the time of the day, the clouds coverage, and the graphic effects.
 
 ## F3: Feedback
 ![ff](img/F3_feedback_2.jpg)
@@ -57,5 +64,6 @@ Here you can change the trimonitor settings:
 
 ### FPS stats:
 ![monitor](img/F6_fps_stats.jpg)
+
 The main value you have to check is the first, the green one.
-The others are shown to help you when you have strange problem with FPS.
+The others are shown to help you when you report strange problem with FPS.
