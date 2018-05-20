@@ -20,9 +20,7 @@ The other pages/settings are explained later.
 Into this page you can customize the Codriver AI, but the first thing that you should do is select the codriver, mostly for the non italian people :grin:
 
 ## Controls
-[![controls](https://github.com/gRally/dev/wiki/img/Config-Controls.png)](https://github.com/gRally/dev/wiki/img/Config-Controls.png)
-
-This is one of the biggest changes of this menu:
+[![Controls configuration](https://img.youtube.com/vi/gBr0B5V9r3Y/0.jpg)](https://youtu.be/gBr0B5V9r3Y "Controls configuration")
 
 ### Analogic controls
 To set your analog control you just need to click the radio button on the left of the interested control *(ie: `steering wheel`)* and move the axis, so you can see a graph that show how will work the control in **gRally**
