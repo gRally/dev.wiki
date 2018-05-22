@@ -18,6 +18,10 @@ You can move these panels wherever simply dragging&dropping them with the mouse.
 
 :warning: When you will be at the wheel of your car, at the beginning of the stage, your car will be blocked with the handbrake. Indeed, the purple bar *(handbrake)* is showing it. To start driving you need to unblock the handbrake (pressing the button or acting on the device you've setted as handbrake).
 
+## Start procedure:
+When you start driving the countdown start to decrease: you have **30 seconds** to reach the starting line _(there's the banner across the road and the rally sign to indicate it)_:
+To avoid false start the **latest 3 seconds** before the start the countdown become purple, and you should stay locked to avoid 30 seconds of penalty;
+
 ## F1: Tyre
 ![tyre](img/F1_tyre_3.jpg)
 
@@ -28,7 +32,7 @@ Looking to the sample image, the info shown are:
 3. Grip level
 4. Which surface the tyre is touching
 5. First numbers row is external - internal temperatures *(in °celsius)*
-   Secondo row is the pressure *(in [bars](https://en.wikipedia.org/wiki/Bar_(unit)))* 
+   Second row is surface ID and the pressure *(in [bars](https://en.wikipedia.org/wiki/Bar_(unit)))* 
 
 ## F2: Graphics Settings
 ![sky](img/F2_graphics_settings_2.jpg)
