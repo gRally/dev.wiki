@@ -280,7 +280,7 @@ Now, with the layout gameobject selected, go to the "layout path", press the <kb
 
 When the import finish (with a simple layout it's very fast) you'll find some new marker in the 3d scene view and you'll find the spline points in the inspector.
 ![](img/gStageEditor/layout_imported.jpg)
-The big white one is the start position.
+The big white one is the start position.<br>
 :warning: **It's really important that the white point is over the mesh with the COLLISION layer assigned,** if not you'll have a freeze of the sim during the loading phase.
 
 Now you must set the start/splits time/end positions.
@@ -317,7 +317,7 @@ Let's drive it now!
 ### Suggested (but not requested) Unity Assets for stage creations
 In order to use our shader "Phys v2 Blend 2 Mat" you must have meshes with Vertex Color painted. To do this you have two main ways:
 1. Paint the mesh inside your 3d software 
-2. Use a Unity asset and paint directly on the Unity3d editor.
-We suggest to use these free assets for Vertex Painting.
-**Vertex Painter Pro**: a really good Vertex Paint tool (but not only) made by Jason Booth. You can find free here https://github.com/slipster216/VertexPaint .
+2. Use a Unity asset and paint directly on the Unity3d editor.<br>
+We suggest to use these free assets for Vertex Painting.<br>
+**Vertex Painter Pro**: a really good Vertex Paint tool (but not only) made by Jason Booth. You can find free here https://github.com/slipster216/VertexPaint .<br>
 **Probuilder**: not just a vertex painter tool but a set of tools to modify geometries directly inside Unity viewport. It manages also the UVs. It's free and made by Unity (actually made by Procore, now part of Unity). 
