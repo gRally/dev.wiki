@@ -315,7 +315,8 @@ Scroll until you find the stage WikiStage.
 Let's drive it now!
 
 ### Additional notes
-The "Phys v2 Blend 2 Mat" is useful to mix two set of textures to mimic two different material blend.<br>
+In the gRally dropdown shader list, you'll find also a shader called "Phys v2 Blend 2 Mat".<br>
+This is useful to mix two set of textures to mimic two different material blend.<br>
 To make the blend happens you have first to drag&drop the textures in the correct slots and then paint the Vertex Color Alpha channel of the mesh.<br>
 To do this you have two main ways:
 1. Paint the mesh inside your 3d software 
