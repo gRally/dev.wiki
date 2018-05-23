@@ -323,4 +323,4 @@ In order to use our shader "Phys v2 Blend 2 Mat" you must have meshes with Verte
 We suggest to use these free assets for Vertex Painting.<br>
 
 **Vertex Painter Pro**: a really good Vertex Paint tool (but not only) made by Jason Booth. You can find free here https://github.com/slipster216/VertexPaint .<br>
-**Probuilder**: not just a vertex painter tool but a set of tools to modify geometries directly inside Unity viewport. It manages also the UVs. It's free and made by Unity (actually made by Procore, now part of Unity). 
+**Probuilder**: not just a vertex painter tool but a set of tools to modify geometries directly inside Unity viewport. It manages also the UVs. It's free and made by Unity (actually made by Procore, now part of Unity). You'll find it on the Unity Asset Store. 
