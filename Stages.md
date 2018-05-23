@@ -314,12 +314,15 @@ Scroll until you find the stage WikiStage.
 
 Let's drive it now!
 
-
-### Suggested (but not requested) Unity Assets for stage creations
-In order to use our shader "Phys v2 Blend 2 Mat" you must have meshes with Vertex Color painted. To do this you have two main ways:
+### Additional notes
+The "Phys v2 Blend 2 Mat" is useful to mix two set of textures to mimic two different material blend.<br>
+To make the blend happens you have first to drag&drop the textures in the correct slots and then paint the Vertex Color Alpha channel of the mesh.<br>
+To do this you have two main ways:
 1. Paint the mesh inside your 3d software 
 2. Use a Unity asset and paint directly on the Unity3d editor.<br>
 
+
+### Suggested (but not requested) Unity Assets for stage creations
 We suggest to use these free assets for Vertex Painting.<br>
 
 **Vertex Painter Pro**: a really good Vertex Paint tool (but not only) made by Jason Booth. You can find free here https://github.com/slipster216/VertexPaint .<br>
