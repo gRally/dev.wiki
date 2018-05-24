@@ -24,6 +24,7 @@ Into this page you can customize the Codriver AI, but the first thing that you s
 
 ### Control tip 1
 ![dont touch](https://i.imgur.com/mmwbJbo.png)
+
 ⚠️ you need to use these buttons **ONLY** when you want reduce the wheel or pedal run: in 90% of times you **never** click these!
 
 ### Analogic controls
