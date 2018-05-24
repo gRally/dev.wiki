@@ -22,6 +22,10 @@ Into this page you can customize the Codriver AI, but the first thing that you s
 ## Controls
 [![Controls configuration](https://img.youtube.com/vi/gBr0B5V9r3Y/0.jpg)](https://youtu.be/gBr0B5V9r3Y "Controls configuration")
 
+### Control tip 1
+![dont touch](https://i.imgur.com/mmwbJbo.png)
+⚠️ you need to use these buttons **ONLY** when you want reduce the wheel or pedal run: in 90% of times you **never** click these!
+
 ### Analogic controls
 To set your analog control you just need to click the radio button on the left of the interested control *(ie: `steering wheel`)* and move the axis, so you can see a graph that show how will work the control in **gRally**
 
