@@ -314,6 +314,10 @@ Scroll until you find the stage WikiStage.
 
 Let's drive it now!
 
+If you're reading at this point, you should have done all right. 
+If something is not working and you're stuck, you can download the working full project from here https://www.ghiboz.com/gRally/WikiStage_1km.7z.
+
+
 ### Additional notes
 In the gRally dropdown shader list, you'll find also a shader called "Phys v2 Blend 2 Mat".<br>
 This is useful to mix two set of textures to mimic two different material blend.<br>
