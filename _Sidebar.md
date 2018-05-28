@@ -10,6 +10,7 @@
   * [[Prerequisites|Stages#prerequisites]]
   * [[Unity3d|Stages#unity3d]]
   * [[gStageEditor|Stages#gstageeditor]]
+* [[:robot: Mods|Mods]
 * :nerd_face: Nerd section
   * [[Versions]]
   * [[Issues]]
