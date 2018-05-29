@@ -56,7 +56,7 @@ Go to Unity menu Edit-> Project Settings
 ![](img/gStageEditor/projectSettings.jpg)
 <br>Select "Player" and scroll to "other settings". 
 ![](img/gStageEditor/gamma.jpg)
-Change Color Space to "Linear".
+<br>Change Color Space to "Linear".
 
 Then, again from the Project Settings, go to "Quality"
 ![](img/gStageEditor/qualitySettings.jpg)
