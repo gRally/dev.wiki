@@ -50,17 +50,17 @@ According to this layout, here a brief panels explanation:
 In Unity3d, a  **GameObject** is the name of everything you place into a scene: can be a light, a camera, a 3d mesh or something else.
 
 Before adding the gRally tools I suggest you to set some project settings in order to have the best match in terms of visual preview with the game.
-This step is** strongly recommended** but not necessary.
+This step is ** strongly recommended** but not necessary.
 
 Go to Unity menu Edit-> Project Settings
 ![](img/gStageEditor/projectSettings.jpg)
-Select "Player" and scroll to "other settings". 
+<br>Select "Player" and scroll to "other settings". 
 ![](img/gStageEditor/gamma.jpg)
 Change Color Space to "Linear".
 
 Then, again from the Project Settings, go to "Quality"
 ![](img/gStageEditor/qualitySettings.jpg)
-In this category you can set quality levels for the different quality levels.
+<br>In this category you can set quality levels for the different quality levels.
 We suggest to start, to change the "Ultra" level as following and leave the others as they're set.
 - AntiAliasing -> Disabled
 - Shadow Cascades -> Two Cascades
@@ -68,7 +68,7 @@ We suggest to start, to change the "Ultra" level as following and leave the othe
 
 After this, from Project Settings select "Graphics", uncheck the "use defaults" in the "Low (Tier1)"
 ![](img/gStageEditor/graphicsSetting_1.jpg)
-From the Tier1 settings, just change "Rendering path" to "Deferred".
+<br>From the Tier1 settings, just change "Rendering path" to "Deferred".
 ![](img/gStageEditor/graphicsSetting_2.jpg)
 
 Ok. Now you are ready to add gStageEditor
