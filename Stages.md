@@ -6,7 +6,7 @@ To start creating a stage you need as following:
 * 3dsmax starting from 2012 version 
 
 * Unity3d *(currently we use Unity 2017.4 LTS)* 
-  You can download it from here [link to the installer](https://download.unity3d.com/download_unity/9231f953d9d3/UnityDownloadAssistant-2017.4.1f1.exe?_ga=2.44372196.1796183212.1525502446-297794404.1510949832)
+  You can download it from here [link to the installer](https://download.unity3d.com/download_unity/645c9050ba4d/UnityDownloadAssistant-2017.4.4f1.exe?_ga=2.242648578.1284376356.1527619052-297794404.1510949832)
   
 * gStageEditor *(our asset for unity3d)* https://github.com/gRally/gStageEditor/releases
   This is our asset with tools to define the stage (physical material, split times, general information about the stage, create and manage the replay cameras)
@@ -49,6 +49,29 @@ According to this layout, here a brief panels explanation:
 
 In Unity3d, a  **GameObject** is the name of everything you place into a scene: can be a light, a camera, a 3d mesh or something else.
 
+Before adding the gRally tools I suggest you to set some project settings in order to have the best match in terms of visual preview with the game.
+This step is** strongly recommended** but not necessary.
+
+Go to Unity menu Edit-> Project Settings
+![](img/gStageEditor/projectSettings.jpg)
+Select "Player" and scroll to "other settings". 
+![](img/gStageEditor/gamma.jpg)
+Change Color Space to "Linear".
+
+Then, again from the Project Settings, go to "Quality"
+![](img/gStageEditor/qualitySettings.jpg)
+In this category you can set quality levels for the different quality levels.
+We suggest to start, to change the "Ultra" level as following and leave the others as they're set.
+- AntiAliasing -> Disabled
+- Shadow Cascades -> Two Cascades
+- V-Sync Count -> Don't Sync
+
+After this, from Project Settings select "Graphics", uncheck the "use defaults" in the "Low (Tier1)"
+![](img/gStageEditor/graphicsSetting_1.jpg)
+From the Tier1 settings, just change "Rendering path" to "Deferred".
+![](img/gStageEditor/graphicsSetting_2.jpg)
+
+Ok. Now you are ready to add gStageEditor
 
 ### gStageEditor
 The first thing to do is to install **gStageEditor** package: download from the [[Prerequisites|Stages#prerequisites]] section at the top of this page.
