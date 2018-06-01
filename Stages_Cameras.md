@@ -48,9 +48,9 @@ At the end, you can press the "Stop Simulation" button.
 ### Additional notes
 
 **Fixed Cam**
-You can set a cam as a fixed cam.
-Select the cam in the hierarchy panel.
-Go to the inspector and switch ON the "Is fixed" property.
+<br>You can set a cam as a fixed cam.
+<br>Select the cam in the hierarchy panel.
+<br>Go to the inspector and switch ON the "Is fixed" property.
 ![](img/gStageEditor/fixedCam.jpg)
 
 
