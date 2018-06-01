@@ -16,10 +16,11 @@ When you finished with the cam positioning, you have to set the logic about chan
 First of all you have to sort the cameras.
 Press "Sort cameras"
 ![](img/gStageEditor/sortCameras.jpg)
-<br> The camera markers are now renamed based on the near value of path length.
+<br> The camera markers are now renamed based on the near value of path length.<br>
 ![](img/gStageEditor/sortedCams.jpg)
+
 <br> Now you're ready to set the cam changing logic.
-Press the "Start simulation" button.
+<br> Press the "Start simulation" button.
 ![](img/gStageEditor/startSim.jpg)
 <br> Unity now opens a new window with the first 2 cams.
 ![](img/gStageEditor/camViewer.jpg)
