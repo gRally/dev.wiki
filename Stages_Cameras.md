@@ -45,8 +45,13 @@ At the end, you can press the "Stop Simulation" button.
 ![](img/gStageEditor/stopSim.jpg)
 <br> Now you can export the stage.
 
+### Additional notes
 
-
+**Fixed Cam**
+You can set a cam as a fixed cam.
+Select the cam in the hierarchy panel.
+Go to the inspector and switch ON the "Is fixed" property.
+![](img/gStageEditor/fixedCam.jpg)
 
 
 
