@@ -10,6 +10,7 @@
   * [[Prerequisites|Stages#prerequisites]]
   * [[Unity3d|Stages#unity3d]]
   * [[gStageEditor|Stages#gstageeditor]]
+  * [[Add Replay Cameras|Stages_Cameras]]
 * [[:robot: Mods|Mods]]
   * [[Codrivers|Mods#create-codriver]]
 * :nerd_face: Nerd section
