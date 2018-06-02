@@ -21,4 +21,5 @@ In this run you can see:
 If you are making the pacenotes for a new stage, the file needs to be moved from `Documents\gRally\Stages\StagenameVersioned\Pacenotes` into the installation stage _(next to the `stage.xml`)_ and renamed `pacenotesX.xml` where `x` is the layout of the stage; 
 
 If you are making your own pacenotes for you, you can leave the file in the `Documents\gRally\Stages\StagenameVersioned\Pacenotes` and choose under the stage image in the drive panel:
+
 ![](img/Recce/select.png)
