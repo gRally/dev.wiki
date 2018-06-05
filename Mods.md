@@ -1,5 +1,5 @@
 # Mods installation
-To install a mod in gRally you have 2 way: 
+To install a mod in gRally you have 2 ways: 
 1. copy and paste the .grmod link in the box and press the button **(1)**, it downloads and install directly;
 2. download the .grmod file, press the button **(2)**, choose the file and it install;
 ![](img/Mods/mods_install.png)
