@@ -69,3 +69,46 @@ After this, from Project Settings select "Graphics", uncheck the "use defaults" 
 ![](img/gStageEditor/graphicsSetting_2.jpg)
 
 Ok. Now you are ready to add gCarEditor
+
+### gCarEditor
+The first thing to do is to install **gCarEditor** package: download from the [[Prerequisites|Cars#prerequisites]] section at the top of this page.
+
+After from Unity3d go to <kbd>Assets</kbd> -><kbd>Import Package</kbd> -><kbd>Custom Package..</kbd> and choose the downloaded file :
+
+![](img/gCarEditor/package.png)
+
+Make sure to have all the items checked and click **Import**.
+
+Now you have a new folder called **gCarEditor** into your Assets folder:
+![](img/gCarEditor/assets.png)
+
+:warning: **Please, leave the gCarEditor folder tree as you get from import or future upgrade. It'll be easier for us to help you for any problem about it.**
+
+#### 1. Prepare the workplace
+After the installation the first thing to do is to prepare the requisities to define a car;
+
+To do this, simply go to the `gRally` Menu:
+
+![](img/gCarEditor/menu.png)
+
+Click on:
+**1. Create default car data**
+**2. Create car tree**
+
+The **default car data** contains some info about the car, like the name, brand, traction, description:
+![](img/gCarEditor/car_data.png)
+
+The "**car tree**" creates everything you need to build a car (a skeleton, to be edited and improved later) to have a working car for **gRally**;
+
+![](img/gCarEditor/car_tree.png)
+- Wheel base: the distance in meters from the front axle and the rear axle;
+- Track/tread (front): the distance in meters between the front left and the front right wheel _(center)_;
+- Track/tread (rear): the distance in meters between the rear left and the rear right wheel _(center)_;
+- Wheel size (front): the commercial size of the front wheels;
+- Wheel size (rear): the commercial size of the rear wheels;
+- 
+⚠️ all these settings are editable later, but is better set these this time 'cause each parameter affect different settings;
+
+once you created the car tree, you can see the `RallyCar` gameobject with all the child needed;
+![](img/gCarEditor/rally_car.png)
+
