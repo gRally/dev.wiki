@@ -112,3 +112,40 @@ The "**car tree**" creates everything you need to build a car (a skeleton, to be
 once you created the car tree, you can see the `RallyCar` gameobject with all the child needed;
 ![](img/gCarEditor/rally_car.png)
 
+To this sample I used this car: https://www.assetstore.unity3d.com/en/#!/content/69324
+
+### Meshes
+The car mesh must be aligned with Z positive in front and the center must be in the rear axle:
+
+The car meshes needs to be placed under these gameobjects:
+- **RallyCar/Body/Common** for the meshes that must be seen in exterior and in interior view;
+- **RallyCar/Body/Ext** for the meshes that must be seen only in exterior view;
+- **RallyCar/Body/Int** for the meshes that must be seen only in interior view;
+
+![](img/gCarEditor/car_in_common.png)
+
+In my example, you can see that the car is rotated by 180° and not centered to 0.0.0 to the rear axle.. we can move and rotate directly from unity to have the right position/orientation. ⚠️ the `Common` gameobject must be in 0.0.0 and not rotated, please rotate only the childs.
+
+The wheel meshes must be placed under these gameobjects:
+- **RallyCar/WheelFL**
+- **RallyCar/WheelFR**
+- **RallyCar/WheelBL**
+- **RallyCar/WheelBR**
+
+And same like the car body, you can move/rotate the mesh but only the child, not the gameobject listed above;
+
+![](img/gCarEditor/car_meshes.png)
+
+Here I placed the basic meshes in the right place.
+
+### Materials
+The most important material is the car body material, go on choose it (selecting from the car body mesh):
+
+![](img/gCarEditor/material_body.png)
+
+This material must use the `gRally/grsCarTemporary2` shader and must have these textures:
+- **Template**: a transparent png with only the items that must be added over the livery: like the emergency decal, the door handles, the window seals, the windscreens, the grids, etc...
+- **Decals**: leave it blank, it's added automatically;
+- **Ambient occlusion**: ao for the body or white if you don't have one;
+- **Metallic**:  RGB => Specular, A => Smoothness;
+- **Normal**: the normal map: if you don't have one, there's a texture called `flat_normal` to use;
