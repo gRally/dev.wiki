@@ -12,6 +12,7 @@
   * [[gStageEditor|Stages#gstageeditor]]
   * [[Add Replay Cameras|Stages_Cameras]]
   * [[Recce|Recce]]
+* [[:art: Cars Creation|Cars]]
 * [[:robot: Mods|Mods]]
   * [[Codrivers|Mods#create-codriver]]
 * :nerd_face: Nerd section
