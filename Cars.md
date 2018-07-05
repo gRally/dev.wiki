@@ -11,6 +11,10 @@ To start creating a car you need as following:
   This is our asset with tools to define the car _(physics, 3d stuff)_
   You have just to download the last one with the higher version number
 
+### Example Project
+in this link you can find the '[unity car](https://www.assetstore.unity3d.com/en/?stay#!/content/32351)' project example to use with gRally.. is not full working (for example the interiors, the lights are not full managed), but the chassis, wheels, livery, sound, phyiscs are fully functional.
+
+https://www.ghiboz.com/gRally/GWK.rar
 
 ### Unity3d
 We will not explain how to use Unity3d. We recommend to learn the interface and the basic operations using the official learning resources. You'll find here [https://unity3d.com/learn/tutorials](https://unity3d.com/learn/tutorials)
