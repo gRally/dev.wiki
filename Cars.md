@@ -153,3 +153,20 @@ This material must use the `gRally/grsCarTemporary2` shader and must have these 
 - **Ambient occlusion**: ao for the body or white if you don't have one;
 - **Metallic**:  RGB => Specular, A => Smoothness;
 - **Normal**: the normal map: if you don't have one, there's a texture called `flat_normal` to use;
+
+### Sounds:
+The GameObject that contains the sounds is `RallyCar->Body` .
+
+The first elements are for the shift and brake sounds;
+
+Next, there are **External** and **Internal** sections: the only difference is that the **External** sounds are heard when the camera is outside the car and **Internal** when you're inside the car;
+![](img/gCarEditor/sounds_1.png)
+The **Power** and the **Coaster** section has the availiabilty to add many sounds, to be mixed together to have a more realistic output sound:
+The mix is managed with the 2 curves: Volume and Pitch;
+
+The **Pitch** usually is a linear curve, where in the x axis there's the ratio between the rpm and rpm max, and the y axis has the pitch (1.0 is the natural sound recordered);
+
+The **Volume** is a curve where in the x axis (like the Pitch) there's the ratio between the rpm and rpm max, the y axis has the gain of the sound item;
+
+After the two sections (**Power** and **Coaster**) that should have many items, there are 3 optional audio: **Reverse**, **Idle** and **MaxRPM**.. the curves are managed like above;
+⚠️I suggest to use max 2 sounds mixed each time.
