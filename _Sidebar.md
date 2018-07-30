@@ -16,6 +16,7 @@
 * [[:robot: Mods|Mods]]
   * [[Codrivers|Mods#create-codriver]]
 * :nerd_face: Nerd section
+  * [[Telemetry|Telemetry]]
   * [[Versions]]
   * [[Issues]]
   * [[F5 Graph Values|GraphValues]]
