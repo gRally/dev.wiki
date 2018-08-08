@@ -50,6 +50,8 @@ here is the id with the related description:
 |54 | SterrAngle.FR         |
 |55 | SteerAngle.RL         |
 |56 | SteerAngle.RR         |
+|57 | Turbo Pressure        |
+|58 | Engine Pressure       |
 
 > :warning: ** List of abbreviations**
 
