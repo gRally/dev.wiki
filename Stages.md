@@ -140,11 +140,14 @@ As you can see in the "Hierarchy" panel I have 3 gameobjects inside the "stage" 
 - "1km" is the reference to the FBX file
 - "grass001" and "road" are referring to the 2 objects inside that file.
 
-Now you must set a property to these geometries to say to gRally that those geometries have physical attributes and they must be used for the simulation.
+Now you must set two different properties of these geometries to say to gRally that those geometries have physical attributes and they must be used for the simulation.
 To do this you have to select the 2 gameobjects "grass001" and "road" .
-Go to the "inspector" panel, look to the top right of this panel where there is the property "layer", click on the dropdown menu and select "COLLISION".
+Then go to the "inspector" panel and look to the top right of this panel.<br><br>
+Here you have : "Static" and "Layer".<br>
+Set "unchecked" for Static and where there is the property "Layer", click on the dropdown menu and select "COLLISION".
 ![](img/gStageEditor/set_collision.jpg)
 
+For all the other gameobjects that are not related with the simulation, you can enable the "Static" properties.
 
 Now you have to add two physical materials: a grass material and an asphalt one.
 As you did before with geometries, you add a "Materials" folder.
@@ -231,7 +234,7 @@ Before adding the textures, a brief explanation of the material properties:
 
 
   The same texture it's assigned to the "grass" material
-  
+
   ![](img/gStageEditor/phys_tex_assigned.jpg)
 
 By default `gStageEditor` has some preconfigured material: you can add/edit all the material types, to have, for example, more tarmac on a tarmac stage or more gravel 
