@@ -1,5 +1,5 @@
 # Welcome to the gRally wiki!
-here you can find some useful informations about confugre gRally to obtain the maximum and guidelines to gRally Mod.
+Here you can find some useful informations about configure gRally to get the best driving experience and, if you are a modder, to find the guidelines to add your contents.
 
 ![](https://www.instagram.com/p/BglBTvslX_z/media/?size=l)
 
