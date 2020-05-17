@@ -1,4 +1,4 @@
-#:warning: **This guide will change according to the development**
+:warning: **As the development is not finished, something could be different. Contact us in our Discord server, we'll be more than happy to help you. You find us at this link [https://discord.gg/c7dbDn2](https://discord.gg/c7dbDn2)**
 
 
 ### Prerequisites
