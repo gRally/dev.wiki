@@ -12,15 +12,15 @@ Play with the settings to find the right balance quality/performance. Some setti
 
 ![video settings2](https://github.com/gRally/dev/wiki/img/video_config_pag2.jpg)
 
-![video settings2](https://github.com/gRally/dev/wiki/img/video_config_pag3.jpg)
+![video settings3](https://github.com/gRally/dev/wiki/img/video_config_pag3.jpg)
 
-![video settings2](https://github.com/gRally/dev/wiki/img/video_config_pag4.jpg)
+![video settings4](https://github.com/gRally/dev/wiki/img/video_config_pag4.jpg)
 
-![video settings2](https://github.com/gRally/dev/wiki/img/video_config_pag5.jpg)
+![video settings5](https://github.com/gRally/dev/wiki/img/video_config_pag5.jpg)
 
 ## Audio
 
-![video settings2](https://github.com/gRally/dev/wiki/img/audio_settings.jpg)
+![audio settings](https://github.com/gRally/dev/wiki/img/audio_settings.jpg)
 
 ## Pacenotes
 
@@ -43,7 +43,9 @@ To set your analog control you just need to click the radio button on the left o
 
 You can set the maximum and minimum value for each control clicking the button on the left/right of the slide.<br>You can change the linearity of the control moving the slider below the graph
 
-You can invert/no invert the control with the toggle button.
+You can invert the control with the toggle button if , with controller on the rest position, you have the full axis graph visible.
+
+![invert axis](https://github.com/gRally/dev/wiki/img/invert_axis.jpg)
 
 ### Goofy controls
 The analogic and digital controls are now unified: this means that for the analog controls like steering, accelerate, handbrake, etc. it's possible use an analogic controller or a digital controller.
@@ -69,34 +71,35 @@ Engine     | <kbd>E</kbd>
 Lights     | <kbd>L</kbd>
 Look Left  | <kbd>N</kbd>
 Look Right | <kbd>M</kbd>
+Wipers | <kbd>W</kbd> 
 
 ### Load/Save configurations
 
 You can Load or Save controllers configuration file using this buttons. 
 
-![video settings2](https://github.com/gRally/dev/wiki/img/control_settings_loadSave.jpg)
+![Load and Save](https://github.com/gRally/dev/wiki/img/control_settings_loadSave.jpg)
 
 From left to right: Load, Save and Save with a different filename.
 
-### Drive
+# Drive
 
-Now let's go racing!!
+Now the configuration is done, it's time to race!!!
 ![](img/grally_main_menu.jpg)
 **Car section** 
+
 1. Car selector
 2. Name of the car, description and version
 3. Car paint: it opens a new window with our showroom were you can choose a livery or paint your car with any colors you like driven by some colors patterns
 4. Setup garage: you can change and create your setups
 5. Quick setup changer: you can load one of the saved setups
-6. Car version selector: by default the latest car version is choosen.
-   If you want, you can select a previous one changing the slider position
-   
+6. Car version selector: by default the latest car version is choosen
+   If you want, you can select a different one changing the slider position (modders should be more interested on this option than simdriver)
 
 **Stage selection**
 
 7. Stage selector
 8. Name of the stage, description and version on the right
-9. Stage version selector: by default the latest stage version is choosen. If you want, you can select a previous one changing the slider position
+9. Stage version selector: by default the latest stage version is choosen. If you want, you can select a different one changing the slider position
 
 **Session section**
 
