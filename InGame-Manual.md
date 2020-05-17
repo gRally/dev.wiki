@@ -7,7 +7,7 @@ First of all is important to clarify the start procedure.
 :warning: As soon as you get in car, at the beginning of the stage, your car is locked by the handbrake as shown by the handbrake bar ( the purple one). **To start driving you need to unlock the handbrake** (pressing the button or acting on the device you've set as handbrake controller).
 
 Then you have to start driving to the starting line cause the countdown start to run: you have **27 seconds** to reach the starting line _(there's the banner across the road and the rally sign to indicate it)_:
-In the **last 3 seconds you have to keep the car stationary to avoid time penalty (30 sec added) for false start **, it's not important how far you're from the starting line, it's more important you keep stationary in that phase.
+In the **last 3 seconds you have to keep the car stationary to avoid time penalty (30 sec added) for false start**, it's not important how far you're from the starting line, it's more important you keep stationary in that phase.
 
 To follow a recap about in-game interface with the main and optional panels.
 
