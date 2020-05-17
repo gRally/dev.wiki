@@ -10,10 +10,6 @@ The first and simple configuration is to change the video resolution: click the 
 
 ![video settings2](https://github.com/gRally/dev/wiki/img/video_config_pag2.jpg)
 
-Into this page you need to set the right resolution and the fullscreen.
-
-The other pages/settings are explained later.
-
 ## Pacenotes
 
 [![pacenotes](img/Config-Pacenotes.png)](img/Config-Pacenotes.png)
