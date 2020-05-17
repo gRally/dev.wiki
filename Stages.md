@@ -1,18 +1,20 @@
-:warning: **This guide will change according to the development**
+:warning: **As the development is not finished, something could be different. Contact us in our Discord server, we'll be more than happy to help you. You find us at this link [https://discord.gg/c7dbDn2](https://discord.gg/c7dbDn2)**
 
 
 ### Prerequisites
 To start creating a stage you need as following:
 * 3dsmax starting from 2012 version 
 
-* Unity3d *(currently we use Unity 2017.4 LTS)* 
-  You can download it from here [link to the installer](https://download.unity3d.com/download_unity/645c9050ba4d/UnityDownloadAssistant-2017.4.4f1.exe?_ga=2.242648578.1284376356.1527619052-297794404.1510949832)
+* Unity3d *(currently we use Unity 2018.4 LTS)* 
+  You can download it from Unity website. Follow the "Get Started" button and download the personal edition (it's free)
   
 * gStageEditor *(our asset for unity3d)* https://github.com/gRally/gStageEditor/releases
   This is our asset with tools to define the stage (physical material, split times, general information about the stage, create and manage the replay cameras)
   You have just to download the last one with the higher version number
 
-* this script for 3d studio to export a spline for the road https://gist.github.com/ghiboz/005d72b6eec3a75bc000
+* this script for 3d studio to export a spline for the road https://gist.github.com/ghiboz/005d72b6eec3a75bc000 .
+
+  It's useful to define the layout that is used byb Grally to check starting line, splits time and so on.
 
 
 ### Unity3d
