@@ -1,12 +1,14 @@
 Welcome aboard!
-when you launch **gRally.exe** the `Drive` page appears, but before you drive, you need to configure some things:
+When you launch **gRally** the `Drive` page appears, but the first time, before you drive, you need to configure some things:
 
- > :warning: All the settings are saved automatically, so you only need to change the setting!
+ > :warning: All the settings are saved automatically, so you only need to change them.
 
 ## Video/Display
 The first and simple configuration is to change the video resolution: click the config button on the top bar
 
-[![video settings](https://github.com/gRally/dev/wiki/img/Config-Display.png)](https://github.com/gRally/dev/wiki/img/Config-Display.png)
+![video settings](https://github.com/gRally/dev/wiki/img/video_config_pag1.jpg)
+
+![video settings2](https://github.com/gRally/dev/wiki/img/video_config_pag2.jpg)
 
 Into this page you need to set the right resolution and the fullscreen.
 
@@ -73,6 +75,7 @@ Now let's go racing!!
 6. Car version selector: by default the latest car version is choosen.
    If you want, you can select a previous one changing the slider position
    
+
 **Stage selection**
 
 7. Stage selector
@@ -84,6 +87,7 @@ Now let's go racing!!
 10. Set date and time to race
 11. Set the air temperature
 12. Set the cloud coverage
- 
+
 **Drive section**
+
 13. Drive: click and enjoy gRally!!
