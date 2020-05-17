@@ -5,7 +5,7 @@
   * [[:warning: First steps|FirstSteps]]
   * [[:muscle: Mods|Mods]]
   * [[:earth_africa: Live Rallies|Live-Rallies]]
-  * [[:car:In-game|InGame]]
+  * [[:car:In-Game|In-Game]]
 * [[:art: Stages Creation|Stages]]
   * [[Prerequisites|Stages#prerequisites]]
   * [[Unity3d|Stages#unity3d]]
