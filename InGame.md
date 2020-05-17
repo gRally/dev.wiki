@@ -1,5 +1,3 @@
-# In-game Manual
-
 First of all is important to clarify the start procedure.
 
 ## Start procedure
