@@ -5,4 +5,6 @@ Finished the payment process, Steam will download **gRally** and you'll find in 
 <p align="center">
 <a href="http://store.steampowered.com/app/605760/gRally/" target="_blank"><img src="img/ico_steam_big.png"/></a>
 </p>
-**Enjoy!**
+
+
+**Enjoy it!**
