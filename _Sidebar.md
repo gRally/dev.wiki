@@ -3,7 +3,7 @@
   * [[Requirements|gRally-Requirements]]
   * [[Installation|Manual-Install]]
   * [[:warning: First steps|Manual-FirstSteps]]
-  * [[:muscle: Mods list|Manual-Mods]]
+  * [[:muscle: Mods|Manual-Mods]]
   * [[:earth_africa: Live Rallies|Live-Rallies]]
   * [[In-game|Manual-InGame]]
 * [[:art: Stages Creation|Stages]]
