@@ -1,5 +1,3 @@
-# Mods creation
-
 This is a little guide that shows how to use the **gModsCreator** program, needed to create the `.grdsadmod` files.
 
 ## Create Codriver
