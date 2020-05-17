@@ -41,9 +41,7 @@ Into this page you can customize the Codriver AI, but the first thing that you s
 ### Analogic controls
 To set your analog control you just need to click the radio button on the left of the interested control *(ie: `steering wheel`)* and move the axis, you'll see a graph that show how it' working the controller in **gRally**
 
-You can set the maximum and minimum value for each control clicking the button on the left/right of the slide.<br>
-
-You can change the linearity of the control moving the slider below the graph
+You can set the maximum and minimum value for each control clicking the button on the left/right of the slide.<br>You can change the linearity of the control moving the slider below the graph
 
 You can invert/no invert the control with the toggle button.
 
