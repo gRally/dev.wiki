@@ -1,4 +1,5 @@
 # Mods List
 
-## Stages
-- [**Dragon Tail** v1.4.0](http://www.ghiboz.com/gRallyMods/Dragon_Tail/Dragon_Tail-1.4.0.grMod);
+As we're on Steam platform, we suggest to use the  [gRally Workshop](https://steamcommunity.com/app/605760/workshop/) both for publishing your content (if you're a modder) and for download mods by community (if you're just a driver). 
+
+We've already published a special stage you can subscribe and install with no effort. It will available just finished the download (you must reload gRally after download to have in the stages list).
