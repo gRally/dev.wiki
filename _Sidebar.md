@@ -13,7 +13,7 @@
   * [[Add Replay Cameras|Stages_Cameras]]
   * [[Recce|Recce]]
 * [[:art: Cars Creation|Cars]]
-* [[:robot: Mods|Mods]]
+* [[:robot: Mods|Mods Creation]]
   * [[Codrivers|Mods#create-codriver]]
 * :nerd_face: Nerd section
   * [[Telemetry|Telemetry]]
