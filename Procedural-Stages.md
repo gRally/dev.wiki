@@ -1,4 +1,6 @@
-At the moment we're the only one that can create the procedural stages due to many reasons:
+gRally offers a system to drive on procedural created stages. In this way you can drive always on different and unknown stages.
+
+At the moment we use this system on the Live rallies and we're the only one that can create the procedural stages due to many reasons:
 
 - the creation system is far from finished, we have planned to add some needed features in the next weeks & months
 - the user interface is not ready for the daily use of users, at the moment it satisfy our workflow but it needs more usabilty
