@@ -1,26 +1,30 @@
-This is a brief explanation on how it works:
+At the moment we're the only one that can create the procedural stages due to many reasons:
 
-At the moment it is not possible to create your own special stages, because the creation system is being tested.
-As soon as it is ready it will be integrated in the gRally menu.
+- the creation system is far from finished, we have planned to add some needed features in the next weeks & months
+- the user interface is not ready for the daily use of users, at the moment it satisfy our workflow but it needs more usabilty
+- it needs polishing on code and bug hunting&fixing , otherwise we'll be flooded by users complaints. At the moment we prefer to invest our time adding features
 
-For now, in order to take advantage of the procedural stages we create online rallies for everyone _(one per week)_ and at the end of the week the stages will be made available for offline racing.
+We planned to integrate it inside the gRally main menu as soon as it'll be ready.
 
-How? by simply choosing the file `.grProc` from the special stage selection menu.
+At the moment, as you can't create stages by yourself, we decided to release every 2 weeks the procedural stages we raced on in the expired Live rallies.
 
-![](https://i.imgur.com/jiiaxVu.png)
+So, if you're interested to try them, follow these easy steps.
 
-Choose your rally _(as mentioned above, each week we publish some new stages)_:
+1. Go to Drive, on the right of the stage preview image there is the "Choose a stage" button. Click it and then, in the stage selection menu, click on the icon as shown in the image below.<br>![](https://i.imgur.com/jiiaxVu.png)
 
-![](https://i.imgur.com/QrFTSdg.png)
+   
 
-Choose a stage:
+2. Choose the rally folder you're interested<br>![](https://i.imgur.com/QrFTSdg.png)
 
-![](https://i.imgur.com/YocdhTx.png)
+   
 
-and press open
+3. Choose a stage named with the `.grProc`  file extension and press "Open".<br>![](https://i.imgur.com/YocdhTx.png)
 
-![](https://i.imgur.com/RazqoRK.png)
+   
 
-and the new stage is chosen:
-1. The stage length
-2. The stage surface  _(in case of stages with mixed surfaces, you'll have all the surfaces listed)_,
+4. You'll see the selected stage in the Drive menu<br>![](https://i.imgur.com/RazqoRK.png)
+
+   Here you'll have two main info about the stage
+
+   - The stage length
+   - The stage surface  _(in case of stages with mixed surfaces, you'll have all the surfaces listed)_
