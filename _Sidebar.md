@@ -14,6 +14,7 @@
   * [[Add Replay Cameras|Stages_Cameras]]
   * [[Recce|Recce]]
 * [[:art: Cars Creation|Cars]]
+  * [[Make Cars Liveries|Make Car Liveries]]
 * [[:robot: Mods|Mods Creation]]
   * [[Codrivers|Mods Creation#create-codriver]]
 * :nerd_face: Nerd section
