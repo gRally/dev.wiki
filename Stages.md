@@ -5,7 +5,7 @@
 To start creating a stage you need as following:
 * 3dsmax starting from 2012 version 
 
-* Unity3d *(currently we use Unity 2018.4 LTS)* 
+* Unity3d *(currently we use Unity 2019.4 LTS)* 
   You can download it from Unity website. Follow the "Get Started" button and download the personal edition (it's free)
   
 * gStageEditor *(our asset for unity3d)* https://github.com/gRally/gStageEditor/releases
@@ -14,7 +14,7 @@ To start creating a stage you need as following:
 
 * this script for 3d studio to export a spline for the road https://gist.github.com/ghiboz/005d72b6eec3a75bc000 .
 
-  It's useful to define the layout that is used byb Grally to check starting line, splits time and so on.
+  It's useful to define the layout that is used by Grally to check starting line, splits time and so on.
 
 
 ### Unity3d
@@ -22,8 +22,8 @@ We will not explain how to use Unity3d. We recommend to learn the interface and 
 
 It's strongly recommended to take a look at the ["interface&essentials"](https://unity3d.com/learn/tutorials/topics/interface-essentials) video section.
 
-
 Now just a quick tour about Unity3d environment.
+
 Launch it and you'll see something like this
 ![](img/gStageEditor/unity_start2.jpg)
 
@@ -33,8 +33,7 @@ Click con "New" button and you'll have this
  1. Insert the project name
  2. Insert the folder where you like to store it;
  3. Make sure **3D** template is selected;
- 4. Leave OFF  **Enable Unity Analytics**;
- 5. Click **Create project**;
+ 5. Click **Create**;
 
 Probably when you'll start Unity3d you'll have a different interface layout, don't worry you can rearrange it as you prefere dragging the single panel in the position you feel more confortable.
 
@@ -52,18 +51,20 @@ According to this layout, here a brief panels explanation:
 In Unity3d, a  **GameObject** is the name of everything you place into a scene: can be a light, a camera, a 3d mesh or something else.
 
 Before adding the gRally tools I suggest you to set some project settings in order to have the best match in terms of visual preview with the game.
-This step is ** strongly recommended** but not necessary.
 
 Go to Unity menu Edit-> Project Settings
 ![](img/gStageEditor/projectSettings.jpg)
-<br>Select "Player" and scroll to "other settings". 
+<br>Select **"Player"** and scroll to "Other Settings". 
 ![](img/gStageEditor/gamma.jpg)
 <br>Change Color Space to "Linear".
+Scroll down until "Configuration" and set as shown below
+![](img/gStageEditor/apiLevel_UnsafeCode.jpg)
 
-Then, again from the Project Settings, go to "Quality"
+After that, still on the Project Settings window, click on **"Quality"** 
 ![](img/gStageEditor/qualitySettings.jpg)
 <br>In this category you can set quality levels for the different quality levels.
 We suggest to start, to change the "Ultra" level as following and leave the others as they're set.
+
 - AntiAliasing -> Disabled
 - Shadow Cascades -> Two Cascades
 - V-Sync Count -> Don't Sync
@@ -176,42 +177,76 @@ Now the material should looks like this
 
 Before adding the textures, a brief explanation of the material properties:
 * **Albedo (with Smoothness Map)** Put here a texture file with Albedo in the RGB channels and Smoothness in the Alpha channel.
+
 * **Normal map** Put here the Normal map. Pay attention that the normal map is set as "normal map" in the texture file properties.
   To check this, select the normal map file, go to the "inspector" and set the "Texture type" as "Normal Map".
+  
 * **(R)Spec-(G)Transparency-(B)AO-(A)WetMap** Put here a texture file with these maps as single channels:
   - R channel for the Specular Map
   - G channel for Transparency
   - B channel for Ambient Occlusion
   - Alpha channel for the WetMap. Wetmap for us is a map similar to an height map where the "deepest" part of the texture starts to collect more water when it rains. Take care that the deepest pixel are bright.
+  
 * **Tiling Main Textures** Here you can set the UV tiling multiplier
+
 * **Offset Main Textures** Here you can set the UV Offset
+
 * **Tiling Multipliers for far textures** Here you can set a different UV map for far main textures reducing the tiling effect.
+
 * **Transition distance (in meters)**  Here you can set the distance from the camera to start using the multiplied UV tiliing for far textures
+
 * **Transition falloff**  Here you can set how strong or weak is the transition between the near main textures and the far ones.
+
 * **Mask clip value**  Here you can set how strong is the clipping of the transparency
+
 * **_GR_displacement** Here you can set the vertex displacement. Leave at 0. You'll be able to check the vertex displacement later using the PhysDebug gameobject.
+
 * **Use Groove Tex** Here you can choose if you want to use a Groove map.
+
 * **Groove map** Put here the Groove map
+
 * **Use Puddles Texture** Here you can choose if you want to use a puddles texture map.
   For every puddles texture file you can set up to 4 different puddles textures using the 4 RGBA channels. 
+  
 * **Puddles Texture** Put here the puddles texture.
-* **Puddles Size** Here you can set the size of the puddles textures.
-* **Physical Texture** Put here the Phys texture.
-  To create a new one you have at least 2 method:
-  
-  1 - You can put the phys texture sample you should find here
-  
-  ![](img/gStageEditor/phytex_sample.jpg)
 
-  into the phys material where you want the new phys texture.
-  Assign the phys material to the geometry. Go to the gRally menu and select as below:
+* **Puddles Size** Here you can set the size of the puddles textures.
+
+* **Physical Texture** Put here the Phys texture. This texture define the type of simulated material.
+  Before create your first phys texture, we suggest to create a folder where put all the phys textures to keep organized the project (it will become early really crowded :) ). 
+  To do it, right click in the "Assets" folder of your Project window.
+  ![](img/gStageEditor/createFolder.jpg)
+  
+  
+Now duplicate (CTRL+D) the sample we provide 
+  ![](img/gStageEditor/phytex_sample.jpg)
+  
+  
+  and put it inside the folder you created and change its name.
+![](img/gStageEditor/savePhysTextures.jpeg)
+  
+  
+  Now, put into the phys material.
+![](img/gStageEditor/assignedPhysTexture.jpeg)
+  
+  **Assign the material to the geometry.**  The Phys Texture Editor will list only assigned phys materials.
+  
+  
+  
+  
+  
+  
+  
+  Now we want to change the sample phyx texture and assign the "grass" material properties.
+  
+  Go to the gRally menu and select as below:
   
   ![](img/gStageEditor/phystex_edit.jpg)
-
+  
   It will be open a new window with the phys texture editor.
   
-  ![](img/gStageEditor/Phys_editor_firstrun.jpg)
-
+![](img/gStageEditor/Phys_editor_firstrun.jpg)
+  
   The buttons are quite self-explaining, so just few words on it.
   <kbd>Prev</kbd> and <kbd>Next</kbd> is used to navigate trough the Phys materials **assigned** to the scenes objects.
   Next to <kbd>Next</kbd> button there is the number of material you're modifying and its name.
@@ -229,13 +264,12 @@ Before adding the textures, a brief explanation of the material properties:
   It should become like this
   
   ![](img/gStageEditor/grass_medgrip.jpg)
+  
+  When you are satisfied,  press <kbd>Save</kbd> button.
+  ![](img/gStageEditor/phys_texture_modified.jpg)
 
-  If you are satisfied,  press <kbd>Save</kbd> button.
-  The editor will create a "PhysTextures" folder with the phys texture created.
-  ![](img/gStageEditor/phys_texture_created.jpg)
 
-
-  The same texture it's assigned to the "grass" material
+  Now the material has the green grass phys texture.
 
   ![](img/gStageEditor/phys_tex_assigned.jpg)
 
