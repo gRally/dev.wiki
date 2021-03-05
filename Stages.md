@@ -52,12 +52,13 @@ In Unity3d, a  **GameObject** is the name of everything you place into a scene: 
 
 Before adding the gRally tools I suggest you to set some project settings in order to have the best match in terms of visual preview with the game.
 
-Go to Unity menu Edit-> Project Settings
+Go to Unity menu Edit-> Project Settings<br>
 ![](img/gStageEditor/projectSettings.jpg)
-<br>Select **"Player"** and scroll to "Other Settings". 
+<br>Select **"Player"** and scroll to "Other Settings". <br>
 ![](img/gStageEditor/gamma.jpg)
 <br>Change Color Space to "Linear".
-Scroll down until "Configuration" and set as shown below
+
+Scroll down until "Configuration" and set as shown below<br>
 ![](img/gStageEditor/apiLevel_UnsafeCode.jpg)
 
 After that, still on the Project Settings window, click on **"Quality"** 
@@ -218,53 +219,54 @@ Before adding the textures, a brief explanation of the material properties:
   ![](img/gStageEditor/createFolder.jpg)
   
   
+
 Now duplicate (CTRL+D) the sample we provide 
   ![](img/gStageEditor/phytex_sample.jpg)
-  
-  
+
+
   and put it inside the folder you created and change its name.
 ![](img/gStageEditor/savePhysTextures.jpeg)
-  
-  
+
+
   Now, put into the phys material.
 ![](img/gStageEditor/assignedPhysTexture.jpeg)
-  
+
   **Assign the material to the geometry.**  The Phys Texture Editor will list only assigned phys materials.
+
   
+
   
+
   
-  
-  
-  
-  
+
   Now we want to change the sample phyx texture and assign the "grass" material properties.
-  
+
   Go to the gRally menu and select as below:
-  
+
   ![](img/gStageEditor/phystex_edit.jpg)
-  
+
   It will be open a new window with the phys texture editor.
-  
+
 ![](img/gStageEditor/Phys_editor_firstrun.jpg)
-  
+
   The buttons are quite self-explaining, so just few words on it.
   <kbd>Prev</kbd> and <kbd>Next</kbd> is used to navigate trough the Phys materials **assigned** to the scenes objects.
   Next to <kbd>Next</kbd> button there is the number of material you're modifying and its name.
   The "opacity" controls the phys texture opacity over the Albedo.
   The dropdown  on the right is used to define which material (and its grip properties) are painted on the phys texture.
-  
+
   The painting works like this:
   The image is divided by 16 columns and 16 rows.
   So we have 256 cells and every cell has a kind of coordinate (column by row number) and it could be painted with a unique grip value. In this way you can create grip variations inside the physical texture.
-  
+
   In our example we want to create a grass phys texture with all the cells that share one kind of grass material grip value.
   To do this, press the <kbd>All X</kbd> and <kbd>All Y</kbd> buttons.
   Go to the dropdown menu (where you see "tarmac max grip" ) and select "grass med grip".
   Then press the <kbd>Paint</kbd> button.
   It should become like this
-  
+
   ![](img/gStageEditor/grass_medgrip.jpg)
-  
+
   When you are satisfied,  press <kbd>Save</kbd> button.
   ![](img/gStageEditor/phys_texture_modified.jpg)
 
