@@ -86,7 +86,7 @@ After from Unity3d go to <kbd>Assets</kbd> -><kbd>Import Package</kbd> -><kbd>Cu
 
 Make sure to have all the items checked and click **Import**.
 
-Now you have a new folder called **gStageEditor** into your Assets folder:
+Now you have a new folder called **gStageEditor** into your Assets folder:<br>
 ![](img/gStageEditor/gStageEditor_folder.jpg)
 
 :warning: **Please, leave the gStageEditor folder tree as you get from import or future upgrade. It'll be easier for us to help you for any problem about it.**
@@ -173,7 +173,7 @@ Click on the dropdown menu and navigate to "gRally" and select "PhysRoad v2"
 
 ![](img/gStageEditor/gRally_Physroadv2.jpg)
 
-Now the material should looks like this
+Now the material should looks like this<br>
 ![](img/gStageEditor/physroadv2_mat2.jpg)
 
 Before adding the textures, a brief explanation of the material properties:
@@ -215,29 +215,21 @@ Before adding the textures, a brief explanation of the material properties:
 
 * **Physical Texture** Put here the Phys texture. This texture define the type of simulated material.
   Before create your first phys texture, we suggest to create a folder where put all the phys textures to keep organized the project (it will become early really crowded :) ). 
-  To do it, right click in the "Assets" folder of your Project window.
+  To do it, right click in the "Assets" folder of your Project window.<br>
   ![](img/gStageEditor/createFolder.jpg)
   
   
 
-Now duplicate (CTRL+D) the sample we provide 
+Now duplicate (CTRL+D) the sample we provide <br>
   ![](img/gStageEditor/phytex_sample.jpg)
 
-
-  and put it inside the folder you created and change its name.
+  and put it inside the folder you created and change its name.<br>
 ![](img/gStageEditor/savePhysTextures.jpeg)
 
-
-  Now, put into the phys material.
+  Now, put into the phys material.<br>
 ![](img/gStageEditor/assignedPhysTexture.jpeg)
 
-  **Assign the material to the geometry.**  The Phys Texture Editor will list only assigned phys materials.
-
-  
-
-  
-
-  
+  **Assign the material to the geometry.**  The Phys Texture Editor will list only assigned phys materials.<br><br><br>
 
   Now we want to change the sample phyx texture and assign the "grass" material properties.
 
@@ -267,7 +259,7 @@ Now duplicate (CTRL+D) the sample we provide
 
   ![](img/gStageEditor/grass_medgrip.jpg)
 
-  When you are satisfied,  press <kbd>Save</kbd> button.
+  When you are satisfied,  press <kbd>Save</kbd> button.<br>
   ![](img/gStageEditor/phys_texture_modified.jpg)
 
 
