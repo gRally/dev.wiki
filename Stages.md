@@ -58,7 +58,7 @@ Go to Unity menu Edit-> Project Settings<br>
 ![](img/gStageEditor/gamma.jpg)
 <br>Change Color Space to "Linear".
 
-Scroll down until "Configuration" and set as shown below<br>
+Scroll down until "Configuration" and set "Api Compatibility Level" and "Allow unsafe code" as shown below <br>
 ![](img/gStageEditor/apiLevel_UnsafeCode.jpg)
 
 After that, still on the Project Settings window, click on **"Quality"** 
