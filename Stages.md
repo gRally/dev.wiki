@@ -13,6 +13,7 @@ To start creating a stage you need as following:
   You have just to download the last one with the higher version number
 
 * this script for 3d studio to export a spline for the road https://gist.github.com/ghiboz/005d72b6eec3a75bc000 .
+* this script for Blender to export a spline for the road https://gist.github.com/ghiboz/8b2f7193c4f0b970ae98d84ffac0fc2f . 
 
   It's useful to define the layout that is used by Grally to check starting line, splits time and so on.
 
