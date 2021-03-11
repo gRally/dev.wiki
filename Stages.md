@@ -332,7 +332,7 @@ We created a straight spline 1km long and then exported in XML using the 3dsmax 
 The script is simple: select the spline, run the script.
 It opens a new window, save the XML file as "layout0.xml".<br><br>**Blender**<br>Select the road mesh, go to "edit mode" and use "edge select" mode.<br>Select the edge in the middle of the road. Select the edge loops.<br>![](img/gStageEditor/blender_selectLoops.jpeg)
 <br>Press SHIFT+D, then press ESC and with the edge loops still selected, press P -> Selection or look at the following image.
-![](img/gStageEditor/blender_meshSeparate.jpg)<br>Blender creates a new mesh with just those edges. Now exit the edit mode, select that new object and convert it to a curve using the command below.
+![](img/gStageEditor/blender_meshSeparate.jpg)<br>Blender creates a new mesh with just those edges. Now exit the edit mode, select that new object and convert it to a curve using the command below.<br>
 ![](img/gStageEditor/blender_convertToCurve.jpg)<br>Click again the "convert to" command and now select "mesh". Now you can go to the file menu and export it.
 ![](img/gStageEditor/blender_gRallyExport.jpg)<br>In the Blender File View editor, browse the folder where you want to save the xml file.
 
