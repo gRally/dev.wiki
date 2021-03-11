@@ -3,7 +3,7 @@
 
 ### Prerequisites
 To start creating a stage you need as following:
-* 3dsmax starting from 2012 version 
+* Blender 2.92 or 3dsmax starting from 2012 version 
 
 * Unity3d *(currently we use Unity 2019.4 LTS)* 
   You can download it from Unity website. Follow the "Get Started" button and download the personal edition (it's free)
@@ -230,7 +230,8 @@ Now duplicate (CTRL+D) the sample we provide <br>
   Now, put into the phys material.<br>
 ![](img/gStageEditor/assignedPhysTexture.jpeg)
 
-  **Assign the material to the geometry.**  The Phys Texture Editor will list only assigned phys materials.<br><br><br>
+  **Assign the material to the geometry.** <br>To do this you can drag&drop the material over the mesh.
+The Phys Texture Editor will list only assigned phys materials.<br><br><br>
 
   Now we want to change the sample phyx texture and assign the "grass" material properties.
 
@@ -305,7 +306,7 @@ At the end it should be like this.
 Good.<br>Now our "fantastic" special stage is quite complete.<br>
 It remains to add the information gRally needs to understand how to drive on it. 
 To do this you need to create a layout.<br>
-In the "Prepare the workspace" you created, using the gRally menu, the scene layout that contains a gameobject named "layout".
+In the "Prepare the workspace", you created, using the gRally menu, the scene layout that contains a gameobject named "layout".
 
 Select it and go to the "inspector".
 ![](img/gStageEditor/layout_part1.jpg)
@@ -322,15 +323,20 @@ Next go to "layout path" section.
 
 Here you have to load the path of the stage.
 To create the paths you can use 3 methods:
-- use a spline created in 3dsmax 
+- use a spline created in Blender or 3dsmax 
 - use a path created with Sentieri Unity Asset
 - use a path created with Moose's procedural rally stages tool
 
-For this stage we used the first method.
+For this stage we used the first method.<br>Two words about the spline export both 3dsmax and Blender.<br><br>**3dsmax**
 We created a straight spline 1km long and then exported in XML using the 3dsmax exporter script you downloaded in the prerequisities section.
 The script is simple: select the spline, run the script.
-It opens a new window, save the XML file as "layout0.xml".
-You can download it [here](example_files/layout0.zip).
+It opens a new window, save the XML file as "layout0.xml".<br><br>**Blender**<br>Select the road mesh, go to "edit mode" and use "edge select" mode.<br>Select the edge in the middle of the road. Select the edge loops.<br>![](img/gStageEditor/blender_selectLoops.jpeg)
+<br>Press SHIFT+D, then press ESC and with the edge loops still selected, press P -> Selection or look at the following image.
+![](img/gStageEditor/blender_meshSeparate.jpg)<br>Blender creates a new mesh with just those edges. Now exit the edit mode, select that new object and convert it to a curve using the command below.
+![](img/gStageEditor/blender_convertToCurve.jpg)<br>Click again the "convert to" command and now select "mesh". Now you can go to the file menu and export it.
+![](img/gStageEditor/blender_gRallyExport.jpg)<br>In the Blender File View editor, browse the folder where you want to save the xml file.
+
+If you want to quickly test a sample layout spline, you can download it [here](example_files/layout0.zip).
 Create a "LayoutPaths" folder inside "Assets" and extract the XML file inside this new folder.
 
 Now, with the layout gameobject selected, go to the "layout path", press the <kbd>import XML</kbd> button and select the file.
@@ -339,7 +345,7 @@ When the import finish (with a simple layout it's very fast) you'll find some ne
 ![](img/gStageEditor/layout_imported.jpg)
 The big white one is the start position.<br>
 
-:warning: **It's really important that the white point is over the mesh with the COLLISION layer assigned,** if not you'll have a freeze of the sim during the loading phase.
+:warning: **It's really important that the white marker is over the road mesh,** if not you'll have a freeze of the sim during the loading phase.
 
 Now you must set the start/splits time/end positions.
 Scroll down to the "start/finish"  and set all the position like this.
@@ -351,11 +357,11 @@ Select the road gameobject, go to the "inspector", press the <kbd>Add Component<
 Select again the layout gameobject, scroll to the "start/finish" section and press the <kbd>Place signals</kbd>.
 gStageEditor places the corrected signals mesh on the road, according to the marker positions you set before.
 ![](img/gStageEditor/signals_placed.jpg)
-At this moment you can export the stage to gRally.
-The stage is completed for a working rally.
-To export to gRally you have to go to the gRally menu and choose "Export Stage".
+Now you're ready to export the stage to gRally.
 
-Go to this Steam folder
+To export it you have to go to the gRally menu and choose "Export Stage".
+
+Browse to this Steam folder
 
 ![](img/gStageEditor/export_path.jpg)
 
