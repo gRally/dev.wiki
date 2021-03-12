@@ -76,8 +76,4 @@ After this, from Project Settings select "Graphics", uncheck the "use defaults" 
 <br>From the Tier1 settings, just change "Rendering path" to "Deferred".
 ![](img/gStageEditor/graphicsSetting_2.jpg)
 
-Ok. Now you are ready to add the 
-
-[gStageEditor]: https://github.com/gRally/dev/wiki/Stages_gStageEditor
-
-. 
+Ok. Now you are ready to add the **gStageEditor**.<br>Go to the next page. https://github.com/gRally/dev/wiki/Stages_gStageEditor
