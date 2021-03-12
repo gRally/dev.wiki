@@ -11,6 +11,7 @@
   * [[Prerequisites|Stages#prerequisites]]
   * [[Unity3d|Stages#unity3d]]
   * [[gStageEditor|Stages_gStageEditor]]
+  * [[gStageEditor|Layout|Stages_gStageEditor_Layout]]
   * [[Layout|Stages_gStageEditor_Layout]]
   * [[Add Replay Cameras|Stages_Cameras]]
   * [[Recce|Recce]]

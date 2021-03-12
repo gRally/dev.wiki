@@ -217,4 +217,4 @@ At the end it should be like this.<br>
 
 Good.<br>Now our "beautiful" :blush: special stage is quite complete.<br>
 It remains to add the information gRally needs to understand how to drive on it. 
-To do this you need to create a layout.<br>In the **Layout** page we'll show how to do it.
+To do this you need to create a layout.<br>In the **Layout** page we'll show how to do it. Go to https://github.com/gRally/dev/wiki/Stages_gStageEditor_Layout
