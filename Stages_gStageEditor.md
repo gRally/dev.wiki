@@ -42,8 +42,9 @@ Now you have 3 scenes in the Hierarchy, you just need to add the 3d stuff into t
 * **layout0** scene: The stage needs at least one layout _(you can add some other layouts from the menu)_.
   Every layout contains the path of the layout, the camera info, and all the 3d that is only needed in this specific layout, for example, the marshalls zone at the start of the stage, must be placed here, 'cause in the hypothetical layout1 _(reverse of layout0)_ the marshalls zone will be in another place.
 
-Now you're ready to create your first stage.
-To help you understanding how to export a stage, we created a FBX file with a simple stage 1km long with just two basic ground meshes: grass and road.
+### Create your first stage
+
+Helping you to understand the whole process, we thought to provide you a FBX file with a simple 1km long stage.
 This file is downloadable [here](example_files/1km.zip)
 
 Now go to your empty project.
@@ -51,26 +52,25 @@ Go to the "Assets" folder, select it, right click and select <kbd>Create</kbd>, 
 Name it "Meshes".
 Open the "1km.zip" file and extract the FBX inside the "Meshes" folder.
 Your project should be something like this
-![](img/gStageEditor/unity_meshes_2.jpg)
+<img src="img/gStageEditor/unity_meshes_2.jpg" style="zoom: 90%;" />
 
-
-Now add the "1km" prefab you have in the "Meshes" folder inside the "stage" scene. Using drag&drop into the "stage" scene in the "scene" panel , it uses the original position of the object you're adding.
-Otherwise, Unity3d will use the center of the cam view as pivot origin.
+Now add the "1km" prefab that you have in the "Meshes" folder inside the "stage" scene. Using drag&drop into the "stage" scene in the <kbd>Hierarchy</kbd> panel , it uses the original position of the object you're adding.
+Otherwise, Unity3d will use the center of the cam view as pivot origin. If this happens, we suggest to put the "1km" gameobject to the world origin.
 
 ![](img/gStageEditor/unity_add_meshes2.jpg)
 
-As you can see in the "Hierarchy" panel I have 3 gameobjects inside the "stage" scene:
+As you can see in the <kbd>Hierarchy</kbd> panel I have 3 gameobjects inside the "stage" scene:
 - "1km" is the reference to the FBX file
 - "grass001" and "road" are referring to the 2 objects inside that file.
 
 Now you must set two different properties of these geometries to say to gRally that those geometries have physical attributes and they must be used for the simulation.
 To do this you have to select the 2 gameobjects "grass001" and "road" .
 Then go to the "inspector" panel and look to the top right of this panel.<br><br>
-Here you have : "Static" and "Layer".<br>
-Set "unchecked" for Static and where there is the property "Layer", click on the dropdown menu and select "COLLISION".
+Here you have : <kbd>Static</kbd> and <kbd>Layer</kbd>.<br>
+Set <kbd>Static</kbd> "unchecked" and where there is the property <kbd>Layer</kbd>, click on the dropdown menu and select "COLLISION".
 ![](img/gStageEditor/set_collision.jpg)
 
-For all the other gameobjects that are not related with the simulation, you can enable the "Static" properties.
+For all the other gameobjects that are not related with the simulation, you can enable the <kbd>Static</kbd> property.
 
 Now you have to add two physical materials: a grass material and an asphalt one.
 As you did before with geometries, you add a "Materials" folder.
@@ -148,36 +148,30 @@ Now duplicate (CTRL+D) the sample we provide <br>
   Now, put into the phys material.<br>
 ![](img/gStageEditor/assignedPhysTexture.jpeg)
 
-  **Assign the material to the geometry.** <br>To do this you can drag&drop the material over the mesh.
+**Assign the material to the geometry.** <br>To do this you can drag&drop the material over the mesh.
 The Phys Texture Editor will list only assigned phys materials.<br><br><br>
 
-  Now we want to change the sample phyx texture and assign the "grass" material properties.
+Now we want to change the sample phyx texture and assign the "grass" material properties.
 
-  Go to the gRally menu and select as below:
+Go to the gRally menu and select as below:<br>![](img/gStageEditor/phystex_edit.jpg)
 
-  ![](img/gStageEditor/phystex_edit.jpg)
+It will be open a new window with the phys texture editor.<br>![](img/gStageEditor/Phys_editor_firstrun.jpg)
 
-  It will be open a new window with the phys texture editor.
+The buttons are quite self-explaining, so just few words on it.
+<kbd>Prev</kbd> and <kbd>Next</kbd> is used to navigate trough the Phys materials **assigned** to the scenes objects.
+Next to <kbd>Next</kbd> button there is the number of material you're modifying and its name.
+The "opacity" controls the phys texture opacity over the Albedo.
+The dropdown  on the right is used to define which material (and its grip properties) are painted on the phys texture.
 
-![](img/gStageEditor/Phys_editor_firstrun.jpg)
+The painting works like this:
+The image is divided by 16 columns and 16 rows.
+So we have 256 cells and every cell has a kind of coordinate (column by row number) and it could be painted with a unique grip value. In this way you can create grip variations inside the physical texture.
 
-  The buttons are quite self-explaining, so just few words on it.
-  <kbd>Prev</kbd> and <kbd>Next</kbd> is used to navigate trough the Phys materials **assigned** to the scenes objects.
-  Next to <kbd>Next</kbd> button there is the number of material you're modifying and its name.
-  The "opacity" controls the phys texture opacity over the Albedo.
-  The dropdown  on the right is used to define which material (and its grip properties) are painted on the phys texture.
-
-  The painting works like this:
-  The image is divided by 16 columns and 16 rows.
-  So we have 256 cells and every cell has a kind of coordinate (column by row number) and it could be painted with a unique grip value. In this way you can create grip variations inside the physical texture.
-
-  In our example we want to create a grass phys texture with all the cells that share one kind of grass material grip value.
-  To do this, press the <kbd>All X</kbd> and <kbd>All Y</kbd> buttons.
-  Go to the dropdown menu (where you see "tarmac max grip" ) and select "grass med grip".
-  Then press the <kbd>Paint</kbd> button.
-  It should become like this
-
-  ![](img/gStageEditor/grass_medgrip.jpg)
+In our example we want to create a grass phys texture with all the cells that share one kind of grass material grip value.
+To do this, press the <kbd>All X</kbd> and <kbd>All Y</kbd> buttons.
+Go to the dropdown menu (where you see "tarmac max grip" ) and select "grass med grip".
+Then press the <kbd>Paint</kbd> button.
+It should become like this<br>  ![](img/gStageEditor/grass_medgrip.jpg)
 
   When you are satisfied,  press <kbd>Save</kbd> button.<br>
   ![](img/gStageEditor/phys_texture_modified.jpg)
@@ -214,102 +208,13 @@ types on gravel stages: the default color/values *(shown ingame when you press <
 Now add the other graphical textures.
 The sample textures are available [here](example_files/textures.zip).
 Download them and extract them inside the "textures" folder under the Assets folder.<br>
-After this, drag&drop the right textures inside the material texture slots as shown below.
+After this, drag&drop the right textures inside the material texture slots as shown below.<bR>
 ![](img/gStageEditor/grass_full_textures.jpg)
 
 Ok. Now you can repeat this for the road material.
-At the end it should be like this.
+At the end it should be like this.<br>
 ![](img/gStageEditor/road_mat_settings.jpg)
 
-Good.<br>Now our "fantastic" special stage is quite complete.<br>
+Good.<br>Now our "beautiful" :blush: special stage is quite complete.<br>
 It remains to add the information gRally needs to understand how to drive on it. 
-To do this you need to create a layout.<br>
-In the "Prepare the workspace", you created, using the gRally menu, the scene layout that contains a gameobject named "layout".
-
-Select it and go to the "inspector".
-![](img/gStageEditor/layout_part1.jpg)
-
-Insert the information requested.
-* **Name**: it's the special stage name referred to this layout.
-* **Description**: few words to describe your stage. It will be displayed during the stage loading phase.
-* **Nation**: choose the country where stage is located.
-* **Surfaces and Tags**: they will be useful when will introduce filters to find special stages. At the moment you can leave as default.
-* **Save times**: uncheck it if you don't want that gRally save times (both local and remote). It's useful when you want to test your stage without creating any time record.
-
-Next go to "layout path" section.
-![](img/gStageEditor/layout_part2.jpg)
-
-Here you have to load the path of the stage.
-To create the paths you can use 3 methods:
-- use a spline created in Blender or 3dsmax 
-- use a path created with Sentieri Unity Asset
-- use a path created with Moose's procedural rally stages tool
-
-For this stage we used the first method.<br>Two words about the spline export both 3dsmax and Blender.<br><br>**3dsmax**
-We created a straight spline 1km long and then exported in XML using the 3dsmax exporter script you downloaded in the prerequisities section.
-The script is simple: select the spline, run the script.
-It opens a new window, save the XML file as "layout0.xml".<br><br>**Blender**<br>Select the road mesh, go to "edit mode" and use "edge select" mode.<br>Select the edge in the middle of the road. Select the edge loops.<br>![](img/gStageEditor/blender_selectLoops.jpeg)
-<br>Press SHIFT+D, then press ESC and with the edge loops still selected, press P -> Selection or look at the following image.
-![](img/gStageEditor/blender_meshSeparate.jpg)<br>Blender creates a new mesh with just those edges. Now exit the edit mode, select that new object and convert it to a curve using the command below.<br>
-![](img/gStageEditor/blender_convertToCurve.jpg)<br>Click again the "convert to" command and now select "mesh". Now you can go to the file menu and export it.
-![](img/gStageEditor/blender_gRallyExport.jpg)<br>In the Blender File View editor, browse the folder where you want to save the xml file.
-
-If you want to quickly test a sample layout spline, you can download it [here](example_files/layout0.zip).
-Create a "LayoutPaths" folder inside "Assets" and extract the XML file inside this new folder.
-
-Now, with the layout gameobject selected, go to the "layout path", press the <kbd>import XML</kbd> button and select the file.
-
-When the import finish (with a simple layout it's very fast) you'll find some new marker in the 3d scene view and you'll find the spline points in the inspector.
-![](img/gStageEditor/layout_imported.jpg)
-The big white one is the start position.<br>
-
-:warning: **It's really important that the white marker is over the road mesh,** if not you'll have a freeze of the sim during the loading phase.
-
-Now you must set the start/splits time/end positions.
-Scroll down to the "start/finish"  and set all the position like this.
-![](img/gStageEditor/start_end_positions.jpg)
-Now you have to add the signals for the different time positions.
-In order to do this, you have to add a mesh collider component to the road gameobject.
-Select the road gameobject, go to the "inspector", press the <kbd>Add Component</kbd> button and select "Physics->Mesh collider".
-
-Select again the layout gameobject, scroll to the "start/finish" section and press the <kbd>Place signals</kbd>.
-gStageEditor places the corrected signals mesh on the road, according to the marker positions you set before.
-![](img/gStageEditor/signals_placed.jpg)
-Now you're ready to export the stage to gRally.
-
-To export it you have to go to the gRally menu and choose "Export Stage".
-
-Browse to this Steam folder
-
-![](img/gStageEditor/export_path.jpg)
-
-Create a folder "WikiStage" and select it to export.
-When it's done launch gRally and go to <kbd>choose stage</kbd> button
-
-![](img/gStageEditor/choose_stage.jpg)
-
-Scroll until you find the stage WikiStage.
-
-![](img/gStageEditor/wikiStage.jpg)
-
-
-Let's drive it now!
-
-If you're reading at this point, you should have done all right. 
-If something is not working and you're stuck, you can download the working full project from here https://www.ghiboz.com/gRally/WikiStage_1km.7z.
-
-
-### Additional notes
-In the gRally dropdown shader list, you'll find also a shader called "Phys v2 Blend 2 Mat".<br>
-This is useful to mix two set of textures to mimic two different material blend.<br>
-To make the blend happens you have first to drag&drop the textures in the correct slots and then paint the Vertex Color Alpha channel of the mesh.<br>
-To do this you have two main ways:
-1. Paint the mesh inside your 3d software 
-2. Use a Unity asset and paint directly on the Unity3d editor.<br>
-
-
-### Suggested (but not requested) Unity Assets for stage creations
-We suggest to use these free assets for Vertex Painting.<br>
-
-**Vertex Painter Pro**: a really good Vertex Paint tool (but not only) made by Jason Booth. You can find free here https://github.com/slipster216/VertexPaint .<br>
-**Probuilder**: not just a vertex painter tool but a set of tools to modify geometries directly inside Unity viewport. It manages also the UVs. It's free and made by Unity (actually made by Procore, now part of Unity). You'll find it on the Unity Asset Store. 
+To do this you need to create a layout.<br>In the **Layout** page we'll show how to do it.
