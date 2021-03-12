@@ -1,31 +1,27 @@
 :warning: **As the development is not finished, something could be different. Contact us in our Discord server, we'll be more than happy to help you. You find us at this link [https://discord.gg/c7dbDn2](https://discord.gg/c7dbDn2)**
 
 ## gStageEditor
-The first thing to do is to install **gStageEditor** package: download from the [[Prerequisites|Stages#prerequisites]] section at the top of this page.
+To install the **gStageEditor** package you have to download it from here https://github.com/gRally/gStageEditor/releases
 
-After from Unity3d go to <kbd>Assets</kbd> -><kbd>Import Package</kbd> -><kbd>Custom Package..</kbd> and choose the downloaded file :
+After that, open the Unity3d project and go to <kbd>Assets</kbd> -><kbd>Import Package</kbd> -><kbd>Custom Package..</kbd> and choose the downloaded file :<br>![](img/Unity_2017-07-12_11-18-53.png)
 
-![](img/Unity_2017-07-12_11-18-53.png)
-
-Make sure to have all the items checked and click **Import**.
+Make sure to have all the items checked and click <kbd>Import</kbd>.
 
 Now you have a new folder called **gStageEditor** into your Assets folder:<br>
 ![](img/gStageEditor/gStageEditor_folder.jpg)
 
 :warning: **Please, leave the gStageEditor folder tree as you get from import or future upgrade. It'll be easier for us to help you for any problem about it.**
 
+### Prepare the workplace<br>
 
-#### 1. Prepare the workplace
 After the installation the first thing to do is to prepare the requisities to define a stage;
 
-To do this, simply go to the `gRally` Menu:
-
-![](img/gStageEditor/grally_menu.jpg)
+To do this, simply go to the <kbd>gRally</kbd> menu: <br>![](img/gStageEditor/grally_menu.jpg)
 
 Click on:
-**1. Create layers**
-**2. Create default stage data**
-**3. Create temp, stage and layout0 scenes** <br>
+1. <kbd>Create layers</kbd>
+2. <kbd>Create default stage data</kbd>
+3. <kbd>Create temp, stage and layout0 scenes </kbd><br>
 About the 4th command, at the moment it's not necessary and it will be used when you'll want to add a stage layout, for example to create a reverse path or to extend/cut the stage.
 When you'll complete the first layout and you're ok with everything, you can add a new layout with that command and redo all the layout configuration steps you'll doing now.
 
